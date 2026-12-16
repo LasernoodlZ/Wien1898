@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spielerfenster</title>
+<link rel="stylesheet" href="fundstuecke.css">
+<style>
+  @font-face { font-family: "Cormorant Garamond"; src: url("fonts/cormorant-garamond-latin-wght-normal.woff2") format("woff2"); font-weight: 300 700; font-display: swap; }
+  @font-face { font-family: "Source Sans 3"; src: url("fonts/source-sans-3-latin-wght-normal.woff2") format("woff2"); font-weight: 200 900; font-display: swap; }
+  :root { --mk: 4; --accent: #e0654c; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: #0e1013; color: #ece9e3; font: 400 16px/1.4 "Source Sans 3", "Segoe UI", sans-serif; overflow: hidden; }
+  #wrap { position: fixed; inset: 0; display: grid; place-items: center; }
+  #stage { position: relative; container-type: inline-size; --sym: 4; }
+  #stage > img { display: block; width: 100%; height: 100%; user-select: none; -webkit-user-drag: none; }
+  .mk { position: absolute; transform: translate(-50%, -50%); display: flex; flex-direction: column; align-items: center; pointer-events: none;
+        --s: calc(var(--mk) * 1vmin); }
+  .mk .pin { width: var(--s); height: var(--s); border-radius: 50%; display: grid; place-items: center;
+             background: #16191e; border: calc(var(--s) * .09) solid var(--accent); color: #fff7f4;
+             box-shadow: 0 0 0 calc(var(--s) * .06) rgba(0,0,0,.55), 0 calc(var(--s) * .12) calc(var(--s) * .3) rgba(0,0,0,.6); }
+  .mk .pin svg { width: 62%; height: 62%; }
+  /* Eigenes Bildsymbol: freigestellte Illustration ohne Rahmen. Höhe in Prozent der Kartenbreite (von der Spielleitung
+     eingestellt), damit es bei jeder Fenstergröße gleich groß zur Karte steht; Seitenverhältnis bleibt. */
+  .mk .pin.img { width: auto; height: max(14px, calc(var(--sym) * 1cqw)); border: 0; border-radius: 0; background: none; box-shadow: none; display: block; }
+  .mk .pin.img img { width: auto; height: 100%; display: block; filter: drop-shadow(0 calc(var(--s) * .08) calc(var(--s) * .14) rgba(0,0,0,.65)); }
+  .mk:has(.pin.img) .name { bottom: calc(100% + var(--s) * .05); }
+  .mk.neu:has(.pin.img)::after { display: none; }
+  .mk .name { position: absolute; bottom: calc(100% + var(--s) * .18); white-space: nowrap;
+              font: 600 calc(var(--s) * .46)/1.15 "Cormorant Garamond", Georgia, serif; letter-spacing: .01em;
+              padding: calc(var(--s) * .08) calc(var(--s) * .26); border-radius: calc(var(--s) * .14);
+              background: rgba(14, 16, 19, .82); border: 1px solid rgba(224, 101, 76, .55);
+              box-shadow: 0 2px 10px rgba(0,0,0,.5); }
+  .mk.neu .pin { animation: pop .7s cubic-bezier(.2, 1.6, .4, 1) both; }
+  .mk.neu .name { animation: fade .6s .25s both; }
+  .mk.neu::after { content: ''; position: absolute; left: 50%; top: 50%; width: var(--s); height: var(--s); margin: calc(var(--s) * -.5) 0 0 calc(var(--s) * -.5);
+                   border-radius: 50%; border: 3px solid var(--accent); animation: ring 1.6s .1s ease-out 2 both; }
+  @keyframes pop { 0% { transform: scale(0); } 100% { transform: scale(1); } }
+  @keyframes fade { 0% { opacity: 0; transform: translateY(6px); } 100% { opacity: 1; transform: none; } }
+  @keyframes ring { 0% { transform: scale(1); opacity: .9; } 100% { transform: scale(3); opacity: 0; } }
+  #empty { position: fixed; inset: 0; top: 64px; display: grid; place-items: center; text-align: center; color: #747c88; font: 500 1.6rem "Cormorant Garamond", Georgia, serif; padding: 2rem; }
+  #empty[hidden], #stage[hidden] { display: none; }
+  #bar { position: fixed; top: 10px; right: 10px; display: flex; gap: 6px; align-items: center; transition: opacity .3s; z-index: 5; }
+  #bar button { min-height: 44px; min-width: 44px; background: rgba(22, 25, 30, .9); color: #ece9e3; border: 1px solid #3e4550; border-radius: 8px; padding: 6px 12px; font: inherit; cursor: pointer; touch-action: manipulation; }
+  /* Ansichten: Karte und Fundstücke. Leiste und Mauszeiger verschwinden nur auf der Karte, beim Lesen nie. */
+  #tabs { position: fixed; top: 10px; left: 10px; display: flex; gap: 4px; padding: 4px; z-index: 5; border-radius: 12px; background: rgba(22, 25, 30, .92); border: 1px solid #3e4550; transition: opacity .3s; }
+  #tabs button { position: relative; min-height: 44px; padding: 0 20px; border: 0; border-radius: 9px; background: none; color: #a5acb7; font: 600 1.05rem "Source Sans 3", sans-serif; cursor: pointer; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+  #tabs button.on { background: #e0654c; color: #1b1e23; }
+  #tabs .dot { position: absolute; top: 7px; right: 7px; width: 9px; height: 9px; border-radius: 50%; background: #e0654c; box-shadow: 0 0 0 2px #16191e; }
+  #tabs button.on .dot { background: #fff7f4; }
+  body.v-karte.idle #bar, body.v-karte.idle #tabs { opacity: 0; pointer-events: none; }
+  body.v-karte.idle { cursor: none; }
+  body.v-fund #bar .mapctl, body.v-fund #title { display: none; }
+  body.v-fund #wrap, body.v-fund #empty { display: none; }
+  #fund { position: fixed; inset: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain; padding: 76px 22px 40px; }
+  #fund[hidden] { display: none; }
+  #fund-inner { max-width: 1100px; margin: 0 auto; }
+  #fund-inner > h1 { font: 600 1.9rem "Cormorant Garamond", Georgia, serif; margin: 6px 0 18px; }
+  #note { position: fixed; left: 50%; bottom: 18px; transform: translateX(-50%); z-index: 6; padding: 10px 18px; border-radius: 99px; background: rgba(22, 25, 30, .95); border: 1px solid #e0654c; color: #ece9e3; font: 600 1rem "Source Sans 3", sans-serif; box-shadow: 0 6px 20px rgba(0,0,0,.5); transition: opacity .4s; }
+  #note[hidden] { display: none; }
+  #bar button:hover { border-color: var(--accent); }
+  #bar .t { color: #a5acb7; margin-right: 6px; font-size: .9rem; }
+</style>
+</head>
+<body>
+<div id="wrap"><div id="stage" hidden></div></div>
+<div id="empty">Karte wird geladen …</div>
+<div id="fund" class="fs-scope" hidden><div id="fund-inner"></div></div>
+<nav id="tabs" aria-label="Ansicht">
+  <button type="button" data-view="karte">Karte</button>
+  <button type="button" data-view="fund">Fundstücke</button>
+</nav>
+<div id="bar">
+  <span class="t" id="title"></span>
+  <button class="mapctl" data-k="-" title="Namen und Symbole kleiner (−)">A−</button>
+  <button class="mapctl" data-k="+" title="Namen und Symbole größer (+)">A+</button>
+  <button data-k="f" title="Vollbild ein/aus (F, auf der Karte auch Doppelklick)">Vollbild</button>
+</div>
+<div id="note" role="status" hidden></div>
+<script src="kartensymbole.js"></script>
+<script src="fundstuecke.js"></script>
+<script src="karte.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "spielleiter",
+  "version": "0.1.0",
+  "description": "Regelneutrales Werkzeug zum Vorbereiten und Leiten von Rollenspiel-Abenteuern",
+  "main": "main.js",
+  "private": true,
+  "scripts": {
+    "start": "electron .",
+    "web": "node src/web.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "devDependencies": {
+    "electron": "^42.5.0"
+  }
+}

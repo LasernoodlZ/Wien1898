@@ -12,6 +12,8 @@ Ziel ist eine gut vorbereitete Sitzung am **Freitag, 18. Dezember 2026**. Erfass
 4. [Abendplan für Freitag](session/abendplan.md)
 5. [Übergabe für Claude Code](CLAUDE.md)
 
+Die Aufgaben liegen zusätzlich als [neun GitHub-Arbeitspakete](planung/GITHUB-ISSUES.md) vor. [Alle Issues öffnen](https://github.com/LasernoodlZ/Wien1898/issues).
+
 ## Inhalt
 
 | Bereich | Datei / Ordner | Zweck |

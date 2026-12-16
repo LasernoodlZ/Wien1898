@@ -1,0 +1,52 @@
+{
+  "stand": "2026-12-17",
+  "zeitzone": "Europe/Berlin",
+  "zielsession": "2026-12-18",
+  "repository": "LasernoodlZ/Wien1898",
+  "abenteuer": {
+    "id": "98fe981f00e5",
+    "title": "Wien 1898 · Der Fall Leitner",
+    "rev": 98,
+    "updated": "2026-12-16T23:26:30.753Z",
+    "sha256Original": "41febcb3e7554e13a4bd4a820cb3a632b34d1b24dc6fed965534b4a519ceb1f3",
+    "counts": {
+      "ort": 9,
+      "szene": 23,
+      "nsc": 20,
+      "erkenntnis": 34,
+      "gegenstand": 18,
+      "hinweis": 49,
+      "notiz": 4,
+      "ereignis": 1,
+      "karte": 1
+    }
+  },
+  "app": {
+    "commit": "516c6ad892e2bf8174b37517530861cc8410827f",
+    "workingTree": "clean",
+    "trackedFiles": 63
+  },
+  "export": {
+    "excluded": [
+      "state",
+      "sessions",
+      "data/einstellungen.json",
+      "data/sicherungen",
+      "data/papierkorb",
+      "node_modules",
+      ".git"
+    ],
+    "media": [
+      "8ecee3f03a8f.png",
+      "042d3a2931e6.png",
+      "1ed1fc9b461a.png",
+      "17396c7904c8.png",
+      "80246fb652c1.png",
+      "217e041c98f2.png",
+      "19f5f40e2cf4.png",
+      "31cc16ef2345.png"
+    ],
+    "note": "Inhaltskopie; kein Live-Sync und kein Spielstand-Backup. Die lokale Original-App wurde nur gelesen.",
+    "capturedAt": "2026-12-16T23:41:18.675Z"
+  }
+}

@@ -1,0 +1,413 @@
+{
+  "checkedAt": "2026-12-16T14:03:14.670Z",
+  "scope": "Vorbereitete Importdatei; keine automatische semantische oder spielpraktische Vollstaendigkeitsgarantie.",
+  "entries": 157,
+  "checks": [
+    "App-Validierung ohne Fehler oder Reparaturen",
+    "Eindeutige IDs und Namen/Aliasse",
+    "Alle typisierten Verweise besitzen Ziel und erlaubte Art",
+    "Alle Markdown-Verweise sind eindeutig aufloesbar",
+    "Keine Kreise in der Raumhierarchie",
+    "Jeder Hinweis hat Quelle und Erkenntnis",
+    "Neun Ankunftstexte im Markdown-Rueckimport erhalten",
+    "Elternhaus zeigt drei anklickbare Startorte",
+    "Elternhaus listet den Finalort nicht als regulären Startweg",
+    "Werkstatt hat Blumenspur und Rabenau-Verbindung",
+    "Blumenhandlung fuehrt nach St. Severin",
+    "Kirche fuehrt zu Heller und Falkenried",
+    "Johanna und Wesen morgens nicht im Finalhaus",
+    "Johanna und Wesen nachmittags im Finalhaus laut Arbeitszeitplan",
+    "Ritual-Erkenntnis verraet keinen Transfer",
+    "Etikett, Karte und Loyalitaet nicht als Sachbeweise falsch zugeordnet",
+    "Alte Ritualanleitung enthaelt Zahl, Beziehung und Schutzposition",
+    "Frueher Kirchenbesuch erteilt keine automatische Zeitfreigabe"
+  ],
+  "coverage": [
+    {
+      "id": "er-start",
+      "title": "Der Auftrag und die Ausgangslage",
+      "hints": [
+        "hw-l01"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-naehe",
+      "title": "Die Geschwister vertrauten einander",
+      "hints": [
+        "hw-l02",
+        "hw-b01"
+      ],
+      "sources": 2,
+      "places": 2
+    },
+    {
+      "id": "er-beobachtung",
+      "title": "Emil beobachtete Hanna aus Sorge",
+      "hints": [
+        "hw-b02",
+        "hw-b03"
+      ],
+      "sources": 2,
+      "places": 1
+    },
+    {
+      "id": "er-blumen",
+      "title": "In der Blumenhandlung nachfragen",
+      "hints": [
+        "hw-l04b",
+        "hw-b06"
+      ],
+      "sources": 2,
+      "places": 2
+    },
+    {
+      "id": "er-rabenau",
+      "title": "Emil verkehrte im Haus Rabenau",
+      "hints": [
+        "hw-b04",
+        "hw-a01"
+      ],
+      "sources": 2,
+      "places": 2
+    },
+    {
+      "id": "er-clara",
+      "title": "Clara ist ein privater Kontaktname",
+      "hints": [
+        "hw-b05"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-veraenderung",
+      "title": "Johannas Antrieb schwand bei klarem Denken",
+      "hints": [
+        "hw-k02",
+        "hw-r02"
+      ],
+      "sources": 2,
+      "places": 2
+    },
+    {
+      "id": "er-praesenz",
+      "title": "Johanna nahm eine andere Anwesenheit wahr",
+      "hints": [
+        "hw-k03"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-kirche",
+      "title": "Johanna suchte und beendete Gespräche in St. Severin",
+      "hints": [
+        "hw-k04",
+        "hw-k05"
+      ],
+      "sources": 2,
+      "places": 1
+    },
+    {
+      "id": "er-kraft",
+      "title": "Wucht und Erschöpfung passen schwer zusammen",
+      "hints": [
+        "hw-r01"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-geld",
+      "title": "Emil verschwieg Spielverluste",
+      "hints": [
+        "hw-a02",
+        "hw-a03"
+      ],
+      "sources": 2,
+      "places": 1
+    },
+    {
+      "id": "er-angebot",
+      "title": "Falkenried warb das Geschwisterpaar an",
+      "hints": [
+        "hw-a04",
+        "hw-f06"
+      ],
+      "sources": 2,
+      "places": 2
+    },
+    {
+      "id": "er-expertin",
+      "title": "Prof. Dr. von Falkenried kennt Schutzüberlieferungen",
+      "hints": [
+        "hw-s06",
+        "hw-f01"
+      ],
+      "sources": 2,
+      "places": 2
+    },
+    {
+      "id": "er-band",
+      "title": "Es besteht eine angenommene Bindung",
+      "hints": [
+        "hw-s01",
+        "hw-s02",
+        "hw-g04"
+      ],
+      "sources": 3,
+      "places": 2
+    },
+    {
+      "id": "er-traene",
+      "title": "Die Träne schützt vor dem Rückstoß",
+      "hints": [
+        "hw-s03"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-tod",
+      "title": "Tötung setzt die gespeicherte Energie frei",
+      "hints": [
+        "hw-s04a"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-heimkehr",
+      "title": "Freiwilliges beiderseitiges Loslassen ermöglicht Heimkehr",
+      "hints": [
+        "hw-s04b"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-fang",
+      "title": "Ein Nachtgeflecht kann das Wesen binden",
+      "hints": [
+        "hw-s05",
+        "hw-f03",
+        "hw-f04"
+      ],
+      "sources": 3,
+      "places": 2
+    },
+    {
+      "id": "er-heller",
+      "title": "Heller kann das natürliche Material bestimmen",
+      "hints": [
+        "hw-s07",
+        "hw-h01"
+      ],
+      "sources": 2,
+      "places": 2
+    },
+    {
+      "id": "er-route",
+      "title": "Eine mögliche Sichtung Johannas bei St. Severin",
+      "hints": [
+        "hw-s08"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-land",
+      "title": "Eine junge Frau fuhr in das genannte Dorf",
+      "hints": [
+        "hw-s09",
+        "hw-g02"
+      ],
+      "sources": 2,
+      "places": 1
+    },
+    {
+      "id": "er-transfer",
+      "title": "Falkenrieds Fangexemplar dient einem Transfer",
+      "hints": [
+        "hw-f05"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-arzt",
+      "title": "Reiter untersuchte Emil in der Todesnacht",
+      "hints": [
+        "hw-l03"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-kontakt",
+      "title": "Die Besuchskarte vermittelt Falkenrieds Adresse",
+      "hints": [
+        "hw-a05"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-werkstatt",
+      "title": "Emils Arbeitsunterlagen führen zur Werkstatt",
+      "hints": [
+        "hw-l04a"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-plaene",
+      "title": "Johanna hatte konkrete Zukunftspläne",
+      "hints": [
+        "hw-k01"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-identitaet",
+      "title": "Clara ist Prof. Dr. von Falkenried",
+      "hints": [
+        "hw-f07"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-loyal",
+      "title": "Georg vertraut der Professorin vorbehaltlos",
+      "hints": [
+        "hw-f08"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-gegenleistung",
+      "title": "Die Professorin verlangt Johannas Aufenthaltsort",
+      "hints": [
+        "hw-f02"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-bibliothek",
+      "title": "Ein Verweis führt zum alten Bibliotheksbestand",
+      "hints": [
+        "hw-f09"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-material",
+      "title": "Ein passendes Konjunktionsfulgurit ist beschaffbar",
+      "hints": [
+        "hw-h02"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-tat",
+      "title": "Johanna berichtet von Emils Rettungsversuch und ihrem Schlag",
+      "hints": [
+        "hw-g03"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-loslassen",
+      "title": "Beide müssen dem Loslassen zustimmen",
+      "hints": [
+        "hw-g05"
+      ],
+      "sources": 1,
+      "places": 1
+    },
+    {
+      "id": "er-haus",
+      "title": "Die Familie besitzt im genannten Dorf ein vertrautes Haus",
+      "hints": [
+        "hw-g01"
+      ],
+      "sources": 1,
+      "places": 1
+    }
+  ],
+  "navigation": [
+    {
+      "place": "Wohn- und Geschäftshaus Leitner",
+      "exits": [
+        "Buchbinderei Emil Leitner",
+        "Blumenhandlung Kern",
+        "Praxis Dr. Ferdinand Reiter"
+      ]
+    },
+    {
+      "place": "Buchbinderei Emil Leitner",
+      "exits": [
+        "Blumenhandlung Kern",
+        "Haus Rabenau"
+      ]
+    },
+    {
+      "place": "Blumenhandlung Kern",
+      "exits": [
+        "St. Severin mit Pfarrhaus und Registratur",
+        "Praxis Dr. Ferdinand Reiter"
+      ]
+    },
+    {
+      "place": "Praxis Dr. Ferdinand Reiter",
+      "exits": [
+        "Wohn- und Geschäftshaus Leitner"
+      ]
+    },
+    {
+      "place": "Haus Rabenau",
+      "exits": [
+        "Wohn- und Forschungshaus Falkenried"
+      ]
+    },
+    {
+      "place": "St. Severin mit Pfarrhaus und Registratur",
+      "exits": [
+        "Hellers Naturalienhandlung",
+        "Wohn- und Forschungshaus Falkenried"
+      ]
+    },
+    {
+      "place": "Hellers Naturalienhandlung",
+      "exits": [
+        "St. Severin mit Pfarrhaus und Registratur"
+      ]
+    },
+    {
+      "place": "Wohn- und Forschungshaus Falkenried",
+      "exits": [
+        "Hellers Naturalienhandlung"
+      ]
+    },
+    {
+      "place": "Ehemaliges Haus der Großeltern",
+      "exits": []
+    }
+  ],
+  "manualCaveats": [
+    "Zeit- und Wissensbedingungen sind Freitext, keine technischen Freigabesperren.",
+    "S09 ist Hauptengpass der spaeten Route; G02 noch kein ausgearbeiteter unabhaengiger Ersatz.",
+    "S04b ist einzige vorfinale ausgearbeitete Quelle fuer freiwillige Heimkehr.",
+    "F06/F09 noch unvollstaendige Handoutentwuerfe."
+  ]
+}

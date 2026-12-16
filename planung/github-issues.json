@@ -1,0 +1,96 @@
+[
+  {
+    "title": "P0 · Gruppe, Figuren, Regeln und Einstieg",
+    "ids": [
+      "F01",
+      "F02",
+      "F03",
+      "F10",
+      "F25"
+    ],
+    "number": 1,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/1"
+  },
+  {
+    "title": "P0 · Falkenrieds Versuch und verbindliche Weltregeln",
+    "ids": [
+      "F04",
+      "F05",
+      "F17"
+    ],
+    "number": 2,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/2"
+  },
+  {
+    "title": "P0 · Faire Warnungen und zweiter Weg zur Heimkehr",
+    "ids": [
+      "F06",
+      "F07"
+    ],
+    "number": 3,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/3"
+  },
+  {
+    "title": "P0 · Gretes Nachricht und die späte Zielortspur",
+    "ids": [
+      "F08",
+      "F21"
+    ],
+    "number": 4,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/4"
+  },
+  {
+    "title": "P0/P1 · Handouts, Platzhalter und spätere Schauplätze",
+    "ids": [
+      "F09",
+      "F11",
+      "F18",
+      "F19",
+      "F22"
+    ],
+    "number": 5,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/5"
+  },
+  {
+    "title": "P0 · Finale, Falkenrieds Eingreifen und Abendplan",
+    "ids": [
+      "F12",
+      "F13",
+      "F14"
+    ],
+    "number": 6,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/6"
+  },
+  {
+    "title": "P0/P1 · Geräteprobe, Startzustand und Generalprobe",
+    "ids": [
+      "F15",
+      "F16",
+      "F23",
+      "F24"
+    ],
+    "number": 7,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/7"
+  },
+  {
+    "title": "P1 · Veraltete Technikstatussätze im Abenteuer korrigieren",
+    "ids": [
+      "F20"
+    ],
+    "number": 8,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/8"
+  },
+  {
+    "title": "P2 · Ausbau nach der Freitagssitzung",
+    "ids": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06"
+    ],
+    "number": 9,
+    "url": "https://github.com/LasernoodlZ/Wien1898/issues/9"
+  }
+]

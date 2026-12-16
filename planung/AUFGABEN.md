@@ -1,0 +1,377 @@
+# Aufgaben bis zur Sitzung und danach
+
+Stand: 17.12.2026 · Ziel: Freitag, 18.12.2026.
+
+Automatisch erzeugt aus aufgaben.json. P0 = vor dem Spiel klären; P1 = spielrelevant nach Route; P2 = später.
+
+## F01 · Teilnehmer, Sprache und Abendziel festlegen
+
+- [ ] **P0 · Organisation · offen**
+
+Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbedarf, Startzeit, Dauer und Abschluss versus Auftakt bestätigen.
+
+**Fertig, wenn:** Gruppengröße, Sprache, Beginn, Dauer und gewünschter Abschluss sind in session/abendplan.md festgehalten.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## F02 · Charaktere und Verbindung zur Familie vorbereiten
+
+- [ ] **P0 · Organisation · offen**
+
+Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und Beziehung innerhalb der Gruppe festlegen. Aktuell gibt es keine SC-Einträge.
+
+**Fertig, wenn:** Für jede teilnehmende Person liegt ein spielbarer Bogen vor; alle haben einen nachvollziehbaren Grund für den Auftrag.
+
+**Abhängigkeiten:** F01
+
+**Bezug:** `overview.gruppe`
+
+## F03 · Regelwerk und kurze Einführung vorbereiten
+
+- [ ] **P0 · Organisation · offen**
+
+How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Proben, Zusammenarbeit und Konflikte vorbereiten.
+
+**Fertig, wenn:** Nico kann Regeln in etwa zehn Minuten erklären; benötigte Würfel und Bögen liegen bereit.
+
+**Abhängigkeiten:** F02
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## F04 · Falkenrieds Versuch zwischen Quellen abgleichen
+
+- [ ] **P0 · Inhalt · offen**
+
+Die dokumentierte Entscheidung vom 16.12. mit den aktuellen Daten abgleichen: bemerkt, verschwiegen, als Erschöpfung verharmlost und zur Beobachtung entlassen. Daten enthalten weiterhin den älteren offenen Stand. Dokumentierten Beschluss bestätigen und konsistent übertragen; Datum und Versuchstechnik nicht erfinden.
+
+**Fertig, wenn:** F06, obj-versuch, nsc-prof, nsc-johanna, Überblick und Redaktionsnotiz widersprechen einander nicht; bestätigte Entscheidung ist protokolliert.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `hw-f06`, `obj-versuch`, `nsc-prof`, `nsc-johanna`, `notiz-redaktion`, `overview.wahrheit`
+
+## F05 · Weltregeln und Schutzwirkung verbindlich festhalten
+
+- [ ] **P0 · Inhalt · offen**
+
+Bindung, Annahme, Sichtbarkeit, Energieentzug, Kommunikation, Trennung, Gefangennahme und Tötung zusammenfassen. Besonders die Grenze der Träne gegenüber der Todesentladung klären.
+
+**Fertig, wenn:** Eine kurze konsistente SL-Regelübersicht liegt vor; offene kosmische Hintergründe werden nicht als Regeln gebraucht.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `notiz-wesen`, `overview.enden`, `hw-s03`, `hw-s04a`, `hw-s04b`, `hw-f03`
+
+## F06 · Warnungen vor unumkehrbaren Folgen angleichen
+
+- [ ] **P0 · Inhalt · offen**
+
+Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden und Johannas Tod bei Tötung informieren lassen; vorhandene Warntexte nach F05 überarbeiten.
+
+**Fertig, wenn:** Eine Gruppe kann die Tragweite ihrer Wahl vor dem Finale erkennen, auch ohne alle Orte zu besuchen.
+
+**Abhängigkeiten:** F05
+
+**Bezug:** `hw-s03`, `hw-s04a`, `hw-f03`, `hw-f04`, `hw-s05`
+
+## F07 · Zweiten Zugang zum Heimkehrwissen ausarbeiten
+
+- [ ] **P0 · Inhalt · offen**
+
+S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.
+
+**Fertig, wenn:** Bei verpasstem S04b bleibt die freiwillige sichere Lösung über einen tatsächlich zugänglichen zweiten Weg erlernbar.
+
+**Abhängigkeiten:** F05
+
+**Bezug:** `hw-s04b`, `hw-g05`, `er-heimkehr`
+
+## F08 · Gretes Nachricht am Tisch zustellbar machen
+
+- [ ] **P0 · Inhalt · offen**
+
+Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.
+
+**Fertig, wenn:** Der Mittagsimpuls kann die Gruppe plausibel erreichen; Erinnerung ist von tatsächlicher Weitergabe getrennt.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `hw-s09`, `ereignis-grete-mittag`, `notiz-ereignis-mittag`, `hw-g01`
+
+## F09 · Platzhalter konsistent schließen
+
+- [ ] **P0 · Inhalt · offen**
+
+Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.
+
+**Fertig, wenn:** Alle für Freitag benötigten Spielertexte sind frei von unbeabsichtigten Arbeitsklammern; mehrfach verwendete Angaben stimmen überein.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `hw-b04`, `hw-a03`, `hw-a05`, `hw-s06`, `hw-s07`, `hw-s09`, `hw-h02`, `hw-f07`, `hw-g02`
+
+## F10 · Einstieg und Auftrag spielbereit machen
+
+- [ ] **P0 · Inhalt · offen**
+
+Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturieren. Drei Startspuren klar anbieten, ohne eine Reihenfolge vorzuschreiben.
+
+**Fertig, wenn:** Ein verwendbarer Einstieg mit Vorlese-/Sprechhilfe und erwartbaren Antworten ist vorhanden.
+
+**Abhängigkeiten:** F01, F02, F03
+
+**Bezug:** `ort-leitner`, `raum-wohnstube`, `overview.aufhaenger`
+
+## F11 · Spätere Schauplätze redaktionell durchgehen
+
+- [ ] **P0 · Inhalt · offen**
+
+Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falkenried und Großelternhaus. Zugang zu privaten Unterlagen und Artefakten klären.
+
+**Fertig, wenn:** Relevante Aussagen sind eindeutig, zugänglich und mit den beschlossenen Regeln konsistent.
+
+**Abhängigkeiten:** F04, F05
+
+**Bezug:** `ort-rabenau`, `ort-kirche`, `ort-heller`, `ort-falkenried`, `ort-land`
+
+## F12 · Finalbegegnung und drei Ausgänge vorbereiten
+
+- [ ] **P0 · Inhalt · offen**
+
+Johannas Reaktion, Vermittlung zum Wesen, sichtbare Eskalationssignale und Umgang mit alternativen Ideen vorbereiten. Beide müssen freiwillig loslassen; kein festes Kennwort und keine automatische Überreden-Siegbedingung.
+
+**Fertig, wenn:** Nico kann Gespräch, freiwillige Trennung, Gefangennahme und gewaltsame Eskalation nachvollziehbar leiten.
+
+**Abhängigkeiten:** F05, F06, F07
+
+**Bezug:** `ort-land`, `nsc-johanna`, `hw-g03`, `hw-g04`, `hw-g05`, `overview.enden`
+
+## F13 · Falkenrieds Eingreifen begrenzen
+
+- [ ] **P0 · Inhalt · offen**
+
+Festlegen, ob und unter welchen Auslösern sie am Freitag selbst handelt. Aufenthalt Johannas nur durch tatsächliche Informationswege erfahren lassen.
+
+**Fertig, wenn:** Auslöser, Wissensstand und Ziel ihrer Reaktion sind dokumentiert; kein automatisches Wissen.
+
+**Abhängigkeiten:** F04, F12
+
+**Bezug:** `nsc-prof`, `notiz-zeit`, `hw-f02`, `hw-f03`
+
+## F14 · Zeitbudget und Zwischenabschluss vorbereiten
+
+- [ ] **P0 · Organisation · offen**
+
+Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun Orte erzwingen. Falls Finale nicht erreicht: passenden Zwischenabschluss anbieten.
+
+**Fertig, wenn:** Abendplan enthält Pause, Kontrollpunkt und Schlussmöglichkeit ohne Zwangsführung.
+
+**Abhängigkeiten:** F01, F10, F12
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## F15 · Echten Geräteaufbau testen
+
+- [ ] **P0 · Technik · offen**
+
+Aktuellen Electron-Stand mit dem vorgesehenen Spielerdisplay/iPad testen; erweiterten Bildschirm gegenüber eigenständigem WLAN-Zugang unterscheiden. Keine WLAN-Freigabe ungefragt aktivieren.
+
+**Fertig, wenn:** Karte, Inventar, Lesbarkeit und getrennte Freigaben funktionieren auf den tatsächlich verwendeten Geräten.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## F16 · Startzustand und Sicherung für Freitag herstellen
+
+- [ ] **P0 · Technik · offen**
+
+Auf einer Testkopie prüfen, dann vor dem Spiel sichern und gewünschten Anfang in der App einstellen. Bestehende Sitzung steht auf Buchbinderei, Startszene ist bei den Leitners. Testfortschritt nicht in die echte Sitzung übernehmen.
+
+**Fertig, wenn:** Passende Sitzung, Tageszeit und Anfangsort sind gewählt; nur beabsichtigte Spielerfreigaben aktiv; aktuelle Sicherung vorhanden.
+
+**Abhängigkeiten:** F15
+
+**Bezug:** `ort-leitner`, `state`, `sessions`
+
+## F17 · F06 als lesbares Handout ausformulieren
+
+- [ ] **P1 · Inhalt · offen**
+
+Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erstellen; tatsächliche Belege von SL-Wahrheit trennen.
+
+**Fertig, wenn:** F06 ist ohne Redaktionskommentare als Fund nutzbar und verrät nur belegbare Tatsachen.
+
+**Abhängigkeiten:** F04
+
+**Bezug:** `hw-f06`, `obj-versuch`
+
+## F18 · F09 Bibliothekswegweiser fertigstellen
+
+- [ ] **P1 · Inhalt · offen**
+
+Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis erschließt zunächst nur den Bestand, nicht automatisch das Ritualwissen.
+
+**Fertig, wenn:** Der Fund lässt sich beschreiben oder zeigen und führt plausibel zur Bibliothek.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `hw-f09`, `obj-bibkarte`
+
+## F19 · Wichtige Fundstücke für Spieler vorbereiten
+
+- [ ] **P1 · Inhalt · offen**
+
+Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft und Ritualunterlagen ergänzen. Nur die Einladung besitzt bisher Spielerfelder; Illustrationen sind optional.
+
+**Fertig, wenn:** Die am Freitag voraussichtlich verwendeten Fundstücke können spoilerfrei übergeben und nachgelesen werden.
+
+**Abhängigkeiten:** F09, F11
+
+**Bezug:** `obj-kal-emil`, `obj-berta`, `obj-heft`, `obj-kal-hanna`, `obj-alt`, `obj-nacht-kirche`
+
+## F20 · Veraltete App-Aussagen in Abenteuertexten korrigieren
+
+- [ ] **P1 · Dokumentation · offen**
+
+Überblick, S09 und Mittagsnotiz behaupten noch, Karte oder Ereignisfunktion fehlten. Nur technische Statussätze korrigieren; erzählerische Unsicherheiten nicht beseitigen.
+
+**Fertig, wenn:** In aktuellen Arbeitsdokumenten wird eine umgesetzte Funktion nicht mehr als fehlend bezeichnet.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `overview.verlauf`, `overview.notizen`, `hw-s09`, `notiz-ereignis-mittag`
+
+## F21 · Optionalen Kutscherzugang konkretisieren
+
+- [ ] **P1 · Inhalt · offen**
+
+Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar und wo setzte er Johanna ab? Sonst ausdrücklich optional lassen.
+
+**Fertig, wenn:** Ein nutzbarer Zugang liegt vor oder die Quelle ist als nicht benötigte Option zurückgestellt.
+
+**Abhängigkeiten:** F09
+
+**Bezug:** `hw-g02`, `nsc-kutscher`
+
+## F22 · Wichtige NSC als kurze Spielhilfen vorbereiten
+
+- [ ] **P1 · Inhalt · offen**
+
+Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna Auftreten, Ziel, Grenze und zentrale Auskunft griffbereit halten.
+
+**Fertig, wenn:** Die für den Abend benötigten Personen lassen sich ohne lange Textsuche darstellen.
+
+**Abhängigkeiten:** F11
+
+**Bezug:** `nsc-prof`, `nsc-johanna`
+
+## F23 · Generalprobe der Ermittlungswege
+
+- [ ] **P1 · Prüfung · offen**
+
+Buchbinderei zuerst, Blumenhandlung zuerst, Kirche früh/verpasst, Falkenried gemieden und Finale ohne vollständige Beweise gedanklich beziehungsweise auf Testkopie durchgehen.
+
+**Fertig, wenn:** Engpässe sind behoben oder mit fairen, plausiblen Ausweichwegen versehen; keine Pflicht alle Hinweise zu finden.
+
+**Abhängigkeiten:** F06, F07, F08, F12
+
+**Bezug:** `hw-s04b`, `hw-s09`, `hw-f03`
+
+## F24 · Ausweichmaterial bereitlegen
+
+- [ ] **P1 · Organisation · offen**
+
+Wichtige Texte, Regelzettel und Ritualanleitung außerhalb der App lesbar halten; bei Bedarf drucken.
+
+**Fertig, wenn:** Ein technischer Ausfall verhindert weder Ermittlungen noch Finale.
+
+**Abhängigkeiten:** F03, F19
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## F25 · Ton und Grenzen der Gruppe absprechen
+
+- [ ] **P1 · Organisation · offen**
+
+Familientod, Fremdeinfluss, Körperhorror und mögliche tragische Folgen vorab knapp einordnen; Pause-/Stoppsignal vereinbaren.
+
+**Fertig, wenn:** Alle kennen Ton und Grenzen des Abends, ohne die Lösung vorwegzunehmen.
+
+**Abhängigkeiten:** F01
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## L01 · Weitere Illustrationen ergänzen
+
+- [ ] **P2 · Gestaltung · offen**
+
+Nach Bedarf verbleibende Gegenstände illustrieren, keine Voraussetzung für Spielertexte.
+
+**Fertig, wenn:** Nur bei klarem Mehrwert bearbeiten; keine Verzögerung der Spielvorbereitung.
+
+**Abhängigkeiten:** F19
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## L02 · Langfristige Kosmologie und Familiengeschichte vertiefen
+
+- [ ] **P2 · Inhalt · offen**
+
+Ursache der Konjunktion, genaue Schutzform Falkenrieds und langfristige Verschmelzung später ausarbeiten.
+
+**Fertig, wenn:** Erweiterungen widersprechen den Spielregeln des Auftakts nicht.
+
+**Abhängigkeiten:** F05
+
+**Bezug:** `notiz-wesen`
+
+## L03 · UI-Restarbeiten und CSS aufräumen
+
+- [ ] **P2 · Technik · offen**
+
+Doppelte Texte auf voller Hinweisseite und harmlose CSS-Reste bei Gelegenheit bereinigen.
+
+**Fertig, wenn:** Nachgewiesener Bediennutzen, vorhandene Tests bestehen.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## L04 · Eigenständigen Spielerzugang planen
+
+- [ ] **P2 · Technik · offen**
+
+Eigene Spielergeräte sind ein späterer Ausbau. Bestehende WLAN-SL-Oberfläche nicht als begrenzten Spielerzugang ausgeben.
+
+**Fertig, wenn:** Eigene Rollen und serverseitig begrenzte Rechte erst bei tatsächlichem Bedarf implementieren.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** Organisation / allgemeine Vorbereitung
+
+## L05 · Johannas Hilfesuchversuch hinter Reiters Praxis behandeln
+
+- [ ] **P2 · Inhalt · offen**
+
+Als Hintergrund belassen oder später einen plausiblen Spielerzugang ausarbeiten; kein vorhandenes Arztwissen behaupten.
+
+**Fertig, wenn:** Hintergrundwissen und tatsächlich ermittelbarer Hinweis sind getrennt.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `notiz-zeit`
+
+## L06 · Tatwaffe und Detailzeiten bei Bedarf konkretisieren
+
+- [ ] **P2 · Inhalt · offen**
+
+Konkreter schwerer Gegenstand und Minutenwerte sind nicht festgelegt. Nur ausarbeiten, wenn im Spiel relevant; entfernte Tatortgegenstände nicht wieder als Funde einführen.
+
+**Fertig, wenn:** Keine Widersprüche zum bereinigten Tatort.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `notiz-zeit`, `hw-g03`

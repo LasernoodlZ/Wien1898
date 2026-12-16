@@ -1,0 +1,496 @@
+[
+  {
+    "id": "F01",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Teilnehmer, Sprache und Abendziel festlegen",
+    "kind": "Organisation",
+    "action": "Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbedarf, Startzeit, Dauer und Abschluss versus Auftakt bestätigen.",
+    "acceptance": "Gruppengröße, Sprache, Beginn, Dauer und gewünschter Abschluss sind in session/abendplan.md festgehalten.",
+    "references": [],
+    "dependsOn": []
+  },
+  {
+    "id": "F02",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Charaktere und Verbindung zur Familie vorbereiten",
+    "kind": "Organisation",
+    "action": "Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und Beziehung innerhalb der Gruppe festlegen. Aktuell gibt es keine SC-Einträge.",
+    "acceptance": "Für jede teilnehmende Person liegt ein spielbarer Bogen vor; alle haben einen nachvollziehbaren Grund für den Auftrag.",
+    "references": [
+      "overview.gruppe"
+    ],
+    "dependsOn": [
+      "F01"
+    ]
+  },
+  {
+    "id": "F03",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Regelwerk und kurze Einführung vorbereiten",
+    "kind": "Organisation",
+    "action": "How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Proben, Zusammenarbeit und Konflikte vorbereiten.",
+    "acceptance": "Nico kann Regeln in etwa zehn Minuten erklären; benötigte Würfel und Bögen liegen bereit.",
+    "references": [],
+    "dependsOn": [
+      "F02"
+    ]
+  },
+  {
+    "id": "F04",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Falkenrieds Versuch zwischen Quellen abgleichen",
+    "kind": "Inhalt",
+    "action": "Die dokumentierte Entscheidung vom 16.12. mit den aktuellen Daten abgleichen: bemerkt, verschwiegen, als Erschöpfung verharmlost und zur Beobachtung entlassen. Daten enthalten weiterhin den älteren offenen Stand. Dokumentierten Beschluss bestätigen und konsistent übertragen; Datum und Versuchstechnik nicht erfinden.",
+    "acceptance": "F06, obj-versuch, nsc-prof, nsc-johanna, Überblick und Redaktionsnotiz widersprechen einander nicht; bestätigte Entscheidung ist protokolliert.",
+    "references": [
+      "hw-f06",
+      "obj-versuch",
+      "nsc-prof",
+      "nsc-johanna",
+      "notiz-redaktion",
+      "overview.wahrheit"
+    ],
+    "dependsOn": []
+  },
+  {
+    "id": "F05",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Weltregeln und Schutzwirkung verbindlich festhalten",
+    "kind": "Inhalt",
+    "action": "Bindung, Annahme, Sichtbarkeit, Energieentzug, Kommunikation, Trennung, Gefangennahme und Tötung zusammenfassen. Besonders die Grenze der Träne gegenüber der Todesentladung klären.",
+    "acceptance": "Eine kurze konsistente SL-Regelübersicht liegt vor; offene kosmische Hintergründe werden nicht als Regeln gebraucht.",
+    "references": [
+      "notiz-wesen",
+      "overview.enden",
+      "hw-s03",
+      "hw-s04a",
+      "hw-s04b",
+      "hw-f03"
+    ],
+    "dependsOn": []
+  },
+  {
+    "id": "F06",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Warnungen vor unumkehrbaren Folgen angleichen",
+    "kind": "Inhalt",
+    "action": "Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden und Johannas Tod bei Tötung informieren lassen; vorhandene Warntexte nach F05 überarbeiten.",
+    "acceptance": "Eine Gruppe kann die Tragweite ihrer Wahl vor dem Finale erkennen, auch ohne alle Orte zu besuchen.",
+    "references": [
+      "hw-s03",
+      "hw-s04a",
+      "hw-f03",
+      "hw-f04",
+      "hw-s05"
+    ],
+    "dependsOn": [
+      "F05"
+    ]
+  },
+  {
+    "id": "F07",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Zweiten Zugang zum Heimkehrwissen ausarbeiten",
+    "kind": "Inhalt",
+    "action": "S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.",
+    "acceptance": "Bei verpasstem S04b bleibt die freiwillige sichere Lösung über einen tatsächlich zugänglichen zweiten Weg erlernbar.",
+    "references": [
+      "hw-s04b",
+      "hw-g05",
+      "er-heimkehr"
+    ],
+    "dependsOn": [
+      "F05"
+    ]
+  },
+  {
+    "id": "F08",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Gretes Nachricht am Tisch zustellbar machen",
+    "kind": "Inhalt",
+    "action": "Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.",
+    "acceptance": "Der Mittagsimpuls kann die Gruppe plausibel erreichen; Erinnerung ist von tatsächlicher Weitergabe getrennt.",
+    "references": [
+      "hw-s09",
+      "ereignis-grete-mittag",
+      "notiz-ereignis-mittag",
+      "hw-g01"
+    ],
+    "dependsOn": []
+  },
+  {
+    "id": "F09",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Platzhalter konsistent schließen",
+    "kind": "Inhalt",
+    "action": "Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.",
+    "acceptance": "Alle für Freitag benötigten Spielertexte sind frei von unbeabsichtigten Arbeitsklammern; mehrfach verwendete Angaben stimmen überein.",
+    "references": [
+      "hw-b04",
+      "hw-a03",
+      "hw-a05",
+      "hw-s06",
+      "hw-s07",
+      "hw-s09",
+      "hw-h02",
+      "hw-f07",
+      "hw-g02"
+    ],
+    "dependsOn": []
+  },
+  {
+    "id": "F10",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Einstieg und Auftrag spielbereit machen",
+    "kind": "Inhalt",
+    "action": "Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturieren. Drei Startspuren klar anbieten, ohne eine Reihenfolge vorzuschreiben.",
+    "acceptance": "Ein verwendbarer Einstieg mit Vorlese-/Sprechhilfe und erwartbaren Antworten ist vorhanden.",
+    "references": [
+      "ort-leitner",
+      "raum-wohnstube",
+      "overview.aufhaenger"
+    ],
+    "dependsOn": [
+      "F01",
+      "F02",
+      "F03"
+    ]
+  },
+  {
+    "id": "F11",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Spätere Schauplätze redaktionell durchgehen",
+    "kind": "Inhalt",
+    "action": "Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falkenried und Großelternhaus. Zugang zu privaten Unterlagen und Artefakten klären.",
+    "acceptance": "Relevante Aussagen sind eindeutig, zugänglich und mit den beschlossenen Regeln konsistent.",
+    "references": [
+      "ort-rabenau",
+      "ort-kirche",
+      "ort-heller",
+      "ort-falkenried",
+      "ort-land"
+    ],
+    "dependsOn": [
+      "F04",
+      "F05"
+    ]
+  },
+  {
+    "id": "F12",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Finalbegegnung und drei Ausgänge vorbereiten",
+    "kind": "Inhalt",
+    "action": "Johannas Reaktion, Vermittlung zum Wesen, sichtbare Eskalationssignale und Umgang mit alternativen Ideen vorbereiten. Beide müssen freiwillig loslassen; kein festes Kennwort und keine automatische Überreden-Siegbedingung.",
+    "acceptance": "Nico kann Gespräch, freiwillige Trennung, Gefangennahme und gewaltsame Eskalation nachvollziehbar leiten.",
+    "references": [
+      "ort-land",
+      "nsc-johanna",
+      "hw-g03",
+      "hw-g04",
+      "hw-g05",
+      "overview.enden"
+    ],
+    "dependsOn": [
+      "F05",
+      "F06",
+      "F07"
+    ]
+  },
+  {
+    "id": "F13",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Falkenrieds Eingreifen begrenzen",
+    "kind": "Inhalt",
+    "action": "Festlegen, ob und unter welchen Auslösern sie am Freitag selbst handelt. Aufenthalt Johannas nur durch tatsächliche Informationswege erfahren lassen.",
+    "acceptance": "Auslöser, Wissensstand und Ziel ihrer Reaktion sind dokumentiert; kein automatisches Wissen.",
+    "references": [
+      "nsc-prof",
+      "notiz-zeit",
+      "hw-f02",
+      "hw-f03"
+    ],
+    "dependsOn": [
+      "F04",
+      "F12"
+    ]
+  },
+  {
+    "id": "F14",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Zeitbudget und Zwischenabschluss vorbereiten",
+    "kind": "Organisation",
+    "action": "Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun Orte erzwingen. Falls Finale nicht erreicht: passenden Zwischenabschluss anbieten.",
+    "acceptance": "Abendplan enthält Pause, Kontrollpunkt und Schlussmöglichkeit ohne Zwangsführung.",
+    "references": [],
+    "dependsOn": [
+      "F01",
+      "F10",
+      "F12"
+    ]
+  },
+  {
+    "id": "F15",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Echten Geräteaufbau testen",
+    "kind": "Technik",
+    "action": "Aktuellen Electron-Stand mit dem vorgesehenen Spielerdisplay/iPad testen; erweiterten Bildschirm gegenüber eigenständigem WLAN-Zugang unterscheiden. Keine WLAN-Freigabe ungefragt aktivieren.",
+    "acceptance": "Karte, Inventar, Lesbarkeit und getrennte Freigaben funktionieren auf den tatsächlich verwendeten Geräten.",
+    "references": [],
+    "dependsOn": []
+  },
+  {
+    "id": "F16",
+    "priority": "P0",
+    "status": "offen",
+    "title": "Startzustand und Sicherung für Freitag herstellen",
+    "kind": "Technik",
+    "action": "Auf einer Testkopie prüfen, dann vor dem Spiel sichern und gewünschten Anfang in der App einstellen. Bestehende Sitzung steht auf Buchbinderei, Startszene ist bei den Leitners. Testfortschritt nicht in die echte Sitzung übernehmen.",
+    "acceptance": "Passende Sitzung, Tageszeit und Anfangsort sind gewählt; nur beabsichtigte Spielerfreigaben aktiv; aktuelle Sicherung vorhanden.",
+    "references": [
+      "ort-leitner",
+      "state",
+      "sessions"
+    ],
+    "dependsOn": [
+      "F15"
+    ]
+  },
+  {
+    "id": "F17",
+    "priority": "P1",
+    "status": "offen",
+    "title": "F06 als lesbares Handout ausformulieren",
+    "kind": "Inhalt",
+    "action": "Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erstellen; tatsächliche Belege von SL-Wahrheit trennen.",
+    "acceptance": "F06 ist ohne Redaktionskommentare als Fund nutzbar und verrät nur belegbare Tatsachen.",
+    "references": [
+      "hw-f06",
+      "obj-versuch"
+    ],
+    "dependsOn": [
+      "F04"
+    ]
+  },
+  {
+    "id": "F18",
+    "priority": "P1",
+    "status": "offen",
+    "title": "F09 Bibliothekswegweiser fertigstellen",
+    "kind": "Inhalt",
+    "action": "Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis erschließt zunächst nur den Bestand, nicht automatisch das Ritualwissen.",
+    "acceptance": "Der Fund lässt sich beschreiben oder zeigen und führt plausibel zur Bibliothek.",
+    "references": [
+      "hw-f09",
+      "obj-bibkarte"
+    ],
+    "dependsOn": []
+  },
+  {
+    "id": "F19",
+    "priority": "P1",
+    "status": "offen",
+    "title": "Wichtige Fundstücke für Spieler vorbereiten",
+    "kind": "Inhalt",
+    "action": "Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft und Ritualunterlagen ergänzen. Nur die Einladung besitzt bisher Spielerfelder; Illustrationen sind optional.",
+    "acceptance": "Die am Freitag voraussichtlich verwendeten Fundstücke können spoilerfrei übergeben und nachgelesen werden.",
+    "references": [
+      "obj-kal-emil",
+      "obj-berta",
+      "obj-heft",
+      "obj-kal-hanna",
+      "obj-alt",
+      "obj-nacht-kirche"
+    ],
+    "dependsOn": [
+      "F09",
+      "F11"
+    ]
+  },
+  {
+    "id": "F20",
+    "priority": "P1",
+    "status": "offen",
+    "title": "Veraltete App-Aussagen in Abenteuertexten korrigieren",
+    "kind": "Dokumentation",
+    "action": "Überblick, S09 und Mittagsnotiz behaupten noch, Karte oder Ereignisfunktion fehlten. Nur technische Statussätze korrigieren; erzählerische Unsicherheiten nicht beseitigen.",
+    "acceptance": "In aktuellen Arbeitsdokumenten wird eine umgesetzte Funktion nicht mehr als fehlend bezeichnet.",
+    "references": [
+      "overview.verlauf",
+      "overview.notizen",
+      "hw-s09",
+      "notiz-ereignis-mittag"
+    ],
+    "dependsOn": []
+  },
+  {
+    "id": "F21",
+    "priority": "P1",
+    "status": "offen",
+    "title": "Optionalen Kutscherzugang konkretisieren",
+    "kind": "Inhalt",
+    "action": "Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar und wo setzte er Johanna ab? Sonst ausdrücklich optional lassen.",
+    "acceptance": "Ein nutzbarer Zugang liegt vor oder die Quelle ist als nicht benötigte Option zurückgestellt.",
+    "references": [
+      "hw-g02",
+      "nsc-kutscher"
+    ],
+    "dependsOn": [
+      "F09"
+    ]
+  },
+  {
+    "id": "F22",
+    "priority": "P1",
+    "status": "offen",
+    "title": "Wichtige NSC als kurze Spielhilfen vorbereiten",
+    "kind": "Inhalt",
+    "action": "Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna Auftreten, Ziel, Grenze und zentrale Auskunft griffbereit halten.",
+    "acceptance": "Die für den Abend benötigten Personen lassen sich ohne lange Textsuche darstellen.",
+    "references": [
+      "nsc-prof",
+      "nsc-johanna"
+    ],
+    "dependsOn": [
+      "F11"
+    ]
+  },
+  {
+    "id": "F23",
+    "priority": "P1",
+    "status": "offen",
+    "title": "Generalprobe der Ermittlungswege",
+    "kind": "Prüfung",
+    "action": "Buchbinderei zuerst, Blumenhandlung zuerst, Kirche früh/verpasst, Falkenried gemieden und Finale ohne vollständige Beweise gedanklich beziehungsweise auf Testkopie durchgehen.",
+    "acceptance": "Engpässe sind behoben oder mit fairen, plausiblen Ausweichwegen versehen; keine Pflicht alle Hinweise zu finden.",
+    "references": [
+      "hw-s04b",
+      "hw-s09",
+      "hw-f03"
+    ],
+    "dependsOn": [
+      "F06",
+      "F07",
+      "F08",
+      "F12"
+    ]
+  },
+  {
+    "id": "F24",
+    "priority": "P1",
+    "status": "offen",
+    "title": "Ausweichmaterial bereitlegen",
+    "kind": "Organisation",
+    "action": "Wichtige Texte, Regelzettel und Ritualanleitung außerhalb der App lesbar halten; bei Bedarf drucken.",
+    "acceptance": "Ein technischer Ausfall verhindert weder Ermittlungen noch Finale.",
+    "references": [],
+    "dependsOn": [
+      "F03",
+      "F19"
+    ]
+  },
+  {
+    "id": "F25",
+    "priority": "P1",
+    "status": "offen",
+    "title": "Ton und Grenzen der Gruppe absprechen",
+    "kind": "Organisation",
+    "action": "Familientod, Fremdeinfluss, Körperhorror und mögliche tragische Folgen vorab knapp einordnen; Pause-/Stoppsignal vereinbaren.",
+    "acceptance": "Alle kennen Ton und Grenzen des Abends, ohne die Lösung vorwegzunehmen.",
+    "references": [],
+    "dependsOn": [
+      "F01"
+    ]
+  },
+  {
+    "id": "L01",
+    "priority": "P2",
+    "status": "offen",
+    "title": "Weitere Illustrationen ergänzen",
+    "kind": "Gestaltung",
+    "action": "Nach Bedarf verbleibende Gegenstände illustrieren, keine Voraussetzung für Spielertexte.",
+    "acceptance": "Nur bei klarem Mehrwert bearbeiten; keine Verzögerung der Spielvorbereitung.",
+    "references": [],
+    "dependsOn": [
+      "F19"
+    ]
+  },
+  {
+    "id": "L02",
+    "priority": "P2",
+    "status": "offen",
+    "title": "Langfristige Kosmologie und Familiengeschichte vertiefen",
+    "kind": "Inhalt",
+    "action": "Ursache der Konjunktion, genaue Schutzform Falkenrieds und langfristige Verschmelzung später ausarbeiten.",
+    "acceptance": "Erweiterungen widersprechen den Spielregeln des Auftakts nicht.",
+    "references": [
+      "notiz-wesen"
+    ],
+    "dependsOn": [
+      "F05"
+    ]
+  },
+  {
+    "id": "L03",
+    "priority": "P2",
+    "status": "offen",
+    "title": "UI-Restarbeiten und CSS aufräumen",
+    "kind": "Technik",
+    "action": "Doppelte Texte auf voller Hinweisseite und harmlose CSS-Reste bei Gelegenheit bereinigen.",
+    "acceptance": "Nachgewiesener Bediennutzen, vorhandene Tests bestehen.",
+    "references": [],
+    "dependsOn": []
+  },
+  {
+    "id": "L04",
+    "priority": "P2",
+    "status": "offen",
+    "title": "Eigenständigen Spielerzugang planen",
+    "kind": "Technik",
+    "action": "Eigene Spielergeräte sind ein späterer Ausbau. Bestehende WLAN-SL-Oberfläche nicht als begrenzten Spielerzugang ausgeben.",
+    "acceptance": "Eigene Rollen und serverseitig begrenzte Rechte erst bei tatsächlichem Bedarf implementieren.",
+    "references": [],
+    "dependsOn": []
+  },
+  {
+    "id": "L05",
+    "priority": "P2",
+    "status": "offen",
+    "title": "Johannas Hilfesuchversuch hinter Reiters Praxis behandeln",
+    "kind": "Inhalt",
+    "action": "Als Hintergrund belassen oder später einen plausiblen Spielerzugang ausarbeiten; kein vorhandenes Arztwissen behaupten.",
+    "acceptance": "Hintergrundwissen und tatsächlich ermittelbarer Hinweis sind getrennt.",
+    "references": [
+      "notiz-zeit"
+    ],
+    "dependsOn": []
+  },
+  {
+    "id": "L06",
+    "priority": "P2",
+    "status": "offen",
+    "title": "Tatwaffe und Detailzeiten bei Bedarf konkretisieren",
+    "kind": "Inhalt",
+    "action": "Konkreter schwerer Gegenstand und Minutenwerte sind nicht festgelegt. Nur ausarbeiten, wenn im Spiel relevant; entfernte Tatortgegenstände nicht wieder als Funde einführen.",
+    "acceptance": "Keine Widersprüche zum bereinigten Tatort.",
+    "references": [
+      "notiz-zeit",
+      "hw-g03"
+    ],
+    "dependsOn": []
+  }
+]

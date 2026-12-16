@@ -1,0 +1,19 @@
+# Abhängigkeiten
+node_modules/
+
+# Gesamter Datenordner: Abenteuer, Sicherungen, Papierkorb,
+# einstellungen.json mit PIN und Zugangstokens
+data/
+
+# Zwischendateien und Sonstiges
+*.tmp
+*.log
+.env
+Thumbs.db
+desktop.ini
+
+# Kartenmaterial des Wien-Falls (große Originalbilder, Kampagnenmaterial)
+docs/auftraege/kartenmaterial/material/*.png
+
+# Illustrationen aus dem Chat (Kampagnenmaterial)
+docs/bilder/*.png

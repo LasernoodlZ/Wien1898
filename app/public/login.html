@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Spielleiter – Anmelden</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body class="login">
+<form id="f" class="login-box">
+  <h1>Spielleiter</h1>
+  <p class="muted">Gib die PIN ein, die am Laptop unter <em>Einstellungen</em> steht.</p>
+  <input id="pin" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="PIN" autofocus>
+  <button type="submit" class="btn primary">Anmelden</button>
+  <p id="err" class="err" role="alert"></p>
+</form>
+<script>
+  document.getElementById('f').addEventListener('submit', async ev => {
+    ev.preventDefault();
+    const err = document.getElementById('err');
+    err.textContent = '';
+    try {
+      const r = await fetch('/api/login', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ pin: document.getElementById('pin').value.trim() }) });
+      const j = await r.json().catch(() => ({}));
+      if (r.ok) location.href = '/'; else err.textContent = j.error || 'Anmeldung fehlgeschlagen.';
+    } catch (e) { err.textContent = 'Laptop nicht erreichbar.'; }
+  });
+</script>
+</body>
+</html>

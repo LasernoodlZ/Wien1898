@@ -1,0 +1,389 @@
+# Gegenstände
+
+Automatisch erzeugte Lesefassung; alle Felder unverändert aus der Inhaltsquelle. IDs und Felder nicht direkt hier bearbeiten.
+
+<a id="obj-kal-emil"></a>
+
+## Emils Arbeitskalender
+
+ID: `obj-kal-emil` · übergeordnet: –
+
+### fundort
+
+raum-emil
+
+### beschreibung
+
+Zwischen Arbeitsnotizen und Einbandentwürfen.
+
+<a id="obj-berta"></a>
+
+## Bertas Nachricht an Emil
+
+ID: `obj-berta` · übergeordnet: –
+
+### fundort
+
+raum-emil
+
+### beschreibung
+
+Kurze private Nachricht, die Sorge um Hanna ausdrückt.
+
+<a id="obj-heft"></a>
+
+## Emils Beobachtungsheft
+
+ID: `obj-heft` · übergeordnet: –
+
+### fundort
+
+raum-buch-schreib
+
+### beschreibung
+
+Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt.
+
+<a id="obj-einladung"></a>
+
+## Rabenau-Einladung an Emil
+
+ID: `obj-einladung` · übergeordnet: –
+
+### fundort
+
+raum-buch-schreib
+
+### beschreibung
+
+Persönliche Einladung zu einem bereits vergangenen Abend. Auf der Rückseite Emils Vermerk zu Clara und Hanna.
+
+### spielername
+
+Einladung an Emil Leitner
+
+### spielertext
+
+Eine persönliche Einladung auf festem Papier.
+
+### spielerbild
+
+8ecee3f03a8f.png
+
+### notizen
+
+Spielerbeschreibung (16.12.2026): zunächst nur der Anfang, weil die Gruppe anfangs nur die Vorderseite sieht. Vorschlag für später, sobald die Gruppe beide Seiten gesehen hat: „Eine persönliche Einladung auf festem Papier. Auf der Rückseite stehen zwei kurze handschriftliche Zeilen.“ Nicht automatisch ersetzen – sonst verrät die Beschreibung die Rückseite.
+
+<a id="obj-kal-hanna"></a>
+
+## Johannas Taschenkalender
+
+ID: `obj-kal-hanna` · übergeordnet: –
+
+### fundort
+
+raum-blumen-hinten
+
+### beschreibung
+
+Im persönlichen Fach des Holzschranks, zwischen Schürze und Kleinigkeiten. Arbeitsorganisation, Zukunftspläne und Gesprächstermine.
+
+<a id="obj-akte"></a>
+
+## Johannas Patientenvermerk
+
+ID: `obj-akte` · übergeordnet: –
+
+### fundort
+
+raum-reiter-sprechen
+
+### beschreibung
+
+Vertrauliche Unterlage des Arztes; Einsicht nicht automatisch.
+
+<a id="obj-schuld"></a>
+
+## Emils offene Spielrechnung
+
+ID: `obj-schuld` · übergeordnet: –
+
+### fundort
+
+raum-rabenau-papiere
+
+### beschreibung
+
+Privater Schuldschein bzw. Aufstellung. Betrag und Datum noch nicht festgelegt.
+
+<a id="obj-karte"></a>
+
+## Besuchskarte Falkenried
+
+ID: `obj-karte` · übergeordnet: –
+
+### fundort
+
+raum-rabenau-papiere
+
+### beschreibung
+
+Öffentlicher Titel und Korrespondenzadresse; konkrete Adresse noch offen.
+
+<a id="obj-alt"></a>
+
+## Überlieferung vom nächtlichen Gast
+
+ID: `obj-alt` · übergeordnet: –
+
+### fundort
+
+raum-register
+
+### beschreibung
+
+Alte Abhandlung mit Zeichnung einer natürlichen Glasröhre sowie Abschnitten zu Bindung, Schutz, Heimkehr und Gefangennahme. Exaktes Alter und Herkunft noch offen.
+
+<a id="obj-schrift"></a>
+
+## Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen
+
+ID: `obj-schrift` · übergeordnet: –
+
+### fundort
+
+raum-register
+
+### beschreibung
+
+Jüngere Schrift von Prof. Dr. von Falkenried. Öffentlicher Titel ohne privaten Vornamen. Materialzeichnungen und Korrespondenzadresse.
+
+<a id="obj-nacht-kirche"></a>
+
+## Nachtgeflecht aus St. Severin
+
+ID: `obj-nacht-kirche` · übergeordnet: –
+
+### fundort
+
+raum-register
+
+### beschreibung
+
+Altes Original eines schlafschützenden Anhängers. Lokales mobiles Gefängnis, keine Verbindung zu Falkenrieds Infrastruktur. Genauer Fundbehälter und endgültiges Aussehen offen.
+
+### regeln
+
+Zwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+### notizen
+
+Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+<a id="obj-traene"></a>
+
+## Träne der Gnade bei Heller
+
+ID: `obj-traene` · übergeordnet: –
+
+### fundort
+
+raum-heller
+
+### beschreibung
+
+Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.
+
+### regeln
+
+Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.
+
+<a id="obj-nacht-bib"></a>
+
+## Nachtgeflecht aus der Bibliothek
+
+ID: `obj-nacht-bib` · übergeordnet: –
+
+### fundort
+
+raum-falkenried-bib
+
+### beschreibung
+
+Weiteres altes Original. Lokales mobiles Gefängnis, unabhängig vom veränderten Transferexemplar.
+
+### regeln
+
+Zwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+### notizen
+
+Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+<a id="obj-nacht-prof"></a>
+
+## Falkenrieds Transfer-Nachtgeflecht
+
+ID: `obj-nacht-prof` · übergeordnet: –
+
+### fundort
+
+nsc-prof
+
+### beschreibung
+
+Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten.
+
+### regeln
+
+Gleiche Ausführung und Schutzwarnungen wie beim alten Ritual. Bei Erfolg Transfer des Schleierträgers in Falkenrieds vorbereitete Infrastruktur.
+
+Zwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+### notizen
+
+Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+<a id="obj-transfer"></a>
+
+## Aufzeichnung zum verbundenen Fangexemplar
+
+ID: `obj-transfer` · übergeordnet: –
+
+### fundort
+
+raum-falkenried-labor
+
+### beschreibung
+
+Technische Notiz zum Unterschied zwischen lokalem Einschließen und Transfer.
+
+<a id="obj-versuch"></a>
+
+## Aufzeichnungen zum Geschwisterversuch
+
+ID: `obj-versuch` · übergeordnet: –
+
+### fundort
+
+raum-falkenried-labor
+
+### beschreibung
+
+Noch nicht abschließend formulierter Entwurf. Ob Falkenried die fortbestehende Bindung bewusst zuließ, ist offen.
+
+<a id="obj-brief-clara"></a>
+
+## Privater Brief an Clara
+
+ID: `obj-brief-clara` · übergeordnet: –
+
+### fundort
+
+raum-falkenried-privat
+
+### beschreibung
+
+Brief und zugehöriger Umschlag stellen die Verbindung vom privaten Vornamen zum öffentlichen Titel her. Absender und genauer Inhalt sind Entwurf.
+
+<a id="obj-bibkarte"></a>
+
+## Karte zur Bibliotheksablage
+
+ID: `obj-bibkarte` · übergeordnet: –
+
+### fundort
+
+raum-falkenried-empfang
+
+### beschreibung
+
+Karte/Verweis zur Bibliothek als unabhängige Spur zum alten Fangexemplar. Genaue Gestaltung und Fundposition sind noch offen. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben.
+

@@ -1,0 +1,2277 @@
+# Abenteuer: Wien 1898 · Der Fall Leitner
+Exportiert: 2026-12-16T14:03:14.430Z
+Regelwerk: How to be a Hero (favorisiert; Vorbereitung regelneutral)
+Gruppe: 3–5 Personen; derzeit 5. Anfänger, erste Sitzung 3–5 Stunden.
+Ton: Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik.
+Tageszeiten: morgens, vormittags, mittags, nachmittags, abends, nachts
+
+## Aufhänger
+Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben; ein voller Zwischentag liegt hinter der Familie.
+
+## Wahrheit
+Emil beobachtete seine veränderte Schwester, erkannte in der Konfrontation den Schleierträger und wollte die Bindung kappen. Unter dessen Einfluss schlug Johanna mit übermenschlicher Kraft zu und tötete ihn. Sie floh aus Panik. Das neutrale Wesen will überleben. Emil hatte aufgrund seiner Spielverluste ein bezahltes Forschungsangebot von Prof. Dr. von Falkenried für beide angenommen. Sie wählte die Geschwister wegen ihrer engen Beziehung. Konkreter Versuch und damaliger Kenntnisstand noch offen.
+
+## Verlauf
+Start im Elternhaus → drei offene Spuren: Buchbinderei, Blumenhandlung, Reiter. Buchbinderei ermöglicht später Rabenau; Blumenhandlung öffnet St. Severin. Kirche führt unabhängig zu Heller und Falkenried und enthält altes Fangexemplar und Warnungen. Johanna fährt erst mittags ins Umland; späterer Reisehinweis und Eltern verknüpfen das Dorf mit dem Großelternhaus. Finale dort nach Ermittlungsfortschritt; Reihenfolge flexibel.
+
+Ab der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. Aufpoppen in der App noch umzusetzen; bis dahin manuell anhand dieser Notiz.
+
+## Enden
+1. Freiwillige beidseitige geschützte Trennung: Wesen kehrt durch Loslassen selbst heim, Johanna bleibt unversehrt. Tragik um Emil bleibt.
+2. Gefangennahme: altes Nachtgeflecht = mobiles Gefängnis; Falkenrieds modifiziertes Exemplar = Transfer in ihre Infrastruktur. Mit Träne sicher, ohne sie dauerhafter Seelenschaden: Johanna lebt lange, tief deprimiert und verändert bei erhaltenem Lebenswillen.
+3. Tötung des gebundenen Wesens: vollständiger Energierückfluss, Johanna stirbt in einer Lichtexplosion.
+Andere Lösungswege und Zwischenenden entscheidet Nico situativ.
+
+## Notizen
+Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf; keine Karte oder automatischen Ereignisse. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet.
+
+# Schauplatz: Wohn- und Geschäftshaus Leitner
+ID: ort-leitner
+Kurz: Familienauftrag und drei erste Ermittlungswege.
+
+## Vorlesetext
+Vor euch steht ein gepflegtes, zweistöckiges Bürgerhaus. Im Erdgeschoss liegen hinter breiten Schaufenstern ordentlich ausgelegte Stoffballen. Neben dem Geschäft führt eine eigene Tür zu den Wohnräumen hinauf. Das Messing am Eingang ist blank geputzt; auf dem Namensschild steht Leitner.
+
+## Beschreibung
+Unten Tuchgeschäft, Kontor und Lager; darüber die Wohnung von Leopold, Marianne, Emil und Johanna. Die Kinder wohnen noch zu Hause und wollen mit Unterstützung der Eltern selbstständig werden. Spielbeginn am übernächsten Morgen nach Emils Tod. Ein voller Tag für erste amtliche Schritte liegt dazwischen. Die Eltern fühlen sich mit ihrer Sorge nicht verstanden.
+
+Aktuell maßgeblich: Leiche, Tatwaffe und untersuchungsrelevante Gegenstände sind entfernt. Zum Tathergang zählen hier die Berichte der Eltern. Kein weiterer forensischer Hinweis in der Wohnstube.
+
+**Weiterführende Spuren für die Spielleitung:** [[Buchbinderei Emil Leitner]], [[Blumenhandlung Kern]], [[Praxis Dr. Ferdinand Reiter]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Wohnstube der Leitners
+ID: raum-wohnstube
+Schauplatz: Wohn- und Geschäftshaus Leitner
+
+## Beschreibung
+Die Eltern empfangen die befreundete Gruppe. Die Stube vermittelt die Leere nach Emils Tod. Der Zustand ist kein zusätzliches kriminaltechnisches Rätsel. Die Eltern waren bei der Tat nicht anwesend.
+
+# Szene: Emils Zimmer
+ID: raum-emil
+Schauplatz: Wohn- und Geschäftshaus Leitner
+
+## Beschreibung
+Einbandentwürfe und persönliche Arbeitsunterlagen. Arbeitskalender und Bertas Nachricht öffnen Buchbinderei und Blumenhandlung. Hier liegt keine Rabenau-Einladung.
+
+# Szene: Johannas Zimmer
+ID: raum-johanna
+Schauplatz: Wohn- und Geschäftshaus Leitner
+
+## Beschreibung
+Persönlicher Wohnraum. Noch keine zusätzlichen konkreten Hinweise ausgearbeitet.
+
+# Schauplatz: Buchbinderei Emil Leitner
+ID: ort-buch
+Kurz: Moser, Emils Sorge um Hanna und private Unterlagen.
+
+## Vorlesetext
+Eine Toreinfahrt führt euch in einen kleinen Innenhof. Hinter den Fenstern der Buchbinderei stehen Bücher und einzelne Einbandmuster. Als ihr die Tür öffnet, riecht ihr Leder, Papier und Leim. Hinter dem Tresen stapeln sich Aufträge; aus dem Arbeitsraum hört ihr das Schaben eines Werkzeugs.
+
+## Beschreibung
+Kleiner eigener Betrieb im Innenhof, wenige Gehminuten vom Elternhaus. Emil hat das Handwerk erlernt und möchte mit der Werkstatt auf eigenen Beinen stehen. Franz Moser hält den Betrieb nach seinem Tod provisorisch am Laufen. Zugang zu privaten Geschäftspapieren verlangt eine glaubwürdige Begründung. Die Blumenhandlung bleibt eine naheliegende Spur; die Einladung ermöglicht Rabenau, erzwingt aber keinen sofortigen Besuch.
+
+**Weiterführende Spuren für die Spielleitung:** [[Blumenhandlung Kern]], [[Haus Rabenau]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Kundenraum der Buchbinderei
+ID: raum-buch-vorn
+Schauplatz: Buchbinderei Emil Leitner
+
+## Beschreibung
+Tresen, Musterbände und Auftragsregal. Kunden warten auf zugesagte Arbeiten.
+
+# Szene: Arbeitsraum der Buchbinderei
+ID: raum-buch-werk
+Schauplatz: Buchbinderei Emil Leitner
+
+## Beschreibung
+Pressen, Schneidetisch, Werkbänke, Geruch nach Papier, Leder und Leim. Moser versucht einen Auftrag fertigzustellen.
+
+# Szene: Schreibzimmer der Buchbinderei
+ID: raum-buch-schreib
+Schauplatz: Buchbinderei Emil Leitner
+
+## Beschreibung
+Hinterer Schreib- und Lagerbereich mit Emils privaten Papieren, Beobachtungsheft und Einladung. Moser schützt die Unterlagen der Kunden.
+
+# Schauplatz: Blumenhandlung Kern
+ID: ort-blumen
+Kurz: Johannas Veränderung und ihr abgebrochener Kontakt zu St. Severin.
+
+## Vorlesetext
+Zwischen den benachbarten Geschäften fällt ein Schaufenster voller Blumen ins Auge. Über der Tür steht Blumenhandlung Kern. Drinnen stehen Eimer dicht nebeneinander, auf einem Tisch liegen Bänder und frisches Grün. Es riecht nach feuchter Erde und angeschnittenen Stielen. Hinter dem Tresen führt ein schmaler Durchgang weiter nach hinten.
+
+## Beschreibung
+Kleines Verkaufsgeschäft mit Belieferung durch Gärtnereien, kein eigener großer Anbau. Alois Kern, Berta Seidel, Johanna und Rosa Fink arbeiten versetzt; meist sind zwei anwesend. Johanna träumt von einem eigenen Geschäft.
+
+**Weiterführende Spuren für die Spielleitung:** [[St. Severin mit Pfarrhaus und Registratur]], [[Praxis Dr. Ferdinand Reiter]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Verkaufsraum der Blumenhandlung
+ID: raum-blumen-vorn
+Schauplatz: Blumenhandlung Kern
+
+## Beschreibung
+Schaufenster, Blumenstände und Tresen. Berta und Rosa erinnern sich an Johannas Arbeitsalltag.
+
+# Szene: Arbeitsraum der Blumenhandlung
+ID: raum-blumen-hinten
+Schauplatz: Blumenhandlung Kern
+
+## Beschreibung
+Bindetisch und Wasserstelle, dahinter kühles Lager und winziger Hof. Im schmalen Holzschrank befinden sich persönliche Fächer.
+
+# Schauplatz: Praxis Dr. Ferdinand Reiter
+ID: ort-reiter
+Kurz: Ärztlicher Zweifel an der Wucht des Schlages und Johannas frühere Beschwerden.
+
+## Vorlesetext
+Ein kleines Schild neben der Haustür nennt Dr. Ferdinand Reiter. Seine Praxis liegt im ersten Stock eines gepflegten Wohnhauses. Oben führt die Tür in ein Wartezimmer mit einer Reihe von Stühlen, einer Garderobe und einem Kachelofen. Hinter einer geschlossenen Tür hört ihr gedämpfte Stimmen.
+
+## Beschreibung
+Erster Stock eines gepflegten Wohnhauses. Reiter ist langjähriger Familienarzt. Sein Wissen bleibt auf zwei medizinische Themen begrenzt. Er kennt keine Erklärung durch Schleierträger und liefert keine frühe Verbindung zur Forscherin. Vertraulichkeit ist eine soziale Hürde; gute Gründe können zur Auskunft führen.
+
+**Weiterführende Spuren für die Spielleitung:** [[Wohn- und Geschäftshaus Leitner]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Wartezimmer bei Reiter
+ID: raum-reiter-warten
+Schauplatz: Praxis Dr. Ferdinand Reiter
+
+## Beschreibung
+Stühle, Garderobe, Ofen und Zeitschriften. Agnes organisiert Termine und Hausbesuche.
+
+# Szene: Sprechzimmer bei Reiter
+ID: raum-reiter-sprechen
+Schauplatz: Praxis Dr. Ferdinand Reiter
+
+## Beschreibung
+Vertrauliches Gespräch und verschlossene Patientenunterlagen. Keine frei ausliegenden Akten.
+
+# Schauplatz: Haus Rabenau
+ID: ort-rabenau
+Kurz: Privater Gesellschaftskreis, Glücksspiel und Emils Kontakt zur Forscherin.
+
+## Vorlesetext
+Das Haus Rabenau steht etwas von der Straße zurück. Ein schmiedeeisernes Tor gibt den Blick auf einen gepflegten Zugang und eine breite Eingangstür frei. Hinter den hohen Fenstern hängen schwere Vorhänge. Neben der Tür sitzt ein blank polierter Klingelzug. Vom Eingang aus ist vom übrigen Haus wenig zu sehen.
+
+## Beschreibung
+Privathaus des Kaufmanns Theodor Rabenau. Ausgewählte Gäste essen gemeinsam, sprechen über Geschäfte, Kunst und die Stadt und spielen anschließend Karten um erhebliche Summen. Bewohntes Haus mit Porträts, benutzten Büchern und vertrauten Plätzen. Emil suchte Anerkennung und verlor Geld. Geld allein verschafft keinen automatischen Zutritt. Empfehlung, Familienauftrag, Einladung oder ein gut begründetes dringliches Anliegen können helfen.
+
+**Weiterführende Spuren für die Spielleitung:** [[Wohn- und Forschungshaus Falkenried]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+## Je nach Tageszeit
+morgens: Entwurf: Rabenau im Kontor; Herr Eder führt den Haushalt. Gespräch im Empfangszimmer möglich.
+mittags: Lieferungen und Vorbereitungen. Eder kann eine Nachricht oder einen Abendtermin vermitteln.
+abends: Rabenau und gegebenenfalls Gäste sind anwesend; Gespräch, Teilnahme an der Gesellschaft und private Unterlagen haben unterschiedliche Zugangshürden.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Empfangszimmer Rabenau
+ID: raum-rabenau-empfang
+Schauplatz: Haus Rabenau
+
+## Beschreibung
+Tagsüber Gespräch mit Eder; er kennt Gäste und Besuche, aber nicht die gesamten Spielverluste oder Versuche.
+
+# Szene: Salon Rabenau
+ID: raum-rabenau-salon
+Schauplatz: Haus Rabenau
+
+## Beschreibung
+Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen.
+
+# Szene: Private Unterlagen Rabenau
+ID: raum-rabenau-papiere
+Schauplatz: Haus Rabenau
+
+## Beschreibung
+Geschäftliche und persönliche Korrespondenz. Nicht frei zugänglich; Einsicht nach Vertrauen, Verhandlung oder eigenem Vorgehen.
+
+# Schauplatz: St. Severin mit Pfarrhaus und Registratur
+ID: ort-kirche
+Kurz: Familienvertrauter, alte Schutzüberlieferung und Wege zu Heller und Falkenried.
+
+## Vorlesetext
+St. Severin steht an einem kleinen Vorplatz, über den Schritte und einzelne Gesprächsfetzen zu euch herübertragen. Die schwere Kirchentür ist vom häufigen Gebrauch dunkel und glatt geworden. Daneben liegt der Eingang zum Pfarrhaus. Im Kirchenraum dahinter riecht es nach Kerzenwachs; zwischen den Bankreihen fällt Licht auf abgetretene Steinplatten.
+
+## Beschreibung
+Fiktiver Kirchenentwurf in Wien. Konrad Auer kennt alle vier Leitners seit Jahren. Emils Beichte ist geschützt und kein notwendiger Lösungsweg. Johannas Gespräche waren gewöhnliche vertrauliche Gespräche außerhalb einer Beichte. Alte Überlieferungen enthalten Teilwissen, keine allwissende Erklärung der Sphären.
+
+**Weiterführende Spuren für die Spielleitung:** [[Hellers Naturalienhandlung]], [[Wohn- und Forschungshaus Falkenried]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+**Späte Spur ab Mittag:** [[S09 · Grete beobachtet die Abfahrt]] wird als neues Wissen verfügbar. [[Mittagsereignis · Gretes Nachricht]] beschreibt, wie die Information die Gruppe erreicht. Morgens und vormittags dieses Wissen nicht ausgeben.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Kirchenraum St. Severin
+ID: raum-kirche
+Schauplatz: St. Severin mit Pfarrhaus und Registratur
+
+## Beschreibung
+Holzbänke, Seitenaltäre und Kerzen. Johanna versuchte hier am Spielmorgen Hilfe zu suchen, ging jedoch wieder.
+
+# Szene: Amtszimmer im Pfarrhaus
+ID: raum-pfarr
+Schauplatz: St. Severin mit Pfarrhaus und Registratur
+
+## Beschreibung
+Vertrauliche Gespräche mit Konrad. Alltag mit Hilfsgüterverteilung, Besuchern und wartenden Anliegen.
+
+# Szene: Registratur St. Severin
+ID: raum-register
+Schauplatz: St. Severin mit Pfarrhaus und Registratur
+
+## Beschreibung
+Enge trockene Sammlung von Kirchenbüchern, Briefen, Nachlässen und älteren Berichten. Grete kennt die Bestände.
+
+# Szene: Vorplatz St. Severin
+ID: raum-kirchvorplatz
+Schauplatz: St. Severin mit Pfarrhaus und Registratur
+
+## Beschreibung
+Umfeld des späteren Abfahrtsbeobachtens. Ein Kutscher ist ein optionaler weiterer Ermittlungsansatz, keine immer anwesende Auskunftsperson.
+
+# Schauplatz: Hellers Naturalienhandlung
+ID: ort-heller
+Kurz: Träne der Gnade als natürliches Fundstück erkennen und beschaffen.
+
+## Vorlesetext
+Hellers Schaufenster ist bis in die Ecken gefüllt: Muscheln, versteinerte Abdrücke und Gesteinsstücke mit kleinen handgeschriebenen Schildern. Im Laden drängen sich Vitrinen und Schubladenschränke. Auf einem Arbeitstisch liegen eine Lupe, eine Waage und ein aufgeschlagenes Buch. Größere Holzkisten lassen nur einen schmalen Weg zwischen den Möbeln frei.
+
+## Beschreibung
+Schmales Geschäft mit Muscheln, Fossilien, Gesteinen, Präparaten, Vitrinen und Schubladen. Heller ist ein erfahrener Händler. Er kennt die übernatürliche Funktion nicht. Er erhält den Vorrat über einen Kontaktmann; hinter der Versorgung steht die Forscherin, ohne dass er sie direkt kennt. Er verrät seine Quelle nicht. Die Gruppe muss diese Lieferkette nicht aufdecken.
+
+**Weiterführende Spuren für die Spielleitung:** [[St. Severin mit Pfarrhaus und Registratur]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Verkaufs- und Arbeitstisch Heller
+ID: raum-heller
+Schauplatz: Hellers Naturalienhandlung
+
+## Beschreibung
+Handbeschriftete Schilder, Lupen, Waage und Literatur. Heller erklärt ungewöhnliche Naturformen, wenn echtes Interesse besteht.
+
+# Schauplatz: Wohn- und Forschungshaus Falkenried
+ID: ort-falkenried
+Kurz: Eine kundige Forscherin mit eigener Agenda und zugänglicheren oder verborgenen Quellen.
+
+## Vorlesetext
+Hinter einer Mauer liegt ein Garten mit älteren Bäumen. Ein Kiesweg führt zu einer großzügigen Villa, deren Fassade stellenweise vom Efeu verdeckt wird. Seitlich schließt sich ein schlichterer Anbau mit hohen Fenstern an. An der Eingangstür nennt ein kleines Schild Prof. Dr. von Falkenried.
+
+## Beschreibung
+Ältere Familienvilla mit ummauertem Garten, teilweise für Forschung umgebaut. Prof. Dr. von Falkenried ist aufmerksam und gesellschaftlich sicher. Sie gesteht einer zufälligen Ermittlergruppe weder Schuld noch Versuchszusammenhänge. Sie möchte die Gruppe beobachten und glaubt, bei einem Scheitern selbst eingreifen zu können.
+
+Konkrete Hilfe im Gespräch erst gegen den Aufenthaltsort Johannas: Sie begründet dies mit der Vorbereitung und Einschätzung der Situation. Das ist ihre soziale Bedingung, keine zusätzliche kosmische Ritualvoraussetzung. Unabhängige Quellen in Kirche und Bibliothek bleiben möglich. Wer weit genug ins Haus gelangt, kann theoretisch die ganze Wahrheit finden. Noch nicht formulierte Dokumente dürfen nicht als fertig ausgearbeitete Hinweise behandelt werden.
+
+**Weiterführende Spuren für die Spielleitung:** [[Hellers Naturalienhandlung]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Salon Falkenried
+ID: raum-falkenried-empfang
+Schauplatz: Wohn- und Forschungshaus Falkenried
+
+## Beschreibung
+Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch.
+
+# Szene: Bibliothek Falkenried
+ID: raum-falkenried-bib
+Schauplatz: Wohn- und Forschungshaus Falkenried
+
+## Beschreibung
+Fachliteratur und Familienbestand. Altes originales Nachtgeflecht, Ritualüberlieferung und Karte zur passenden Ablage. Zugang durch soziales Vorgehen, Erkundung oder andere plausible Ideen.
+
+# Szene: Forschungsanbau Falkenried
+ID: raum-falkenried-labor
+Schauplatz: Wohn- und Forschungshaus Falkenried
+
+## Beschreibung
+Vorbereitung und Untersuchungsräume, technische Aufzeichnungen und Transferinfrastruktur. Zutritt und Fundbedingungen situativ.
+
+# Szene: Privates Arbeitszimmer Falkenried
+ID: raum-falkenried-privat
+Schauplatz: Wohn- und Forschungshaus Falkenried
+
+## Beschreibung
+Korrespondenz und private Dokumente können den Vornamen Clara mit dem öffentlichen Titel verbinden.
+
+# Schauplatz: Ehemaliges Haus der Großeltern
+ID: ort-land
+Kurz: Johannas später Rückzugsort und bevorzugter Finalschauplatz.
+
+## Vorlesetext
+Etwas abseits des Dorfes steht ein kleines Haus mit verputzten Wänden und hölzernen Fensterläden. Ein niedriger Zaun umgibt den Garten; hinter dem Haus wachsen alte Obstbäume. Der schmale Weg endet an einer schlichten Haustür. Von hier aus könnt ihr nicht erkennen, ob jemand im Inneren ist.
+
+## Beschreibung
+Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.
+
+Johanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorfname und Fahrzeit bleiben offen.
+
+## Je nach Tageszeit
+morgens: Johanna ist noch nicht hier.
+mittags: Arbeitsentwurf: Sie bricht nach ihren gescheiterten Kontaktversuchen mit einer Kutsche auf.
+nachmittags: Arbeitsentwurf: Johanna erreicht das Haus.
+abends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Verlauf und Eingreifen der Professorin noch offen.
+
+## Notizen
+Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
+
+Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+# Szene: Stube im Großelternhaus
+ID: raum-land-stube
+Schauplatz: Ehemaliges Haus der Großeltern
+
+## Beschreibung
+Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf.
+
+# NSC: Agnes Winter
+ID: nsc-agnes
+Rolle: 43, Empfang und Praxisorganisation
+Haltung: neutral
+Status: aktiv
+Ort: Wartezimmer bei Reiter
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Den Praxisbetrieb ordnen.
+
+## Weiß
+Kein zusätzliches frei verfügbares Hinweiswissen ausgearbeitet. Nicht automatisch Kenntnis anderer Quellen voraussetzen.
+
+# NSC: Alois Kern
+ID: nsc-kern
+Rolle: 48, Inhaber der Blumenhandlung
+Haltung: neutral
+Status: aktiv
+Ort: Verkaufsraum der Blumenhandlung
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Den Laden führen und Johanna nicht vorschnell verurteilen.
+
+## Weiß
+Kein zusätzliches frei verfügbares Hinweiswissen ausgearbeitet. Nicht automatisch Kenntnis anderer Quellen voraussetzen.
+
+# NSC: Berta Seidel
+ID: nsc-berta
+Rolle: 34, erfahrene Mitarbeiterin
+Haltung: neutral
+Status: aktiv
+Ort: Verkaufsraum der Blumenhandlung
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Verstehen, was mit Hanna geschah.
+
+## Weiß
+[[K01 · Johannas frühere Pläne]]
+Bedingung: Nach Hanna vor der Veränderung fragen.
+„Sie wollte genau wissen, wie wir die Preise rechnen und was beim Einkauf übrig bleibt. Sie hatte schon Pläne für etwas Eigenes. Nicht bloß Träume; sie hat gerechnet und gefragt und ausprobiert. Es hat ihr Freude gemacht.“
+
+[[K02 · Die Veränderung im Arbeitsalltag]]
+Bedingung: Sorge ernst nehmen und nach konkreten Veränderungen fragen.
+„Sie war langsamer und oft erschöpft. Aber sie wusste genau, was sie tat. Einmal sagte sie zu mir: Ich möchte mich doch darauf freuen. Ich verstehe nicht, weshalb es sich so weit weg anfühlt.“
+
+[[K05 · Berta über die Gesprächstermine]]
+Bedingung: Den Kalender oder ihre Dienstabsprachen ansprechen.
+„Ich habe abends übernommen, damit sie zu Pfarrer Auer gehen konnte. Später sagte sie, sie brauche die Gespräche nicht mehr. Ich dachte, vielleicht hätte sie dort etwas gefunden, das ihr hilft.“
+
+# NSC: Dr. Ferdinand Reiter
+ID: nsc-reiter
+Rolle: 54, Familienarzt
+Haltung: neutral
+Status: aktiv
+Ort: Sprechzimmer bei Reiter
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Verantwortlich Auskunft geben, Schweigepflicht und berechtigte Sorge abwägen.
+
+## Weiß
+[[R01 · Reiters Einschätzung der Todesverletzung]]
+Bedingung: Vertrauen und einen nachvollziehbaren Grund für vertrauliche Auskunft schaffen.
+„Emil starb an einer schweren Kopfverletzung durch einen stumpfen Gegenstand. Die Wucht dieses Angriffs hat mich überrascht. Johanna hatte wenige Tage zuvor hier gesessen und mir erzählt, dass ihr selbst vertraute Tätigkeiten zunehmend schwerfielen. Ich kann Ihnen nicht sagen, dass sie den Schlag unmöglich geführt haben kann. Aber ich bekomme diese beiden Beobachtungen schwer zusammen.“
+
+# NSC: Emil Leitner
+ID: nsc-emil
+Rolle: 23, Buchbinder; verstorbener Bruder
+Haltung: neutral
+Status: tot
+Ort: Emils Zimmer
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Vor seinem Tod: Johanna verstehen und retten.
+
+## Weiß
+Kein zusätzliches frei verfügbares Hinweiswissen ausgearbeitet. Nicht automatisch Kenntnis anderer Quellen voraussetzen.
+
+## Geheimnis
+Spielverluste und eigenes Interesse an der bezahlten Teilnahme. Liebt seine Schwester; die Schuld daran verstärkt seine Sorge.
+
+# NSC: Ernst Heller
+ID: nsc-heller
+Rolle: 61, Naturalienhändler
+Haltung: neutral
+Status: aktiv
+Ort: Verkaufs- und Arbeitstisch Heller
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Sachkundig beraten und verkaufen.
+
+## Weiß
+[[H01 · Bestimmung des Fundstücks]]
+Bedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.
+„Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“
+
+## Geheimnis
+Kennt weder die Wirkung der Träne noch die Professorin direkt. Kontaktmann bleibt unbenannt; Quelle wird nicht preisgegeben.
+
+# NSC: Franz Moser
+ID: nsc-moser
+Rolle: 56, erfahrener Buchbinder
+Haltung: neutral
+Status: aktiv
+Ort: Arbeitsraum der Buchbinderei
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Zugesagte Arbeiten beenden und Emils Unterlagen schützen.
+
+## Weiß
+[[B01 · Moser über die Geschwister]]
+Bedingung: Glaubwürdig erklären, weshalb die Gruppe nach Johanna sucht.
+„Sie kam öfter vorbei, brachte ihm etwas zu essen oder wollte sehen, was er gerade machte. Sie hat sich wirklich dafür interessiert. Manchmal haben sie sich geneckt. Aber wenn Emil etwas gelungen war, hat sie sich fast mehr gefreut als er.“
+
+[[B02 · Emils veränderte Arbeitszeiten]]
+Bedingung: Nach Veränderungen in den letzten Tagen fragen.
+„Er ging früher und holte die Arbeit abends nach. Das kannte ich von ihm nicht. Einmal sagte er, er müsse nach Hanna sehen. Als ich fragte, was los sei, meinte er nur, er müsse es erst selbst verstehen.“
+
+[[B06 · Berta hatte Emil gesucht]]
+Bedingung: Nach Emils Sorge oder möglichen weiteren Gesprächspartnern fragen.
+„Berta aus dem Blumenladen war einmal hier, als Emil nicht da war. Sie wollte wissen, ob mir an Hanna etwas aufgefallen sei. Wenn ihr verstehen wollt, wie das angefangen hat, würde ich dort fragen.“
+
+# NSC: Georg Weiss
+ID: nsc-georg
+Rolle: 29, technische Forschungsunterstützung
+Haltung: neutral
+Status: aktiv
+Ort: Forschungsanbau Falkenried
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Der Professorin dienen und die Arbeit zuverlässig ausführen.
+
+## Weiß
+[[F08 · Georgs eindeutige Loyalität]]
+Bedingung: Mit Georg sprechen und seine Haltung zur Professorin erfragen.
+„Ich kenne sie seit Jahren. Wenn sie sagt, dass sie die Lage beherrscht, dann vertraue ich darauf. Sagen Sie mir, was Sie brauchen; ich werde es mit ihr abstimmen.“
+
+## Geheimnis
+Kennt sie seit Jahren, absolut loyal, hat nie an ihr gezweifelt. Konkreter Umfang seines Wissens offen.
+
+# NSC: Herr Eder
+ID: nsc-eder
+Rolle: Hausdiener bei Rabenau
+Haltung: neutral
+Status: aktiv
+Ort: Empfangszimmer Rabenau
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Haushalt und Gäste schützen, berechtigte Anliegen vermitteln.
+
+## Weiß
+[[A01 · Eder erinnert sich an Emil]]
+Bedingung: Tagsüber mit glaubwürdigem Anlass vorsprechen; etwa Einladung oder Familienauftrag.
+„Herr Leitner war mehrmals hier zu Gast. Bei einem seiner letzten Besuche fragte er ausdrücklich, ob Frau Professor von Falkenried schon eingetroffen sei. Er wartete noch eine Weile auf sie.“
+
+# NSC: Ida Brunner
+ID: nsc-ida
+Rolle: 48, langjährige Haushaltsführung
+Haltung: neutral
+Status: aktiv
+Ort: Salon Falkenried
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Besuche und Alltag organisieren.
+
+## Weiß
+Kein zusätzliches frei verfügbares Hinweiswissen ausgearbeitet. Nicht automatisch Kenntnis anderer Quellen voraussetzen.
+
+## Geheimnis
+Persönlich loyal, darf im Alltag widersprechen; keine vollständige Mitwisserschaft festgelegt.
+
+# NSC: Johanna Leitner
+ID: nsc-johanna
+Aliase: Hanna
+Rolle: 20, Blumenverkäuferin; vermisste Schwester
+Haltung: neutral
+Status: verschwunden
+Ort: Stube im Großelternhaus
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Hilfe finden; Angst vor den Folgen von Emils Tod.
+
+## Weiß
+[[G03 · Johanna erinnert sich an den Schlag]]
+Bedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen.
+„Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“
+
+[[G04 · Das Wesen will bleiben und überleben]]
+Bedingung: Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.
+Johanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“
+
+[[G05 · Loslassen statt Vernichtung]]
+Bedingung: Über Johanna Verständnis, Sicherheit und eine freiwillige Alternative vermitteln.
+Mögliche Annäherung im Gespräch, kein festes Kennwort: „Du musst nicht sterben. Aber du kannst nicht bei ihr bleiben, ohne ihr weiter zu nehmen. Wir wollen, dass ihr beide leben könnt.“
+
+Johanna muss selbst loslassen wollen. Über sie muss auch das Wesen eine Rückkehr als Überleben verstehen und freiwillig zustimmen.
+
+## Geheimnis
+Tötete Emil unter Einfluss der bestehenden Bindung. Noch weitgehend klar, aber verändert. Hoher fiktionaler Lebenswillenvorrat; keine rasche natürliche Erschöpfungsfrist.
+
+## Zeitplan
+morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
+vormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
+mittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.
+nachmittags: [[Stube im Großelternhaus]]
+abends: [[Stube im Großelternhaus]]
+
+# NSC: Johannas Schleierträger
+ID: nsc-wesen
+Rolle: Neutrales Individuum einer fremden Spezies
+Haltung: neutral
+Status: aktiv
+Ort: Stube im Großelternhaus
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Überleben und seinen Wirt schützen.
+
+## Weiß
+Kein zusätzliches frei verfügbares Hinweiswissen ausgearbeitet. Nicht automatisch Kenntnis anderer Quellen voraussetzen.
+
+## Geheimnis
+Keine böse Gesamtabsicht. Bindung als höchster Wert; greift bei absichtlicher äußerer Trennung an, sofern keine Absicherung dies während des Rituals verhindert.
+
+## Zeitplan
+morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
+vormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
+mittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.
+nachmittags: [[Stube im Großelternhaus]]
+abends: [[Stube im Großelternhaus]]
+
+# NSC: Kutscher der Fahrt ins Umland
+ID: nsc-kutscher
+Rolle: Optionaler Zeuge; Name und Auffindbarkeit offen
+Haltung: neutral
+Status: aktiv
+Ort: Vorplatz St. Severin
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Seiner Arbeit nachgehen.
+
+## Weiß
+[[G02 · Bestätigung durch den Kutscher]]
+Bedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
+„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“
+
+## Zeitplan
+morgens: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.
+vormittags: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.
+mittags: Fahrt nach [Ortschaft], nicht stationär am Vorplatz.
+nachmittags: Aufenthaltsort und Rückkehr offen; nur nach plausibler Suche verfügbar.
+abends: Aufenthaltsort offen.
+
+# NSC: Leopold Leitner
+ID: nsc-leopold
+Rolle: 51, Tuchhändler und Vater
+Haltung: neutral
+Status: aktiv
+Ort: Wohnstube der Leitners
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Johanna finden lassen und die Ereignisse unvoreingenommen ansehen lassen.
+
+## Weiß
+[[L01 · Bericht der Eltern zur Todesnacht]]
+Bedingung: Den Auftrag und die Ereignisse erfragen.
+Leopold: „Wir waren an dem Abend bei Bekannten eingeladen. Emil und Johanna blieben zu Hause. Als wir zurückkamen, fanden wir ihn in der Wohnstube. Wir haben nach Johanna gerufen und das Haus durchsucht. Sie war fort.“
+
+Marianne: „Ich kann euch nicht sagen, was zwischen ihnen geschehen ist. Ich war nicht dabei.“
+
+[[L03 · Der Arzt war in der Todesnacht da]]
+Bedingung: Nach den ersten Schritten nach dem Auffinden fragen.
+„Wir haben sofort nach Doktor Reiter schicken lassen. Er kam noch am Abend. Ich weiß kaum noch, was er uns alles gesagt hat. Er kennt unsere Kinder seit Jahren. Vielleicht kann er euch besser erklären, was geschehen ist.“
+
+# NSC: Margarete Hofer
+ID: nsc-grete
+Aliase: Grete Hofer, Grete
+Rolle: 62, Pfarrhaus und Registratur
+Haltung: neutral
+Status: aktiv
+Ort: Registratur St. Severin
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Die Bestände pflegen und bei berechtigter Suche helfen.
+
+## Weiß
+[[S09 · Grete beobachtet die Abfahrt]]
+Bedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.
+**Gretes Beobachtung**
+
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“
+
+**Nachricht, falls die Gruppe bereits weitergezogen ist**
+
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+
+Grete Hofer, St. Severin
+
+# NSC: Marianne Leitner
+ID: nsc-marianne
+Rolle: 47, Mutter; Geschäftskorrespondenz und Hilfe im Viertel
+Haltung: neutral
+Status: aktiv
+Ort: Wohnstube der Leitners
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Ihre Tochter lebend zurückbekommen und verstehen, was geschehen ist.
+
+## Weiß
+[[L02 · Ein gutes Geschwisterverhältnis]]
+Bedingung: Nach dem Verhältnis der Geschwister und früheren Streitigkeiten fragen.
+„Natürlich haben sie sich auch einmal gestritten. Emil konnte hartnäckig sein, und Hanna wusste sich zu wehren. Aber sie haben einander vertraut. Wenn sie etwas bedrückte, war er meist der Erste, mit dem sie sprach.“
+
+[[G01 · Marianne kennt das Haus im genannten Dorf]]
+Bedingung: Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Familienbesitz fragen.
+„Dort steht das Haus meiner Eltern. Es gehört inzwischen uns. Hanna kennt es seit ihrer Kindheit. Wenn sie einen Ort gesucht hat, an dem sie sich verbergen und trotzdem zu Hause fühlen kann …“
+
+# NSC: Pfarrer Konrad Auer
+ID: nsc-konrad
+Rolle: 59, langjähriger Vertrauter der Familie
+Haltung: neutral
+Status: aktiv
+Ort: Amtszimmer im Pfarrhaus
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Johanna helfen und Vertraulichkeit wahren.
+
+## Weiß
+[[S01 · Konrads Gespräche mit Johanna]]
+Bedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nicht um Emils geschützte Beichte.
+„Sie beschrieb eine Nähe, die ihr guttat und sie zugleich veränderte. Ich fragte sie, ob sie noch frei entscheiden könne und ob diese Nähe sie schwäche. Danach hatte ich das Gefühl, sie glaube, ich wolle ihr etwas nehmen. Sie kam nicht mehr.“
+
+[[S07 · Konrad empfiehlt Heller]]
+Bedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.
+„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“
+
+[[S08 · Konrads unsichere Sichtung]]
+Bedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.
+„Heute Morgen stand eine junge Frau eine Weile abseits. Ein Mantel, den ich an Johanna nicht kannte. Ich war gerade im Gespräch und dachte erst später, sie könnte es gewesen sein. Als ich wieder hinsah, war sie fort.“
+
+## Geheimnis
+Emils Beichte zu Glücksspiel und Geldsorgen wird nicht weitergegeben. Nicht als verpflichtenden Hinweisweg verwenden.
+
+# NSC: Prof. Dr. von Falkenried
+ID: nsc-prof
+Aliase: Clara, Clara von Falkenried
+Rolle: Forscherin, erste übergreifende Antagonistin
+Haltung: neutral
+Status: aktiv
+Ort: Salon Falkenried
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Die Gruppe beobachten, Daten und Kontrolle gewinnen.
+
+## Weiß
+[[F01 · Die vorsichtige Expertin]]
+Bedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworten.
+„Ich wäre vorsichtig, aus diesen Berichten bereits eine Erklärung abzuleiten. Doch es gibt ältere Beschreibungen von Erscheinungen, die nur einzelne Menschen wahrnehmen. Wenn Ihre Beobachtungen zutreffen, wäre es unklug, die Verbindung gewaltsam zu lösen.“
+
+[[F02 · Ihr Preis ist Johannas Aufenthaltsort]]
+Bedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.
+„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“
+
+## Geheimnis
+Clara ist ihr privater Vorname. Forschung aus Fürsorge begonnen, später gegenseitige parasitäre Symbiose mit einem anderen Schleierträger. Kenntnis des Fortbestands von Johannas Bindung beim Versuch noch offen.
+
+# NSC: Rosa Fink
+ID: nsc-rosa
+Rolle: 17, Hilfskraft und Botengängerin
+Haltung: neutral
+Status: aktiv
+Ort: Verkaufsraum der Blumenhandlung
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Ihre Beobachtung erklären dürfen, ohne ausgelacht zu werden.
+
+## Weiß
+[[K03 · Rosas Beobachtung]]
+Bedingung: Rosa nach ungewöhnlichen Situationen fragen, ohne sie lächerlich zu machen.
+„Sie sah hinter mich, als wäre jemand hereingekommen, den sie gut kennt. Ganz freundlich. Ich habe mich umgedreht, aber da war niemand. Als ich sie fragte, sagte sie, es sei nichts.“
+
+# NSC: Theodor Rabenau
+ID: nsc-rabenau
+Rolle: Kaufmann und Gastgeber
+Haltung: neutral
+Status: aktiv
+Ort: Salon Rabenau
+Hebel: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.
+
+## Will
+Helfen, ohne den privaten Kreis öffentlich bloßzustellen.
+
+## Weiß
+[[A02 · Rabenau über Emils Ehrgeiz]]
+Bedingung: Persönliches Gespräch, besonders abends; Diskretion glaubhaft machen.
+„Er wollte zeigen, dass er hierhergehörte. Ein junger Mann mit einem eigenen Geschäft, guten Ideen und zu wenig Geduld. Beim Spiel hat er sich ausgerechnet, ein guter Abend könne die schlechten ausgleichen. Das tut er selten.“
+
+[[A04 · Das Angebot der Professorin]]
+Bedingung: Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.
+„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“
+
+## Geheimnis
+Weiß von Spielverlusten und Begegnung mit der Professorin, nicht von der gesamten übernatürlichen Versuchswahrheit.
+
+## Zeitplan
+morgens: Entwurf: außer Haus im Kontor.
+vormittags: Entwurf: außer Haus im Kontor.
+mittags: Entwurf: im Kontor.
+abends: [[Salon Rabenau]]
+
+# Hinweis: A01 · Eder erinnert sich an Emil
+ID: hw-a01
+Art: echt
+Fundort: Herr Eder
+Führt zu: Emil verkehrte im Haus Rabenau
+Bedingung: Tagsüber mit glaubwürdigem Anlass vorsprechen; etwa Einladung oder Familienauftrag.
+
+## Inhalt
+„Herr Leitner war mehrmals hier zu Gast. Bei einem seiner letzten Besuche fragte er ausdrücklich, ob Frau Professor von Falkenried schon eingetroffen sei. Er wartete noch eine Weile auf sie.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Eder kennt keine vollständigen Spielkonten oder Versuchsinhalte. Konkrete Beobachtung ist Entwurf.
+
+# Hinweis: A02 · Rabenau über Emils Ehrgeiz
+ID: hw-a02
+Art: echt
+Fundort: Theodor Rabenau
+Führt zu: Emil verschwieg Spielverluste
+Bedingung: Persönliches Gespräch, besonders abends; Diskretion glaubhaft machen.
+
+## Inhalt
+„Er wollte zeigen, dass er hierhergehörte. Ein junger Mann mit einem eigenen Geschäft, guten Ideen und zu wenig Geduld. Beim Spiel hat er sich ausgerechnet, ein guter Abend könne die schlechten ausgleichen. Das tut er selten.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+# Hinweis: A03 · Die offene Spielrechnung
+ID: hw-a03
+Art: echt
+Fundort: Emils offene Spielrechnung
+Führt zu: Emil verschwieg Spielverluste
+Bedingung: Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen gelangen.
+
+## Inhalt
+Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].
+
+Ausgleich bis [Datum].
+
+[Unterschrift Emil Leitner]
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Betrag, Datierung und genaue Rechtsform offen. Keine historische Vertragsbehauptung.
+
+# Hinweis: A04 · Das Angebot der Professorin
+ID: hw-a04
+Art: echt
+Fundort: Theodor Rabenau
+Führt zu: Falkenried warb das Geschwisterpaar an
+Bedingung: Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.
+
+## Inhalt
+„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Rabenau kann weder den genauen Versuch noch dessen Folgen erklären.
+
+# Hinweis: A05 · Die Besuchskarte
+ID: hw-a05
+Art: echt
+Fundort: Besuchskarte Falkenried
+Führt zu: Die Besuchskarte vermittelt Falkenrieds Adresse
+Bedingung: Nach Kontaktmöglichkeit fragen oder entsprechende Korrespondenz einsehen.
+
+## Inhalt
+Prof. Dr. von Falkenried
+[Korrespondenzadresse in Wien]
+Besuche nach Vereinbarung.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Öffentlicher Titel ohne Clara. Noch keine reale Adresse festlegen.
+
+# Hinweis: B01 · Moser über die Geschwister
+ID: hw-b01
+Art: echt
+Fundort: Franz Moser
+Führt zu: Die Geschwister vertrauten einander
+Bedingung: Glaubwürdig erklären, weshalb die Gruppe nach Johanna sucht.
+
+## Inhalt
+„Sie kam öfter vorbei, brachte ihm etwas zu essen oder wollte sehen, was er gerade machte. Sie hat sich wirklich dafür interessiert. Manchmal haben sie sich geneckt. Aber wenn Emil etwas gelungen war, hat sie sich fast mehr gefreut als er.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: B02 · Emils veränderte Arbeitszeiten
+ID: hw-b02
+Art: echt
+Fundort: Franz Moser
+Führt zu: Emil beobachtete Hanna aus Sorge
+Bedingung: Nach Veränderungen in den letzten Tagen fragen.
+
+## Inhalt
+„Er ging früher und holte die Arbeit abends nach. Das kannte ich von ihm nicht. Einmal sagte er, er müsse nach Hanna sehen. Als ich fragte, was los sei, meinte er nur, er müsse es erst selbst verstehen.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: B03 · Emils Beobachtungen
+ID: hw-b03
+Art: echt
+Fundort: Emils Beobachtungsheft
+Führt zu: Emil beobachtete Hanna aus Sorge
+Bedingung: Moser durch einen glaubwürdigen Familienauftrag oder ein überzeugendes Anliegen zur Einsicht bewegen.
+
+## Inhalt
+**D−8**
+Hanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.
+
+**D−6**
+Nach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.
+
+**D−4**
+Heute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.
+
+**D−3**
+Sie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+Relative Datumszeichen vor dem Handout durch Kalenderdaten ersetzen. Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.
+
+# Hinweis: B04 · Vergangene Einladung nach Rabenau
+ID: hw-b04
+Art: echt
+Fundort: Rabenau-Einladung an Emil
+Führt zu: Emil verkehrte im Haus Rabenau
+Bedingung: Die privaten Unterlagen im Schreibzimmer einsehen.
+
+## Inhalt
+Lieber Herr Leitner,
+
+ich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].
+
+Mit verbindlichen Grüßen
+Theodor Rabenau
+[Adresse]
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+Datum liegt zurück. Keine zusätzliche Mahnung und kein unmittelbar bevorstehender Termin, der die Gruppe sofort nach Rabenau drängt.
+
+# Hinweis: B05 · Clara auf der Rückseite
+ID: hw-b05
+Art: echt
+Fundort: Rabenau-Einladung an Emil
+Führt zu: Clara ist ein privater Kontaktname
+Bedingung: Die Einladung umdrehen.
+
+## Inhalt
+Mit Clara sprechen.
+Wegen Hanna nachfragen.
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+Eine handschriftliche Notiz auf demselben Gegenstand wie B04. Noch kein Nachweis ihres vollständigen Namens.
+
+# Hinweis: B06 · Berta hatte Emil gesucht
+ID: hw-b06
+Art: echt
+Fundort: Franz Moser
+Führt zu: In der Blumenhandlung nachfragen
+Bedingung: Nach Emils Sorge oder möglichen weiteren Gesprächspartnern fragen.
+
+## Inhalt
+„Berta aus dem Blumenladen war einmal hier, als Emil nicht da war. Sie wollte wissen, ob mir an Hanna etwas aufgefallen sei. Wenn ihr verstehen wollt, wie das angefangen hat, würde ich dort fragen.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: F01 · Die vorsichtige Expertin
+ID: hw-f01
+Art: echt
+Fundort: Prof. Dr. von Falkenried
+Führt zu: Prof. Dr. von Falkenried kennt Schutzüberlieferungen
+Bedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworten.
+
+## Inhalt
+„Ich wäre vorsichtig, aus diesen Berichten bereits eine Erklärung abzuleiten. Doch es gibt ältere Beschreibungen von Erscheinungen, die nur einzelne Menschen wahrnehmen. Wenn Ihre Beobachtungen zutreffen, wäre es unklug, die Verbindung gewaltsam zu lösen.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Kein Geständnis, keine automatische Bestätigung der Versuchsteilnahme. Sie erfragt zunächst, was die Gruppe tatsächlich weiß.
+
+# Hinweis: F02 · Ihr Preis ist Johannas Aufenthaltsort
+ID: hw-f02
+Art: echt
+Fundort: Prof. Dr. von Falkenried
+Führt zu: Die Professorin verlangt Johannas Aufenthaltsort
+Bedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.
+
+## Inhalt
+„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Wahre Absicht nur SL: Kontrolle, Zugang und Beobachtung. Ort ist ihre Bedingung, keine Ritualregel. Das allein beweist den Transfer noch nicht.
+
+# Hinweis: F03 · Konkrete Anleitung nach Offenlegung des Ortes
+ID: hw-f03
+Art: echt
+Fundort: Falkenrieds Transfer-Nachtgeflecht
+Führt zu: Ein Nachtgeflecht kann das Wesen binden
+Bedingung: Johannas tatsächlichen Aufenthaltsort mitteilen; danach Gespräch mit der Professorin und Aushändigung ihres Exemplars. Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
+
+## Inhalt
+„Zwei Menschen, zwischen denen bereits eine Beziehung besteht, müssen den Text gemeinsam sprechen. Legen Sie die Glasröhre vorher im selben Raum auf den Boden, eine Öffnung nach unten. Ohne diese Absicherung riskieren Sie eine Verletzung, die den Körper überdauert. Und töten Sie das Wesen nicht, solange es gebunden ist.“
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Professorin offenbart nicht freiwillig, dass ihr Exemplar in ihre Infrastruktur überträgt. Ihre Warnungen sind sachlich brauchbar.
+
+Kombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein durch Diebstahl erworbener Anhänger allein ist keine automatisch mitgelieferte Anleitung.
+
+# Hinweis: F04 · Unabhängige Ritualquelle in der Bibliothek
+ID: hw-f04
+Art: echt
+Fundort: Nachtgeflecht aus der Bibliothek
+Führt zu: Ein Nachtgeflecht kann das Wesen binden
+Bedingung: Zugang zur Bibliothek und zur alten Überlieferung erhalten oder selbst erkunden.
+
+## Inhalt
+**Alte Anleitung zum Original**
+
+Zwei miteinander verbundene Menschen geben dem Gast gemeinsam Aufnahme im Anhänger. Der Gast bleibt bei diesem Geflecht, auch wenn man es fortträgt. Die Träne sei zuvor bereitgelegt, damit die bisher gebundene Seele unversehrt bleibt.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Unabhängiger Weg ohne Standortpreis an Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln.
+
+# Hinweis: F05 · Technischer Vergleich der Fangexemplare
+ID: hw-f05
+Art: echt
+Fundort: Aufzeichnung zum verbundenen Fangexemplar
+Führt zu: Falkenrieds Fangexemplar dient einem Transfer
+Bedingung: An Unterlagen im Forschungsanbau gelangen und sie lesen.
+
+## Inhalt
+Das alte Exemplar hält den aufgenommenen Gast örtlich am Anhänger fest. Die verbundene Fassung dient dagegen dem Übergang in die vorbereitete Aufnahme. Der mitgeführte Anhänger ist Zugang, nicht dauernder Verwahrungsort.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Nicht freiwillig ausgehändigtes Geständnis. Sprache und genauer Träger des Dokuments sind Entwurf.
+
+# Hinweis: F06 · Versuchsunterlagen zu den Geschwistern
+ID: hw-f06
+Art: echt
+Fundort: Aufzeichnungen zum Geschwisterversuch
+Führt zu: Falkenried warb das Geschwisterpaar an
+Bedingung: Die einschlägigen privaten Forschungsaufzeichnungen entdecken.
+
+## Inhalt
+**Ausformulierter Teil – Vorschlag**
+
+Leitner, Emil und Johanna. Auffallend enge und beständige Geschwisterbeziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen.
+
+**Noch offen:** genaue Versuchsanordnung, Verlauf und ob die fortbestehende Bindung bemerkt oder bewusst zugelassen wurde.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Kein fertiges Handout über Falkenrieds damaligen Kenntnisstand. Die frühere mögliche Formulierung einer bewusst fortgesetzten Bindung wird bis zur Entscheidung nicht als Tatsache importiert.
+
+# Hinweis: F07 · Clara und der öffentliche Titel
+ID: hw-f07
+Art: echt
+Fundort: Privater Brief an Clara
+Führt zu: Clara ist Prof. Dr. von Falkenried
+Bedingung: Brief samt zugehörigem Umschlag in privaten Papieren finden.
+
+## Inhalt
+**Umschlag**
+An Prof. Dr. von Falkenried
+[Adresse]
+
+**Briefentwurf**
+Liebe Clara,
+
+der junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine zusätzliche Einnahme. Von seiner Schwester erzählt er mit großer Zuneigung. Ich verstehe, weshalb dich die beiden interessieren. Termine besprich bitte unmittelbar mit ihm.
+
+Theodor
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Identifikation über zusammengehörigen Umschlag und Brief. Persönliche Vertrautheit des Absenders bleibt Entwurf.
+
+# Hinweis: F08 · Georgs eindeutige Loyalität
+ID: hw-f08
+Art: echt
+Fundort: Georg Weiss
+Führt zu: Georg vertraut der Professorin vorbehaltlos
+Bedingung: Mit Georg sprechen und seine Haltung zur Professorin erfragen.
+
+## Inhalt
+„Ich kenne sie seit Jahren. Wenn sie sagt, dass sie die Lage beherrscht, dann vertraue ich darauf. Sagen Sie mir, was Sie brauchen; ich werde es mit ihr abstimmen.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Kein versteckter Zweifler und kein automatisch verfügbarer Verräter. Aussage beweist ihre Kompetenz nicht, sondern zeigt seine Haltung.
+
+# Hinweis: F09 · Karte zur Bibliothek
+ID: hw-f09
+Art: echt
+Fundort: Karte zur Bibliotheksablage
+Führt zu: Ein Verweis führt zum alten Bibliotheksbestand
+Bedingung: Die Karte finden; eine Wahrnehmungsprobe kann nach Ermessen der SL Kontext liefern.
+
+## Inhalt
+Noch kein endgültiger Wortlaut: Die Karte weist auf die Bibliothek und den Bestand mit dem alten Nachtgeflecht und seiner Anleitung.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Bewusst als offener Textentwurf übernommen. Fundposition und Gestaltung gemeinsam festlegen; keine neue fertige Rätselmechanik erfinden.
+
+# Hinweis: G01 · Marianne kennt das Haus im genannten Dorf
+ID: hw-g01
+Art: echt
+Fundort: Marianne Leitner
+Führt zu: Die Familie besitzt im genannten Dorf ein vertrautes Haus
+Bedingung: Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Familienbesitz fragen.
+
+## Inhalt
+„Dort steht das Haus meiner Eltern. Es gehört inzwischen uns. Hanna kennt es seit ihrer Kindheit. Wenn sie einen Ort gesucht hat, an dem sie sich verbergen und trotzdem zu Hause fühlen kann …“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Kein früher routinemäßiger Hinweis. Ehrliche Antwort auf direkte Fragen bleibt möglich.
+
+# Hinweis: G02 · Bestätigung durch den Kutscher
+ID: hw-g02
+Art: echt
+Fundort: Kutscher der Fahrt ins Umland
+Führt zu: Eine junge Frau fuhr in das genannte Dorf
+Bedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
+
+## Inhalt
+„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Optionale Bestätigung, kein notwendiger Flaschenhals. Person, Auffindbarkeit und Absetzpunkt noch offen; nicht als bereits anwesenden Zeugen im Haus behandeln.
+
+# Hinweis: G03 · Johanna erinnert sich an den Schlag
+ID: hw-g03
+Art: echt
+Fundort: Johanna Leitner
+Führt zu: Johanna berichtet von Emils Rettungsversuch und ihrem Schlag
+Bedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen.
+
+## Inhalt
+„Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Kein exakter Gegenstand abschließend festgelegt. Die Eltern konnten das nicht beobachten.
+
+# Hinweis: G04 · Das Wesen will bleiben und überleben
+ID: hw-g04
+Art: echt
+Fundort: Johanna Leitner
+Führt zu: Es besteht eine angenommene Bindung
+Bedingung: Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.
+
+## Inhalt
+Johanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Das Wesen spricht nicht gewöhnlich hörbar; Johanna übersetzt seine Gefühle und umgekehrt ihre Worte in Beziehung und Emotion.
+
+# Hinweis: G05 · Loslassen statt Vernichtung
+ID: hw-g05
+Art: echt
+Fundort: Johanna Leitner
+Führt zu: Beide müssen dem Loslassen zustimmen
+Bedingung: Über Johanna Verständnis, Sicherheit und eine freiwillige Alternative vermitteln.
+
+## Inhalt
+Mögliche Annäherung im Gespräch, kein festes Kennwort: „Du musst nicht sterben. Aber du kannst nicht bei ihr bleiben, ohne ihr weiter zu nehmen. Wir wollen, dass ihr beide leben könnt.“
+
+Johanna muss selbst loslassen wollen. Über sie muss auch das Wesen eine Rückkehr als Überleben verstehen und freiwillig zustimmen.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Erfolg hängt von Interaktion ab. Mit Träne sichere Heimkehr; freiwilliges Lösen bewirkt Rückkehr selbst. Keine automatisierte Überreden-Siegbedingung.
+
+# Hinweis: H01 · Bestimmung des Fundstücks
+ID: hw-h01
+Art: echt
+Fundort: Ernst Heller
+Führt zu: Heller kann das natürliche Material bestimmen
+Bedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.
+
+## Inhalt
+„Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Heller kennt keine übernatürliche Funktion. Kein unfreiwilliges Wissen über Falkenried zuschreiben.
+
+# Hinweis: H02 · Das passende Exemplar
+ID: hw-h02
+Art: echt
+Fundort: Träne der Gnade bei Heller
+Führt zu: Ein passendes Konjunktionsfulgurit ist beschaffbar
+Bedingung: Passendes Stück ansehen und erwerben oder auf andere plausible Weise bekommen.
+
+## Inhalt
+**Sammlungsschild – Entwurf**
+
+Konjunktionsfulgurit
+Röhrenförmige natürliche Glasbildung
+[Inventarnummer] · [Preis]
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Gegenstand ist beschaffbar. Das Etikett selbst erklärt keine Magie; die Verwendung stammt aus anderen Quellen. Lieferkette muss nicht ermittelt werden.
+
+# Hinweis: K01 · Johannas frühere Pläne
+ID: hw-k01
+Art: echt
+Fundort: Berta Seidel
+Führt zu: Johanna hatte konkrete Zukunftspläne
+Bedingung: Nach Hanna vor der Veränderung fragen.
+
+## Inhalt
+„Sie wollte genau wissen, wie wir die Preise rechnen und was beim Einkauf übrig bleibt. Sie hatte schon Pläne für etwas Eigenes. Nicht bloß Träume; sie hat gerechnet und gefragt und ausprobiert. Es hat ihr Freude gemacht.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: K02 · Die Veränderung im Arbeitsalltag
+ID: hw-k02
+Art: echt
+Fundort: Berta Seidel
+Führt zu: Johannas Antrieb schwand bei klarem Denken
+Bedingung: Sorge ernst nehmen und nach konkreten Veränderungen fragen.
+
+## Inhalt
+„Sie war langsamer und oft erschöpft. Aber sie wusste genau, was sie tat. Einmal sagte sie zu mir: Ich möchte mich doch darauf freuen. Ich verstehe nicht, weshalb es sich so weit weg anfühlt.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: K03 · Rosas Beobachtung
+ID: hw-k03
+Art: echt
+Fundort: Rosa Fink
+Führt zu: Johanna nahm eine andere Anwesenheit wahr
+Bedingung: Rosa nach ungewöhnlichen Situationen fragen, ohne sie lächerlich zu machen.
+
+## Inhalt
+„Sie sah hinter mich, als wäre jemand hereingekommen, den sie gut kennt. Ganz freundlich. Ich habe mich umgedreht, aber da war niemand. Als ich sie fragte, sagte sie, es sei nichts.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: K04 · Johannas Taschenkalender
+ID: hw-k04
+Art: echt
+Fundort: Johannas Taschenkalender
+Führt zu: Johanna suchte und beendete Gespräche in St. Severin
+Bedingung: Mit Berta oder Kern die begründete Suche besprechen und Zugang zu Hannas persönlichem Fach erhalten.
+
+## Inhalt
+**D−15:** Vormittags im Geschäft. Nachmittags übernimmt Berta.
+**D−13:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.
+**D−11:** Entwürfe für kleinen eigenen Stand weiterrechnen.
+**D−9:** Lieferung annehmen. Rosa hilft beim Austragen.
+**D−7:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.
+**D−6:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.
+**D−5:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.
+**D−4:** Konrad Auer – abgesagt.
+**D−3:** Im Geschäft. Bestellung vorbereiten.
+**D−2:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+Datumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.
+
+# Hinweis: K05 · Berta über die Gesprächstermine
+ID: hw-k05
+Art: echt
+Fundort: Berta Seidel
+Führt zu: Johanna suchte und beendete Gespräche in St. Severin
+Bedingung: Den Kalender oder ihre Dienstabsprachen ansprechen.
+
+## Inhalt
+„Ich habe abends übernommen, damit sie zu Pfarrer Auer gehen konnte. Später sagte sie, sie brauche die Gespräche nicht mehr. Ich dachte, vielleicht hätte sie dort etwas gefunden, das ihr hilft.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: L01 · Bericht der Eltern zur Todesnacht
+ID: hw-l01
+Art: echt
+Fundort: Leopold Leitner
+Führt zu: Der Auftrag und die Ausgangslage
+Bedingung: Den Auftrag und die Ereignisse erfragen.
+
+## Inhalt
+Leopold: „Wir waren an dem Abend bei Bekannten eingeladen. Emil und Johanna blieben zu Hause. Als wir zurückkamen, fanden wir ihn in der Wohnstube. Wir haben nach Johanna gerufen und das Haus durchsucht. Sie war fort.“
+
+Marianne: „Ich kann euch nicht sagen, was zwischen ihnen geschehen ist. Ich war nicht dabei.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+Die Eltern sind keine Augenzeugen der Tat. Ihre Bitte: Johanna finden und die Ereignisse noch einmal unvoreingenommen ansehen.
+
+# Hinweis: L02 · Ein gutes Geschwisterverhältnis
+ID: hw-l02
+Art: echt
+Fundort: Marianne Leitner
+Führt zu: Die Geschwister vertrauten einander
+Bedingung: Nach dem Verhältnis der Geschwister und früheren Streitigkeiten fragen.
+
+## Inhalt
+„Natürlich haben sie sich auch einmal gestritten. Emil konnte hartnäckig sein, und Hanna wusste sich zu wehren. Aber sie haben einander vertraut. Wenn sie etwas bedrückte, war er meist der Erste, mit dem sie sprach.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: L03 · Der Arzt war in der Todesnacht da
+ID: hw-l03
+Art: echt
+Fundort: Leopold Leitner
+Führt zu: Reiter untersuchte Emil in der Todesnacht
+Bedingung: Nach den ersten Schritten nach dem Auffinden fragen.
+
+## Inhalt
+„Wir haben sofort nach Doktor Reiter schicken lassen. Er kam noch am Abend. Ich weiß kaum noch, was er uns alles gesagt hat. Er kennt unsere Kinder seit Jahren. Vielleicht kann er euch besser erklären, was geschehen ist.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: L04a · Arbeitsnotiz zu Moser
+ID: hw-l04a
+Art: echt
+Fundort: Emils Arbeitskalender
+Führt zu: Emils Arbeitsunterlagen führen zur Werkstatt
+Bedingung: Mit Einverständnis der Eltern Emils Zimmer und die Arbeitsunterlagen ansehen.
+
+## Inhalt
+„Mit Moser die ausstehenden Zahlungen durchgehen. Rechnungsbuch liegt hinten in der Werkstatt.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: L04b · Bertas Bitte
+ID: hw-l04b
+Art: echt
+Fundort: Bertas Nachricht an Emil
+Führt zu: In der Blumenhandlung nachfragen
+Bedingung: Die private Nachricht in Emils Zimmer lesen.
+
+## Inhalt
+Lieber Emil,
+
+könntest du einmal bei uns vorbeikommen? Ich mache mir um Hanna Sorgen. Sie bemüht sich sehr, aber sie ist in letzter Zeit oft so erschöpft.
+
+Bitte sprich zunächst mit mir. Ich möchte nicht, dass sie glaubt, wir würden hinter ihrem Rücken über sie reden.
+
+Berta
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+Falls die Gruppe Berta nicht zuordnen kann, können die Eltern sie als Kollegin aus der Blumenhandlung identifizieren. Das ist vorhandene Familienkenntnis, kein zusätzlicher Geheimhinweis.
+
+# Hinweis: R01 · Reiters Einschätzung der Todesverletzung
+ID: hw-r01
+Art: echt
+Fundort: Dr. Ferdinand Reiter
+Führt zu: Wucht und Erschöpfung passen schwer zusammen
+Bedingung: Vertrauen und einen nachvollziehbaren Grund für vertrauliche Auskunft schaffen.
+
+## Inhalt
+„Emil starb an einer schweren Kopfverletzung durch einen stumpfen Gegenstand. Die Wucht dieses Angriffs hat mich überrascht. Johanna hatte wenige Tage zuvor hier gesessen und mir erzählt, dass ihr selbst vertraute Tätigkeiten zunehmend schwerfielen. Ich kann Ihnen nicht sagen, dass sie den Schlag unmöglich geführt haben kann. Aber ich bekomme diese beiden Beobachtungen schwer zusammen.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: R02 · Johannas früherer Praxisbesuch
+ID: hw-r02
+Art: echt
+Fundort: Johannas Patientenvermerk
+Führt zu: Johannas Antrieb schwand bei klarem Denken
+Bedingung: Reiter entscheidet nach überzeugender Begründung, was er berichten oder zeigen kann. Keine frei zugängliche Akte.
+
+## Inhalt
+**Patientenvermerk – Johanna Leitner, D−7**
+
+Zunehmende Ermüdung und nachlassender Antrieb. Vertraute Tätigkeiten werden als anstrengender empfunden. Im Gespräch aufmerksam und geordnet. Äußert selbst Sorge über die Veränderung ihres Befindens. Ursache bislang ungeklärt.
+
+**Mögliche mündliche Ergänzung:** „Sie wusste, dass sich etwas verändert hatte, und konnte es beschreiben. Sie kam nicht, weil andere sie geschickt hatten. Sie wollte selbst eine Erklärung.“
+
+## Notizen
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: S01 · Konrads Gespräche mit Johanna
+ID: hw-s01
+Art: echt
+Fundort: Pfarrer Konrad Auer
+Führt zu: Es besteht eine angenommene Bindung
+Bedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nicht um Emils geschützte Beichte.
+
+## Inhalt
+„Sie beschrieb eine Nähe, die ihr guttat und sie zugleich veränderte. Ich fragte sie, ob sie noch frei entscheiden könne und ob diese Nähe sie schwäche. Danach hatte ich das Gefühl, sie glaube, ich wolle ihr etwas nehmen. Sie kam nicht mehr.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Abbruchmotiv bleibt Deutung und Entwurf, keine zweifelsfreie Diagnose des Pfarrers.
+
+# Hinweis: S02 · Vom Gast, der bei den Schlafenden bleibt
+ID: hw-s02
+Art: echt
+Fundort: Überlieferung vom nächtlichen Gast
+Führt zu: Es besteht eine angenommene Bindung
+Bedingung: Grete oder Konrad um passende Überlieferungen bitten und die Abhandlung lesen.
+
+## Inhalt
+Wo der Gast Aufnahme findet, bleibt er bei dem, der ihm geantwortet hat. Seine Nähe mag Trost sein, doch der Mensch wird müde und verliert die Freude an dem, was ihm einst lieb war.
+
+Wer das Band von außen zerreißen will, ruft die Abwehr des Gastes hervor.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Alte Überlieferung als Teilwissen; Annahme der Bindung ist nötig, bloßes Sehen nicht.
+
+# Hinweis: S03 · Die Träne als Schutz
+ID: hw-s03
+Art: echt
+Fundort: Überlieferung vom nächtlichen Gast
+Führt zu: Die Träne schützt vor dem Rückstoß
+Bedingung: Den Schutzabschnitt mit der Zeichnung der Glasröhre lesen.
+
+## Inhalt
+Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei. Lege zuvor eine Träne der Gnade zu Boden, ihren offenen Mund nach unten, damit der Mensch an seiner Seele unversehrt bleibe.
+
+Sie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Schutzfunktion in spielbarer Klarheit. Bei Handoutgestaltung Zeichnung noch ergänzen.
+
+# Hinweis: S04a · Warnung vor Tötung
+ID: hw-s04a
+Art: echt
+Fundort: Überlieferung vom nächtlichen Gast
+Führt zu: Tötung setzt die gespeicherte Energie frei
+Bedingung: Die Warnung in der alten Abhandlung lesen.
+
+## Inhalt
+Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+# Hinweis: S04b · Freiwillige Heimkehr
+ID: hw-s04b
+Art: echt
+Fundort: Überlieferung vom nächtlichen Gast
+Führt zu: Freiwilliges beiderseitiges Loslassen ermöglicht Heimkehr
+Bedingung: Den Abschnitt über das Loslassen lesen.
+
+## Inhalt
+Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam. Doch lege die Träne bereit, damit das Ende des Bandes den Menschen nicht verwunde.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Kein zusätzliches Portal nötig. Loslassen muss beiderseitig sein.
+
+# Hinweis: S05 · Das alte Nachtgeflecht und sein Spruch
+ID: hw-s05
+Art: echt
+Fundort: Nachtgeflecht aus St. Severin
+Führt zu: Ein Nachtgeflecht kann das Wesen binden
+Bedingung: Im Bestand auf das Original und die zugehörige Ritualüberlieferung stoßen; Zugang plausibel begründen.
+
+## Inhalt
+**Ausführung der alten Anleitung**
+
+Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten.
+
+**Begleittext – Entwurf**
+
+Wo zwei einander nahestehen, mögen sie dem wandernden Gast gemeinsam eine andere Bleibe bereiten. So bewahrt der Anhänger ihren Schlaf. Was in ihm Aufnahme findet, bleibt an ihn gebunden.
+
+**Wortlaut**
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Original = mobiles lokales Gefängnis. Fundbehälter und genaue Gestaltung offen. Wichtige Regeln stehen beim Gegenstand; Schutzwarnung zusätzlich S03.
+
+Die bekannte Ausführung ist jetzt auch im Spielertext ausdrücklich erklärt und steht nicht nur im SL-Regelfeld des Gegenstands. Noch kein zusätzlicher Fundort oder Ersatz für verlorenes Quellenwissen.
+
+# Hinweis: S06 · Jüngere naturkundliche Schrift
+ID: hw-s06
+Art: echt
+Fundort: Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen
+Führt zu: Prof. Dr. von Falkenried kennt Schutzüberlieferungen
+Bedingung: Die modernere Schrift zwischen den alten Beständen lesen.
+
+## Inhalt
+**Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen**
+Prof. Dr. von Falkenried
+[Korrespondenzadresse]
+
+Die als „Tränen der Gnade“ bezeichneten Gegenstände sind röhrenförmige natürliche Glasbildungen. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre überlieferte Verwendung verdient eine gesonderte Prüfung.
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Fachliche Ansprechperson; kein Schuldeingeständnis. Zeichnung kann Heller gezeigt werden.
+
+# Hinweis: S07 · Konrad empfiehlt Heller
+ID: hw-s07
+Art: echt
+Fundort: Pfarrer Konrad Auer
+Führt zu: Heller kann das natürliche Material bestimmen
+Bedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.
+
+## Inhalt
+„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+# Hinweis: S08 · Konrads unsichere Sichtung
+ID: hw-s08
+Art: echt
+Fundort: Pfarrer Konrad Auer
+Führt zu: Eine mögliche Sichtung Johannas bei St. Severin
+Bedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.
+
+## Inhalt
+„Heute Morgen stand eine junge Frau eine Weile abseits. Ein Mantel, den ich an Johanna nicht kannte. Ich war gerade im Gespräch und dachte erst später, sie könnte es gewesen sein. Als ich wieder hinsah, war sie fort.“
+
+## Notizen
+Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+
+Keine sichere Identifikation oder bereits bekannter Zielort.
+
+# Hinweis: S09 · Grete beobachtet die Abfahrt
+ID: hw-s09
+Art: echt
+Fundort: Margarete Hofer
+Führt zu: Eine junge Frau fuhr in das genannte Dorf
+Bedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.
+
+## Inhalt
+**Gretes Beobachtung**
+
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“
+
+**Nachricht, falls die Gruppe bereits weitergezogen ist**
+
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+
+Grete Hofer, St. Severin
+
+## Notizen
+Festgelegt: neue Beobachtung ab der von der SL eingestellten Mittagsphase. Gretes Nachricht ist ein zweiter Übermittlungsweg desselben Hinweises, kein unabhängiger zusätzlicher Beleg.
+
+Ist die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezogen und hat nach Johanna gefragt, lässt Grete die Nachricht durch einen Boten zur Familie Leitner bringen. Die Eltern leiten sie an einen bekannten oder vereinbarten Aufenthaltsort weiter; andernfalls bleibt sie zunächst dort. Kennt niemand den Aufenthaltsort der Gruppe, wählt die SL eine plausible spätere Begegnung oder Zustellung. Kein sofortiger allwissender Bote.
+
+Der App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. Die Appfunktion ist noch nicht umgesetzt.
+
+# Erkenntnis: Beide müssen dem Loslassen zustimmen
+ID: er-loslassen
+
+## Aussage
+Das Gespräch im Finale soll Johanna und das Wesen zu einem freiwilligen Ende ihrer Bindung führen.
+
+## Wozu
+[[Freiwilliges beiderseitiges Loslassen ermöglicht Heimkehr]] anwenden, sofern dieses Wissen zuvor erworben wurde. Ein Vorschlag der Gruppe beweist die Rückkehrmöglichkeit nicht.
+
+# Erkenntnis: Clara ist ein privater Kontaktname
+ID: er-clara
+
+## Aussage
+Emil wollte wegen Hanna mit einer Person namens Clara sprechen. Ihr voller Name ist damit noch nicht bewiesen.
+
+## Wozu
+Spätere Identifikation mit der Professorin ermöglichen.
+
+# Erkenntnis: Clara ist Prof. Dr. von Falkenried
+ID: er-identitaet
+
+## Aussage
+Zusammengehöriger Brief und Umschlag verbinden den privaten Vornamen Clara mit dem öffentlichen Titel.
+
+## Wozu
+Mit [[B05 · Clara auf der Rückseite]] vergleichen. Erst jetzt ist die Namensverbindung belegt.
+
+# Erkenntnis: Der Auftrag und die Ausgangslage
+ID: er-start
+
+## Aussage
+Die Eltern fanden Emil tot und Johanna nicht im Haus. Sie waren bei der Tat nicht anwesend und bitten um eine unvoreingenommene Suche.
+
+## Wozu
+Tatnacht und Verschwinden untersuchen. Die drei konkreten Wege ergeben sich getrennt aus [[L03 · Der Arzt war in der Todesnacht da]], [[L04a · Arbeitsnotiz zu Moser]] und [[L04b · Bertas Bitte]].
+
+# Erkenntnis: Die Besuchskarte vermittelt Falkenrieds Adresse
+ID: er-kontakt
+
+## Aussage
+Eine Besuchskarte nennt den öffentlichen Titel und eine Korrespondenzadresse. Sie erklärt weder ein Schutzverfahren noch eine Versuchsbeteiligung.
+
+## Wozu
+Das [[Wohn- und Forschungshaus Falkenried]] kontaktieren.
+
+# Erkenntnis: Die Familie besitzt im genannten Dorf ein vertrautes Haus
+ID: er-haus
+
+## Aussage
+Marianne kennt das geerbte Haus ihrer Eltern und hält es für einen plausiblen Rückzugsort Johannas.
+
+## Wozu
+Nach einer Spur ins Dorf das ehemalige Haus der Großeltern prüfen. Der Besitz allein beweist weder Johannas Anwesenheit noch ihre Ankunftszeit. Dieser späte Verweis bleibt bewusst ohne automatische Ortsverknüpfung, damit die Ortsübersicht des Elternhauses ihn nicht schon als regulären Startweg ausweist. Nach Ermittlung manuell zum Finalort wechseln.
+
+# Erkenntnis: Die Geschwister vertrauten einander
+ID: er-naehe
+
+## Aussage
+Die Beziehung war lebenslang eng und liebevoll. Der Tod passt nicht zu einem einfachen länger schwelenden Hasskonflikt.
+
+## Wozu
+Tragik verstehen und die Auswahl der Geschwister durch Falkenried einordnen.
+
+# Erkenntnis: Die Professorin verlangt Johannas Aufenthaltsort
+ID: er-gegenleistung
+
+## Aussage
+Konkrete Hilfe bietet sie erst an, wenn sie den Aufenthaltsort kennt. Sie begründet dies mit verantwortlicher Vorbereitung.
+
+## Wozu
+Über ihren Preis entscheiden. Keine Kenntnis von Transfertechnik aus dieser Forderung ableiten.
+
+# Erkenntnis: Die Träne schützt vor dem Rückstoß
+ID: er-traene
+
+## Aussage
+Natürliche Glasröhre: gleicher Raum wie Johanna, auf den Boden, eine beliebige Öffnung nach unten.
+
+## Wozu
+Gefangennahme und freiwillige Lösung absichern.
+
+# Erkenntnis: Ein Nachtgeflecht kann das Wesen binden
+ID: er-fang
+
+## Aussage
+Ein Nachtgeflecht kann als alternativer Anker den Gast aufnehmen. Zwei Menschen mit bestehender Beziehung sprechen dazu gemeinsam den überlieferten Text. Die Originale halten den Gast lokal am Anhänger fest.
+
+## Wozu
+Gefangennahme als Alternative zur Verständigung. Schutz aus [[Die Träne schützt vor dem Rückstoß]] beachten. Ob Falkenrieds ausgegebenes Exemplar davon abweicht, muss gesondert ermittelt werden.
+
+# Erkenntnis: Ein passendes Konjunktionsfulgurit ist beschaffbar
+ID: er-material
+
+## Aussage
+Heller bietet ein natürliches röhrenförmiges Glasstück an. Das Etikett nennt die überlieferte Materialbezeichnung.
+
+## Wozu
+Mit [[S03 · Die Träne als Schutz]] und [[S06 · Jüngere naturkundliche Schrift]] abgleichen. Das Etikett erklärt keine Schutzwirkung.
+
+# Erkenntnis: Ein Verweis führt zum alten Bibliotheksbestand
+ID: er-bibliothek
+
+## Aussage
+Die noch nicht abschließend gestaltete Karte weist auf Bibliothek und alte Schutzüberlieferung.
+
+## Wozu
+[[Bibliothek Falkenried]] untersuchen. Die Karte allein vermittelt keine Ritualanleitung.
+
+# Erkenntnis: Eine junge Frau fuhr in das genannte Dorf
+ID: er-land
+
+## Aussage
+Grete beobachtete die Abfahrt einer jungen Frau nach [Ortschaft]. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.
+
+## Wozu
+[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu diesem Dorf fragen. Erst [[Die Familie besitzt im genannten Dorf ein vertrautes Haus]] konkretisiert den Rückzugsort.
+
+# Erkenntnis: Eine mögliche Sichtung Johannas bei St. Severin
+ID: er-route
+
+## Aussage
+Konrad sah am Morgen eine junge Frau und hielt sie im Nachhinein möglicherweise für Johanna. Sie war fort, bevor er dies klären konnte.
+
+## Wozu
+Nach späteren Beobachtungen fragen. Die Sichtung allein beweist weder ihren inneren Beweggrund noch den gestrigen Besuch bei Reiter oder die Weiterreise.
+
+# Erkenntnis: Emil beobachtete Hanna aus Sorge
+ID: er-beobachtung
+
+## Aussage
+Die Veränderungen dauerten an. Emil suchte eine Erklärung und verfolgte schließlich ihre Wege.
+
+## Wozu
+Rettungsversuch rekonstruieren, nicht bloß Streit unterstellen.
+
+# Erkenntnis: Emil verkehrte im Haus Rabenau
+ID: er-rabenau
+
+## Aussage
+Eine frühere Einladung belegt den Kontakt zum privaten Gesellschaftskreis.
+
+## Wozu
+Später gesellschaftlichen und finanziellen Hintergrund untersuchen.
+
+# Erkenntnis: Emil verschwieg Spielverluste
+ID: er-geld
+
+## Aussage
+Glücksspiel und Verpflichtungen erklären, weshalb das bezahlte Angebot reizvoll war.
+
+## Wozu
+Emils Mitverantwortung nachvollziehen, ohne seine Zuneigung abzuwerten.
+
+# Erkenntnis: Emils Arbeitsunterlagen führen zur Werkstatt
+ID: er-werkstatt
+
+## Aussage
+Emils Notiz nennt Moser und das Rechnungsbuch in seiner Werkstatt.
+
+## Wozu
+Die [[Buchbinderei Emil Leitner]] aufsuchen.
+
+# Erkenntnis: Es besteht eine angenommene Bindung
+ID: er-band
+
+## Aussage
+Das Wesen wurde angenommen; die Bindung kann Nähe vermitteln, entzieht aber Lebensenergie. Äußeres Kappen kann Abwehr auslösen.
+
+## Wozu
+Verstehen statt einen gewöhnlichen Angreifer unterstellen.
+
+# Erkenntnis: Falkenried warb das Geschwisterpaar an
+ID: er-angebot
+
+## Aussage
+Das Interesse galt besonders ihrer ungewöhnlich engen Beziehung.
+
+## Wozu
+Die Forscherin als Beteiligte erkennen; Versuchsdetails nicht aus Gastgeberwissen ableiten.
+
+# Erkenntnis: Falkenrieds Fangexemplar dient einem Transfer
+ID: er-transfer
+
+## Aussage
+Das modifizierte Nachtgeflecht bindet nicht lokal, sondern liefert das Wesen in die Forschungsanlage.
+
+## Wozu
+Eigeninteresse der Professorin erkennen und Artefakte bewusst auswählen.
+
+# Erkenntnis: Freiwilliges beiderseitiges Loslassen ermöglicht Heimkehr
+ID: er-heimkehr
+
+## Aussage
+Johanna und Wesen müssen freiwillig lösen. Die Trennung selbst bewirkt die Rückkehr; die Träne leitet den gefährlichen Überschuss ab.
+
+## Wozu
+Den besten vorbereiteten Lösungsweg ermöglichen.
+
+# Erkenntnis: Georg vertraut der Professorin vorbehaltlos
+ID: er-loyal
+
+## Aussage
+Georg sagt, dass er ihr seit Jahren vertraut und sein Handeln mit ihr abstimmt.
+
+## Wozu
+Seine Haltung berücksichtigen. Keine unabhängige Bestätigung von Falkenrieds Kompetenz oder Unschuld.
+
+# Erkenntnis: Heller kann das natürliche Material bestimmen
+ID: er-heller
+
+## Aussage
+Eine Zeichnung und Beschreibung führen zum Naturalienhändler; ein geeignetes Stück ist vorrätig.
+
+## Wozu
+Träne unabhängig von Falkenrieds Hilfe beschaffen.
+
+# Erkenntnis: In der Blumenhandlung nachfragen
+ID: er-blumen
+
+## Aussage
+Berta hatte Veränderungen bemerkt und Emil angesprochen.
+
+## Wozu
+Die unmittelbare Arbeitsspur stärken, bevor Rabenau in den Vordergrund rückt.
+
+# Erkenntnis: Johanna berichtet von Emils Rettungsversuch und ihrem Schlag
+ID: er-tat
+
+## Aussage
+Nach Johannas Aussage wollte Emil sie von der Erscheinung lösen; daraufhin schlug sie selbst zu, ohne ihn töten zu wollen.
+
+## Wozu
+Den Ablauf der Todesnacht rekonstruieren. Aussage einer Beteiligten, kein unabhängiger forensischer Beweis.
+
+# Erkenntnis: Johanna hatte konkrete Zukunftspläne
+ID: er-plaene
+
+## Aussage
+Vor der Veränderung beschäftigte sich Johanna mit Einkauf, Preisen und einem eigenen Geschäft.
+
+## Wozu
+Mit [[Johannas Antrieb schwand bei klarem Denken]] vergleichen; allein noch kein Beleg für eine spätere Veränderung.
+
+# Erkenntnis: Johanna nahm eine andere Anwesenheit wahr
+ID: er-praesenz
+
+## Aussage
+Ihre Zuwendung galt zeitweise jemandem, den Umstehende nicht sahen.
+
+## Wozu
+Übernatürliche Möglichkeit vorsichtig öffnen, noch keinen Beweis behaupten.
+
+# Erkenntnis: Johanna suchte und beendete Gespräche in St. Severin
+ID: er-kirche
+
+## Aussage
+Der Kalender wird weitergeführt, aber Gespräche bei Konrad Auer brechen gezielt ab.
+
+## Wozu
+Kirche als nächsten Ort öffnen.
+
+# Erkenntnis: Johannas Antrieb schwand bei klarem Denken
+ID: er-veraenderung
+
+## Aussage
+Zukunftspläne, Arbeitsalltag und Selbstwahrnehmung bestanden fort, während Energie und Freude abnahmen.
+
+## Wozu
+Die Bindung als allmähliche Veränderung erkennen.
+
+# Erkenntnis: Prof. Dr. von Falkenried kennt Schutzüberlieferungen
+ID: er-expertin
+
+## Aussage
+Die jüngere naturkundliche Schrift und Falkenrieds Aussagen zeigen ihre Beschäftigung mit den alten Schutzüberlieferungen. Das beweist weder ihre Unschuld noch ihre Beteiligung am Todesfall.
+
+## Wozu
+Das [[Wohn- und Forschungshaus Falkenried]] als fachliche Anlaufstelle nutzen; ihre Angaben kritisch prüfen.
+
+# Erkenntnis: Reiter untersuchte Emil in der Todesnacht
+ID: er-arzt
+
+## Aussage
+Die Eltern ließen Dr. Ferdinand Reiter rufen. Er kennt die Familie und untersuchte Emil.
+
+## Wozu
+Bei [[Praxis Dr. Ferdinand Reiter]] nachfragen.
+
+# Erkenntnis: Tötung setzt die gespeicherte Energie frei
+ID: er-tod
+
+## Aussage
+Stirbt das gebundene Wesen, fließt die gesamte genommene Energie zu Johanna zurück. Sie stirbt in einer Lichtexplosion.
+
+## Wozu
+Vor der irreversiblen Kampfentscheidung warnen.
+
+# Erkenntnis: Wucht und Erschöpfung passen schwer zusammen
+ID: er-kraft
+
+## Aussage
+Reiter zweifelt angesichts des bekannten Zustands an der erwartbaren Kraft; das entlastet Johanna nicht sicher.
+
+## Wozu
+Spätere körperliche Verstärkung durch Bindung erklären können.
+
+# Gegenstand: Aufzeichnung zum verbundenen Fangexemplar
+ID: obj-transfer
+Fundort: Forschungsanbau Falkenried
+
+## Beschreibung
+Technische Notiz zum Unterschied zwischen lokalem Einschließen und Transfer.
+
+# Gegenstand: Aufzeichnungen zum Geschwisterversuch
+ID: obj-versuch
+Fundort: Forschungsanbau Falkenried
+
+## Beschreibung
+Noch nicht abschließend formulierter Entwurf. Ob Falkenried die fortbestehende Bindung bewusst zuließ, ist offen.
+
+# Gegenstand: Bertas Nachricht an Emil
+ID: obj-berta
+Fundort: Emils Zimmer
+
+## Beschreibung
+Kurze private Nachricht, die Sorge um Hanna ausdrückt.
+
+# Gegenstand: Besuchskarte Falkenried
+ID: obj-karte
+Fundort: Private Unterlagen Rabenau
+
+## Beschreibung
+Öffentlicher Titel und Korrespondenzadresse; konkrete Adresse noch offen.
+
+# Gegenstand: Emils Arbeitskalender
+ID: obj-kal-emil
+Fundort: Emils Zimmer
+
+## Beschreibung
+Zwischen Arbeitsnotizen und Einbandentwürfen.
+
+# Gegenstand: Emils Beobachtungsheft
+ID: obj-heft
+Fundort: Schreibzimmer der Buchbinderei
+
+## Beschreibung
+Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt.
+
+# Gegenstand: Emils offene Spielrechnung
+ID: obj-schuld
+Fundort: Private Unterlagen Rabenau
+
+## Beschreibung
+Privater Schuldschein bzw. Aufstellung. Betrag und Datum noch nicht festgelegt.
+
+# Gegenstand: Falkenrieds Transfer-Nachtgeflecht
+ID: obj-nacht-prof
+Fundort: Prof. Dr. von Falkenried
+
+## Beschreibung
+Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten.
+
+## Regeln
+Gleiche Ausführung und Schutzwarnungen wie beim alten Ritual. Bei Erfolg Transfer des Schleierträgers in Falkenrieds vorbereitete Infrastruktur.
+
+Zwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Notizen
+Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+# Gegenstand: Johannas Patientenvermerk
+ID: obj-akte
+Fundort: Sprechzimmer bei Reiter
+
+## Beschreibung
+Vertrauliche Unterlage des Arztes; Einsicht nicht automatisch.
+
+# Gegenstand: Johannas Taschenkalender
+ID: obj-kal-hanna
+Fundort: Arbeitsraum der Blumenhandlung
+
+## Beschreibung
+Im persönlichen Fach des Holzschranks, zwischen Schürze und Kleinigkeiten. Arbeitsorganisation, Zukunftspläne und Gesprächstermine.
+
+# Gegenstand: Karte zur Bibliotheksablage
+ID: obj-bibkarte
+Fundort: Salon Falkenried
+
+## Beschreibung
+Karte/Verweis zur Bibliothek als unabhängige Spur zum alten Fangexemplar. Genaue Gestaltung und Fundposition sind noch offen. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben.
+
+# Gegenstand: Nachtgeflecht aus der Bibliothek
+ID: obj-nacht-bib
+Fundort: Bibliothek Falkenried
+
+## Beschreibung
+Weiteres altes Original. Lokales mobiles Gefängnis, unabhängig vom veränderten Transferexemplar.
+
+## Regeln
+Zwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Notizen
+Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+# Gegenstand: Nachtgeflecht aus St. Severin
+ID: obj-nacht-kirche
+Fundort: Registratur St. Severin
+
+## Beschreibung
+Altes Original eines schlafschützenden Anhängers. Lokales mobiles Gefängnis, keine Verbindung zu Falkenrieds Infrastruktur. Genauer Fundbehälter und endgültiges Aussehen offen.
+
+## Regeln
+Zwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Notizen
+Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+# Gegenstand: Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen
+ID: obj-schrift
+Fundort: Registratur St. Severin
+
+## Beschreibung
+Jüngere Schrift von Prof. Dr. von Falkenried. Öffentlicher Titel ohne privaten Vornamen. Materialzeichnungen und Korrespondenzadresse.
+
+# Gegenstand: Privater Brief an Clara
+ID: obj-brief-clara
+Fundort: Privates Arbeitszimmer Falkenried
+
+## Beschreibung
+Brief und zugehöriger Umschlag stellen die Verbindung vom privaten Vornamen zum öffentlichen Titel her. Absender und genauer Inhalt sind Entwurf.
+
+# Gegenstand: Rabenau-Einladung an Emil
+ID: obj-einladung
+Fundort: Schreibzimmer der Buchbinderei
+
+## Beschreibung
+Persönliche Einladung zu einem bereits vergangenen Abend. Auf der Rückseite Emils Vermerk zu Clara und Hanna.
+
+# Gegenstand: Träne der Gnade bei Heller
+ID: obj-traene
+Fundort: Verkaufs- und Arbeitstisch Heller
+
+## Beschreibung
+Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.
+
+## Regeln
+Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.
+
+# Gegenstand: Überlieferung vom nächtlichen Gast
+ID: obj-alt
+Fundort: Registratur St. Severin
+
+## Beschreibung
+Alte Abhandlung mit Zeichnung einer natürlichen Glasröhre sowie Abschnitten zu Bindung, Schutz, Heimkehr und Gefangennahme. Exaktes Alter und Herkunft noch offen.
+
+# Notiz: Mittagsereignis · Gretes Nachricht
+ID: notiz-ereignis-mittag
+
+## Text
+**Auslöser:** Die SL setzt in „Sitzung leiten“ die Tageszeit auf mittags. Bei übersprungener Mittagsphase ab nachmittags als noch offenes Ereignis anbieten.
+
+**Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.
+
+**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“
+
+**Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.
+
+**Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.
+
+**Aktueller App-Stand:** Als Vorbereitungsnotiz importierbar. Automatisches Aufpoppen und Ereignisstatus sind ein Auftrag für Claude, noch keine vorhandene Funktion. Vorschlag für spätere Status: offen, erinnert, weitergegeben; Zurückstellen der Tageszeit darf keine Duplikate erzeugen.
+
+# Notiz: Redaktionsstand und offene Entscheidungen
+ID: notiz-redaktion
+
+## Text
+Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der App einzeln besprechen. Übernahme ist keine pauschale Kanonbestätigung.
+
+Schauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.
+
+Schauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06 Kenntnis des Fortbestands der Bindung offen. F09 Karte noch nicht textfertig.
+
+L05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.
+
+Johanna und ihr Wesen sind vor dem Nachmittag NICHT im Großelternhaus. Ihre Standardzuordnung bezeichnet den Finalort; Zeitplan lesen. G02 ist ein optionaler Ermittlungsansatz außerhalb des Hauses, kein dort wartender Kutscher.
+
+Nicht jeder Hinweis ist unabhängig: z.B. B04/B05 dieselbe Einladung und mehrere S-Hinweise dieselbe Überlieferung. Warnungen des Drei-Hinweise-Checks dürfen bestehen bleiben, bis das Netz gemeinsam vervollständigt ist.
+
+Logikprüfung: Zu weit reichende Erkenntnisverknüpfungen getrennt. Fangwissen verrät keinen geheimen Transfer mehr; Karte ist nur ein Wegweiser; Etikett erklärt keine Magie. Vorhandene Ortsverbindungen als App-Verweise ergänzt. Keine zusätzlichen unabhängigen Spuren erfunden. Kritische Engpässe siehe Logikpruefung.md.
+
+# Notiz: Schleierträger und Falkenrieds übergreifende Geschichte
+ID: notiz-wesen
+
+## Text
+Hohe schmale Gestalten, durchscheinende Haut in langen Falten um offenen Brustraum, darin leuchtende blumenartige Organe. Bei Zuwendung entfalten sie sich. Groteske Schönheit. Bindung ist höchstes Gut, keine pauschal böse Spezies. Viele beantworten wissentlich äußeres Kappen mit verändertem Gesicht und langen schwarzen Krallen. Individuen können den Impuls unterdrücken.
+
+Bindung braucht Annahme. Bloßes Sehen ist keine Zustimmung und keine automatische Todesursache. Tatsächlicher Bindungsversuch mit Angst/Ablehnung kann durch Überladung zu scheinbarem Herzversagen führen. Bestehende Bindung entzieht Lebensenergie, kann körperliche Kraft verstärken.
+
+Falkenrieds erstes Wesen ist ein ANDERES als das an Johanna gebundene. Es hatte 10–15 Menschen unabsichtlich getötet und trauert. Ihr familiärer Schutz blockiert den gewöhnlichen Kontakt und aktiviert ihre Sicht; genaue Schutzform offen. Eine ungewöhnliche dauerhafte gegenseitige Bindung korrumpiert beide über Jahre oder Jahrzehnte, bis zur Verschmelzung. Ihr Anfang aus Fürsorge macht die spätere Verantwortung nicht ungeschehen.
+
+Sphärenkonjunktion ist kosmischer Austausch/Ausgleich. Freiwillige Verständigung mit fremden Wesen ist nicht an sich verwerflich. Endgültige kosmische Ursache und präzise Grenze zwischen früheren tödlichen und erster dauerhafter gegenseitiger Bindung bleiben offen.
+
+# Notiz: Zeitstrahl und Ereignisse ohne Zutun
+ID: notiz-zeit
+
+## Text
+D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.
+
+D−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.
+
+D morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.
+
+D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortschaft]. Wissen erst danach verfügbar.
+
+D früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.
+
+D abends: bevorzugtes Finale dort. Falkenrieds etwaiges späteres Eingreifen noch konkretisieren; sie kennt Johannas Aufenthaltsort nicht automatisch.
+
+Realzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen.

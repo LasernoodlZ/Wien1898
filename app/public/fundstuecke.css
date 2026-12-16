@@ -1,0 +1,37 @@
+/* Fundstücke: Spielerfenster und Spielervorschau. Dunkler Grund wie das Spielerfenster,
+   Lesetext in Source Sans 3, Überschriften in Cormorant Garamond. Kein Papierhintergrund hinter Text. */
+.fs-scope { --fs-bg: #0e1013; --fs-panel: #16191e; --fs-line: #2b3038; --fs-text: #ece9e3; --fs-muted: #a5acb7; --fs-accent: #e0654c;
+  color: var(--fs-text); font: 400 18px/1.6 "Source Sans 3", "Segoe UI", sans-serif; }
+.fs-scope h2, .fs-scope h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 650; letter-spacing: .01em; color: var(--fs-text); text-transform: none; }
+.fs-scope .fs-part h3 { font-size: 1.45rem; line-height: 1.25; }
+
+.fs-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 18px; }
+.fs-tile { position: relative; display: flex; flex-direction: column; align-items: center; gap: 10px; min-height: 64px; padding: 16px 12px 14px;
+  background: var(--fs-panel); border: 1px solid var(--fs-line); border-radius: 12px; color: var(--fs-text); font: inherit; cursor: pointer;
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+.fs-tile:hover, .fs-tile:focus-visible { border-color: var(--fs-accent); outline: none; }
+.fs-tile:active { transform: scale(.98); }
+.fs-art { width: 100%; height: 140px; display: grid; place-items: center; }
+.fs-art img { display: block; max-width: 100%; max-height: 140px; width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 3px 6px rgba(0,0,0,.55)); }
+.fs-name { font: 600 1.05rem/1.3 "Source Sans 3", "Segoe UI", sans-serif; text-align: center; }
+.fs-neu { position: absolute; top: 8px; right: 8px; font: 700 .72rem/1 "Source Sans 3", sans-serif; text-transform: uppercase; letter-spacing: .06em;
+  padding: 4px 8px; border-radius: 99px; background: var(--fs-accent); color: #1b1e23; }
+.fs-none { color: #5d6570; }
+.fs-art.fs-none svg { width: 72px; height: 72px; }
+.fs-figure.fs-none svg { width: 110px; height: 110px; }
+
+.fs-detail { max-width: 46rem; margin: 0 auto; padding-bottom: 3rem; }
+.fs-back { display: inline-flex; align-items: center; min-height: 48px; padding: 0 18px; margin-bottom: 14px; border-radius: 10px;
+  background: var(--fs-panel); border: 1px solid var(--fs-line); color: var(--fs-text); font: 600 1rem "Source Sans 3", sans-serif; cursor: pointer; touch-action: manipulation; }
+.fs-back:hover { border-color: var(--fs-accent); }
+.fs-figure { display: flex; justify-content: center; align-items: center; height: min(34vh, 300px); margin: 0 0 10px; overflow: hidden; }
+.fs-figure img { display: block; max-width: 100%; max-height: min(34vh, 300px); width: auto; height: auto; object-fit: contain; filter: drop-shadow(0 4px 10px rgba(0,0,0,.6)); }
+.fs-detail h2 { font-size: 2.1rem; line-height: 1.15; margin: 4px 0 10px; }
+.fs-text p { margin: 0 0 .8em; }
+.fs-desc { color: var(--fs-muted); font-size: 1.05em; }
+.fs-part { margin-top: 22px; padding: 16px 20px 6px; background: var(--fs-panel); border: 1px solid var(--fs-line); border-radius: 12px; }
+.fs-part h3 { font-size: 1.45rem; margin: 0 0 8px; }
+.fs-part.neu { animation: fs-neu 2.4s ease-out both; }
+@keyframes fs-neu { 0% { border-color: var(--fs-accent); box-shadow: 0 0 0 3px rgba(224, 101, 76, .35); } 100% { border-color: var(--fs-line); box-shadow: none; } }
+.fs-empty { color: var(--fs-muted); text-align: center; padding: 3rem 1rem; font: 500 1.4rem "Cormorant Garamond", Georgia, serif; }
+mark.fs-open { background: rgba(226, 170, 77, .25); color: #f3c97a; border-radius: 3px; padding: 0 2px; }

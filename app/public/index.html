@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="de" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Spielleiter">
+<title>Spielleiter</title>
+<script>
+  try {
+    document.documentElement.dataset.theme = localStorage.getItem('sl.theme') || 'dark';
+    const fs = localStorage.getItem('sl.fs'); if (fs) document.documentElement.style.setProperty('--fs', fs + 'px');
+  } catch (e) {}
+</script>
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="fundstuecke.css">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar" aria-label="Navigation"></aside>
+  <div id="col">
+    <header id="topbar">
+      <button id="navBtn" class="tb-btn" data-act="toggleSidebar" aria-controls="sidebar" aria-expanded="true"><span aria-hidden="true">☰</span><span class="tb-l">Navigation</span></button>
+      <button class="tb-search" data-act="search"><span aria-hidden="true">⌕</span><span class="tb-l">Alles durchsuchen</span><kbd>Strg K</kbd></button>
+      <span class="grow"></span>
+      <button id="playerBtn" data-act="mapWindow" hidden></button>
+    </header>
+    <main id="main" tabindex="-1"></main>
+  </div>
+</div>
+<div id="overlay" hidden></div>
+<aside id="qv" hidden role="dialog" aria-modal="false" aria-labelledby="qv-t"></aside>
+<div id="modal" hidden></div>
+<div id="preview" hidden></div>
+<div id="ac" hidden></div>
+<div id="toasts" aria-live="polite"></div>
+<div id="savestate" class="ss" role="status" aria-live="polite"></div>
+<script src="md.js"></script>
+<script src="schema.js"></script>
+<script src="relations.js"></script>
+<script src="validate.js"></script>
+<script src="slformat.js"></script>
+<script src="kartensymbole.js"></script>
+<script src="symbolbogen.js"></script>
+<script src="fundstuecke.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
