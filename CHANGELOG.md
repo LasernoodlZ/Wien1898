@@ -1,5 +1,10 @@
 # Änderungen
 
+## 17.12.2026 · GERÄTETEST MacBook und iPad (F15)
+
+- Neu: dokumentation/GERAETETEST-2026-12-17-mac.md mit Einrichtung auf dem Mac, Übernahme des Windows-Spielstands und 18 gekennzeichneten Prüfpunkten (bestanden auf dem Gerät, bestanden technisch, eingeschränkt, offen, fehlt).
+- F15 auf in_arbeit mit Nachweis; Prüfbericht und README verweisen auf das Protokoll. Keine Inhalts- oder App-Änderung, keine Live-Daten im Repository.
+
 ## 17.12.2026 · Abschließende Inhaltsbeschlüsse (Issue #21)
 
 - Rabenau, Heller, St. Severin, Falkenried, Johanna/Wesen, Grete/Bote, Bibliothekskarte und Kutscher nach Nicos Beschlüssen in 27 Einträgen angepasst; neu: geschwärzte Abschrift (obj-abschrift, hw-f10).

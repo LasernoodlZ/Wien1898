@@ -36,3 +36,14 @@ Neun bestehende Einträge und zwei Überblicksfelder wurden gezielt bearbeitet; 
 Nach den Änderungen erneut render/check ausgeführt: keine kritischen Importfehler, keine notwendigen Korrekturen und keine strukturellen Probleme. Weiterhin 32 optionale Quellenempfehlungen und 18 Felder mit Platzhaltern, die Claude gesondert behandelt. Die App-Implementierung wurde nicht geändert; der frühere 78/78-Testlauf bleibt der letzte App-Testlauf.
 
 Die beiden neuen Beschlüsse sind in Repository-Inhalt und Regelblatt verankert. Warnwortlaut, zusätzlicher Bibliotheksfund und die Zustelllücke ohne erneuten Grete-/Elternkontakt sind ausdrücklich nicht als bereits abgeschlossen markiert. Kein neuer Gruppen- oder Gerätetest wurde behauptet.
+
+## Nachtrag · GERÄTETEST MacBook und iPad (17.12.2026, F15)
+
+Erster Test auf den echten Geräten. Vollständiges Protokoll mit Kennzeichnung jedes Ergebnisses: [GERAETETEST-2026-12-17-mac.md](GERAETETEST-2026-12-17-mac.md).
+
+- Quellstand fc1f0bd (PR #18, nicht zusammengeführt). App-Inhalt rev 98 mit Spielstand vom Windows-PC übernommen. Repository-Inhalt rev 103 ist noch nicht eingespielt.
+- **Bestanden auf dem Gerät:** App-Start und Neustart auf dem MacBook Air M2; iPad 9 als erweiterter Bildschirm über Sidecar; Bedienung per Apple Pencil.
+- **Bestanden technisch:** check (163 Einträge, 0 Fehler), App-Tests 78/78, alle 8 Bilder, Spielerkarte nur mit freigegebenem Marker, Fundstücke ohne Freigabe leer.
+- **Eingeschränkt:** Bei Sidecar klickt ein Fingertipp nicht. Spieler und Spielleitung teilen sich einen Zeiger.
+- **Offen:** Spielerfenster auf dem iPad, Freigabe und Rücknahme live, Handout-Abschnitte, Lesbarkeit, Sicherung und Wiederherstellung, externer Monitor.
+- **Fehlt:** eingeschränkter Spielerzugang für Safari auf dem iPad. Die WLAN-Freigabe ist ein voller Spielleiterzugang und bleibt aus.

@@ -202,7 +202,7 @@ Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun
 
 ## F15 · Echten Geräteaufbau testen
 
-- [ ] **P0 · Technik · offen**
+- [ ] **P0 · Technik · in_arbeit**
 
 Aktuellen Electron-Stand mit dem vorgesehenen Spielerdisplay/iPad testen; erweiterten Bildschirm gegenüber eigenständigem WLAN-Zugang unterscheiden. Keine WLAN-Freigabe ungefragt aktivieren.
 
@@ -211,6 +211,8 @@ Aktuellen Electron-Stand mit dem vorgesehenen Spielerdisplay/iPad testen; erweit
 **Abhängigkeiten:** keine
 
 **Bezug:** Organisation / allgemeine Vorbereitung
+
+**Nachweis:** 17.12.2026, Gerätetest Nico und Claude Code, Protokoll in dokumentation/GERAETETEST-2026-12-17-mac.md. Quellstand fc1f0bd, App-Inhalt rev 98 vom Windows-PC übernommen. Bestanden auf dem Gerät: App-Start und Neustart auf dem MacBook Air M2, iPad 9 als erweiterter Bildschirm über Sidecar, Bedienung per Apple Pencil. Bestanden technisch: check, 78/78 Tests, Bilder, Spielerkarte nur mit freigegebenem Marker, Fundstücke leer ohne Freigabe. Eingeschränkt: kein Fingerklick bei Sidecar. Offen: Spielerfenster auf dem iPad, Freigabe und Rücknahme live, Handout-Abschnitte, Lesbarkeit, Sicherung/Wiederherstellung, externer Monitor. Fehlt: eingeschränkter Spielerzugang für Safari; WLAN-Freigabe bleibt aus. Bleibt in_arbeit, bis das Abnahmekriterium erfüllt ist.
 
 ## F16 · Startzustand und Sicherung für Freitag herstellen
 
