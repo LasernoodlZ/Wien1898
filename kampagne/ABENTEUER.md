@@ -334,7 +334,7 @@ Hinter einer Mauer liegt ein Garten mit älteren Bäumen. Ein Kiesweg führt zu 
 ## Beschreibung
 Ältere Familienvilla mit ummauertem Garten, teilweise für Forschung umgebaut. Prof. Dr. von Falkenried ist aufmerksam und gesellschaftlich sicher. Sie gesteht einer zufälligen Ermittlergruppe weder Schuld noch Versuchszusammenhänge. Sie möchte die Gruppe beobachten und glaubt, bei einem Scheitern selbst eingreifen zu können.
 
-Konkrete Hilfe im Gespräch erst gegen den Aufenthaltsort Johannas: Sie begründet dies mit der Vorbereitung und Einschätzung der Situation. Das ist ihre soziale Bedingung, keine zusätzliche kosmische Ritualvoraussetzung. Unabhängige Quellen in Kirche und Bibliothek bleiben möglich. Wer weit genug ins Haus gelangt, kann theoretisch die ganze Wahrheit finden. Noch nicht formulierte Dokumente dürfen nicht als fertig ausgearbeitete Hinweise behandelt werden.
+Konkrete Hilfe im Gespräch: Sie fragt nach Johannas Aufenthaltsort und begründet das mit Vorbereitung und Einschätzung der Situation. Nimmt die Gruppe ihre Hilfe an, gibt sie Anhänger und Anwendungsunterlagen auch ohne Ortsangabe mit (Beschluss Nico, 17.12.2026 (Issue #23)). Keine kosmische Ritualvoraussetzung. Unabhängige Quellen in Kirche und Bibliothek bleiben möglich. Wer weit genug ins Haus gelangt, kann theoretisch die ganze Wahrheit finden. Noch nicht formulierte Dokumente dürfen nicht als fertig ausgearbeitete Hinweise behandelt werden.
 
 **Weiterführende Spuren für die Spielleitung:** [[Hellers Naturalienhandlung]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
 
@@ -868,9 +868,9 @@ Die Gruppe beobachten, Daten und Kontrolle gewinnen.
 Bedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworten.
 „Ich wäre vorsichtig, aus diesen Berichten bereits eine Erklärung abzuleiten. Doch es gibt ältere Beschreibungen von Erscheinungen, die nur einzelne Menschen wahrnehmen. Wenn Ihre Beobachtungen zutreffen, wäre es unklug, die Verbindung gewaltsam zu lösen.“
 
-[[F02 · Ihr Preis ist Johannas Aufenthaltsort]]
-Bedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.
-„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“
+[[F02 · Sie fragt nach Johannas Aufenthaltsort]]
+Bedingung: Um konkrete Hilfe bitten oder ihr Hilfsangebot besprechen. Die Frage nach dem Ort ist keine Bedingung für die Herausgabe (F03).
+„Wo ist Johanna jetzt? Ist sie allein? Können Sie ungestört mit ihr sprechen? Je mehr ich über ihre Lage weiß, desto besser kann ich Ihnen beistehen.“
 
 ## Geheimnis
 Clara ist ihr privater Vorname. Forschung aus Fürsorge begonnen, später gegenseitige parasitäre Symbiose mit einem anderen Schleierträger. Sie bemerkte die fortbestehende Bindung bei Johanna, verschwieg sie, verharmloste die Folgen als Erschöpfung und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchung. Sie gesteht das im Gespräch nicht freiwillig ein. Versuchsdatum, Anordnung und technische Einzelheiten bleiben offen.
@@ -879,6 +879,8 @@ Clara ist ihr privater Vorname. Forschung aus Fürsorge begonnen, später gegens
 Beschluss vom 17.12.2026: Johannas konkreter Aufenthaltsort ist Falkenried nur bekannt, wenn die Gruppe ihn ihr mitgeteilt hat. Ohne Mitteilung kennt sie ihn nicht und erscheint nicht automatisch am Großelternhaus. Nach Mitteilung kann sie anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Plausible Anreise beachten. Weder App-Karte noch Spielerfreigabe noch Gretes Nachricht an die Gruppe sind eine Mitteilung an sie.
 
 Beschluss Nico, 17.12.2026 (Issue #21): Empfang zunächst nur mit Verweis auf einen Termin in einigen Tagen; wer den Fall Emil/Johanna erwähnt, wird sofort empfangen. Sie beschönigt die Untersuchung und hält die Originalnotizen zurück (eigenes Vorgehen nötig). Nur auf gezielte Fragen nach ihrer Beziehung zu den Geschwistern oder der Untersuchung zeigt sie die vorbereitete geschwärzte Abschrift (F10) und lässt sie mitnehmen; Begründung: vertrauliche persönliche Angaben, sinngemäß ärztliche Verschwiegenheit (ihre Behauptung). Bei Nachhaken höflich, aber bestimmt; eine einzelne soziale Probe öffnet nichts weiter. Sie bietet ihr Verfahren als Hilfe für Johanna an und spricht dabei nicht von Fang, Gefangenschaft oder Transfer. Nimmt die Gruppe an, gibt sie die Anwendungsunterlagen mit (F03). Falkenried kannte Johanna vor der Untersuchung nur aus Emils Erzählungen.
+
+Beschluss Nico, 17.12.2026 (Issue #23): Nimmt die Gruppe ihre Hilfe an, gibt sie Verfahren, Anwendungsunterlagen und den Anhänger mit (F03). Sie fragt nach Johannas Aufenthaltsort (F02), macht die Herausgabe aber nicht von dessen Mitteilung abhängig. Unverändert: Ortskenntnis nur nach Mitteilung, kein Auftritt am Haus ohne sie, Obhutsangebot mit plausibler Anreise, keine freiwillige Erklärung von Fang oder Transfer, sachliche Warnungen bleiben.
 
 # NSC: Rosa Fink
 ID: nsc-rosa
@@ -1162,27 +1164,29 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Kein Geständnis, keine automatische Bestätigung der Versuchsteilnahme. Sie erfragt zunächst, was die Gruppe tatsächlich weiß.
 
-# Hinweis: F02 · Ihr Preis ist Johannas Aufenthaltsort
+# Hinweis: F02 · Sie fragt nach Johannas Aufenthaltsort
 ID: hw-f02
 Art: echt
 Fundort: Prof. Dr. von Falkenried
-Führt zu: Die Professorin verlangt Johannas Aufenthaltsort
-Bedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.
+Führt zu: Die Professorin fragt nach Johannas Aufenthaltsort
+Bedingung: Um konkrete Hilfe bitten oder ihr Hilfsangebot besprechen. Die Frage nach dem Ort ist keine Bedingung für die Herausgabe (F03).
 
 ## Inhalt
-„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“
+„Wo ist Johanna jetzt? Ist sie allein? Können Sie ungestört mit ihr sprechen? Je mehr ich über ihre Lage weiß, desto besser kann ich Ihnen beistehen.“
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Wahre Absicht nur SL: Kontrolle, Zugang und Beobachtung. Ort ist ihre Bedingung, keine Ritualregel. Das allein beweist den Transfer noch nicht.
+Beschluss Nico, 17.12.2026 (Issue #23): Sie fragt nach Johannas Aufenthaltsort, macht die Herausgabe von Verfahren, Anwendungsunterlagen und Anhänger aber nicht von dessen Mitteilung abhängig. Ersetzt die frühere Bedingung „Ihr Preis ist Johannas Aufenthaltsort“. Den Ort kennt sie nur, wenn die Gruppe ihn mitteilt; nur dann kann sie Hilfe und Obhut am Ort anbieten.
 
-# Hinweis: F03 · Konkrete Anleitung nach Offenlegung des Ortes
+Wahre Absicht nur SL: Kontrolle, Zugang und Beobachtung. Die Frage ist keine Ritualregel und beweist den Transfer nicht.
+
+# Hinweis: F03 · Anwendungsunterlagen bei angenommener Hilfe
 ID: hw-f03
 Art: echt
 Fundort: Falkenrieds Transfer-Nachtgeflecht
 Führt zu: Ein Nachtgeflecht kann das Wesen binden
-Bedingung: Johannas tatsächlichen Aufenthaltsort mitteilen; danach Gespräch mit der Professorin; nimmt die Gruppe ihre Hilfe an, gibt sie Exemplar und Anwendungsunterlagen mit. Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
+Bedingung: Im Gespräch ihre Hilfe annehmen: Sie gibt Anhänger, Anwendungsunterlagen und mündliche Unterweisung mit. Die Mitteilung von Johannas Aufenthaltsort ist keine Voraussetzung (Beschluss Nico, 17.12.2026 (Issue #23)). Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
 Abschnitt: Anwendungsunterlagen
 
 ## Inhalt
@@ -1258,6 +1262,8 @@ Kombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein 
 
 Mündliche Warnung am 17.12.2026 auf die vorbereitete Fassung aus session/HINWEISWEGE.md gebracht (Issue #13). Sachliche Unterweisung, kein Eingeständnis von Schuld oder Transfer.
 
+Beschluss Nico, 17.12.2026 (Issue #23): Herausgabe bei Annahme der Hilfe, unabhängig von der Ortsmitteilung. Keine neue Ritualvoraussetzung. Die Warnungen bleiben unverändert.
+
 # Hinweis: F04 · Unabhängige Ritualquelle in der Bibliothek
 ID: hw-f04
 Art: echt
@@ -1302,7 +1308,7 @@ sei dir verschlossen.
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Unabhängiger Weg ohne Standortpreis an Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln.
+Unabhängiger Weg ohne Gespräch mit Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln.
 
 Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 
@@ -2160,14 +2166,14 @@ Die Beziehung war lebenslang eng und liebevoll. Der Tod passt nicht zu einem ein
 ## Wozu
 Tragik verstehen und die Auswahl der Geschwister durch Falkenried einordnen.
 
-# Erkenntnis: Die Professorin verlangt Johannas Aufenthaltsort
+# Erkenntnis: Die Professorin fragt nach Johannas Aufenthaltsort
 ID: er-gegenleistung
 
 ## Aussage
-Konkrete Hilfe bietet sie erst an, wenn sie den Aufenthaltsort kennt. Sie begründet dies mit verantwortlicher Vorbereitung.
+Sie möchte wissen, wo Johanna ist, und begründet das mit Fürsorge und verantwortlicher Vorbereitung. Ihre Hilfe und die Herausgabe der Unterlagen hängen nicht davon ab (Beschluss Nico, 17.12.2026 (Issue #23)).
 
 ## Wozu
-Über ihren Preis entscheiden. Keine Kenntnis von Transfertechnik aus dieser Forderung ableiten.
+Entscheiden, ob man ihr den Ort mitteilt. Nur nach Mitteilung kennt sie ihn und kann Hilfe oder Obhut vor Ort anbieten. Keine Kenntnis von Transfertechnik aus dieser Frage ableiten.
 
 # Erkenntnis: Die Träne schützt vor dem Rückstoß
 ID: er-traene
@@ -2509,7 +2515,7 @@ Fundort: Prof. Dr. von Falkenried
 Spielername: Anhänger der Professorin
 
 ## Beschreibung
-Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten. Sie nennt es ein Verfahren, um Johanna zu helfen, und spricht nicht von Fang, Gefangenschaft oder Transfer; tatsächliche Wirkung siehe Regeln (SL) und F05.
+Verändertes Exemplar. Wird als Hilfe angeboten und bei Annahme mit den Anwendungsunterlagen mitgegeben, unabhängig davon, ob die Gruppe Johannas Aufenthaltsort nennt (Beschluss Issue #23). Sie nennt es ein Verfahren, um Johanna zu helfen, und spricht nicht von Fang, Gefangenschaft oder Transfer; tatsächliche Wirkung siehe Regeln (SL) und F05.
 
 ## Regeln
 Gleiche Ausführung und Schutzwarnungen wie beim alten Ritual. Bei Erfolg Transfer des Schleierträgers in Falkenrieds vorbereitete Infrastruktur.

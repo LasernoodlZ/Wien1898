@@ -51,6 +51,8 @@ Freiwillige Heimkehr ist durch Verständnis und Gespräch erreichbar, ohne zwing
 
 Spielerwissen, SL-Karte, Bekanntheit eines Ortes, Inventarfreigabe und eine weitergegebene Nachricht an die Gruppe sind keine Mitteilung an Falkenried.
 
+**Herausgabe (Beschluss Nico, 17.12.2026, Issue #23):** Nimmt die Gruppe ihre Hilfe an, gibt Falkenried Verfahren, Anwendungsunterlagen und ihren Anhänger mit (F03). Sie fragt nach Johannas Aufenthaltsort (F02), macht die Herausgabe aber nicht von dessen Mitteilung abhängig. Die Frage ist keine Ritualvoraussetzung. Eine ehrliche Gruppe, die den Ort noch nicht kennt, erhält die Unterlagen ebenso.
+
 Ihr öffentliches Angebot: Johanna in ihre Obhut nehmen und ihr helfen. Ihr bestehendes internes Ziel bleibt Kontrolle, Beobachtung und Forschung. Das Angebot ist kein freiwilliges Geständnis ihres bisherigen Verschweigens oder der Transferfunktion. Eine Ablehnung löst nicht automatisch einen Kampf aus.
 
 ## Bewusst offen

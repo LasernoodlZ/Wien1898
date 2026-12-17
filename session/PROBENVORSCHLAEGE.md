@@ -51,6 +51,7 @@ Spalten: Vorgehen · Zugang ohne Probe · optionale Probe (Talent + Beispiel-Fä
 ### Haus Falkenried (F01–F10)
 - **Empfang.** Ohne Anlass nur ein Termin in einigen Tagen. Wer den Fall Emil/Johanna erwähnt, wird sofort empfangen (keine Probe).
 - **Gespräch mit der Professorin (F01, F02).** Ohne Probe mit nachvollziehbaren Beobachtungen. Sie beschönigt. Optional Soziales + Menschenkenntnis: Die Figur merkt, dass sie mehr weiß. **Kein Geständnis**; Nachhaken bleibt höflich-bestimmt abgewiesen, eine einzelne soziale Probe öffnet nichts weiter.
+- **Hilfe annehmen (F02, F03).** Ohne Probe. Sie fragt nach Johannas Aufenthaltsort; die Herausgabe von Anhänger und Anwendungsunterlagen hängt nicht von der Antwort ab (Issue #23).
 - **Geschwärzte Abschrift (F10).** Ohne Probe auf gezielte Fragen nach ihrer Beziehung zu den Geschwistern oder der Untersuchung; sie lässt sie mitnehmen.
 - **Bibliothek (F04).** Ohne Probe bei erlaubtem Zugang. Unerlaubt: Handeln + Schleichen.
 - **Forschungsanbau, Originalnotizen, Privatpapiere (F05, F06, F07, F09).** Nur durch eigenes Vorgehen. Handeln + Schleichen oder Schlösser/Fingerfertigkeit. Die Karteikarte F09 liegt bei den Forschungsunterlagen; optional Wissen + Wahrnehmung für Kontext. Fehlschlag: Georg oder Ida bemerken etwas; Zugang vorerst verwehrt. Die Kern-Erkenntnisse über die Professorin bleiben über A04, S06 und F10 erreichbar.

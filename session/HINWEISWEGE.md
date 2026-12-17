@@ -24,7 +24,7 @@ Die folgenden Fassungen präzisieren vorhandene Folgen und den Beschluss zur Tr�
 
 > Die Träne schützt den Menschen, wenn das Band gelöst und der Gast entlassen oder gefangen wird. Ohne sie kann das Lösen die Seele dauerhaft verletzen. Doch wird der noch gebundene Gast getötet, kehrt alles Genommene auf einmal zurück: Der Mensch stirbt mit ihm. Davor schützt auch die Träne nicht.
 
-**Mündliche Warnung der Professorin für F03:**
+**Mündliche Warnung der Professorin für F03** (Herausgabe seit Issue #23 bei Annahme der Hilfe, unabhängig von der Ortsmitteilung):
 
 > Legen Sie die Glasröhre bereit, bevor Sie die Verbindung lösen. Ohne sie riskieren Sie einen dauerhaften Schaden an Johannas Seele. Töten Sie das Wesen keinesfalls, solange es an sie gebunden ist. Dann stirbt Johanna – auch wenn die Röhre richtig liegt.
 

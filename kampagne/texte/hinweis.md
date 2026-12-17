@@ -1470,7 +1470,7 @@ Kein Geständnis, keine automatische Bestätigung der Versuchsteilnahme. Sie erf
 
 <a id="hw-f02"></a>
 
-## F02 · Ihr Preis ist Johannas Aufenthaltsort
+## F02 · Sie fragt nach Johannas Aufenthaltsort
 
 ID: `hw-f02` · übergeordnet: –
 
@@ -1488,21 +1488,23 @@ er-gegenleistung
 
 ### bedingung
 
-Um konkrete Hilfe oder ein Fangverfahren bitten.
+Um konkrete Hilfe bitten oder ihr Hilfsangebot besprechen. Die Frage nach dem Ort ist keine Bedingung für die Herausgabe (F03).
 
 ### inhalt
 
-„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“
+„Wo ist Johanna jetzt? Ist sie allein? Können Sie ungestört mit ihr sprechen? Je mehr ich über ihre Lage weiß, desto besser kann ich Ihnen beistehen.“
 
 ### notizen
 
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Wahre Absicht nur SL: Kontrolle, Zugang und Beobachtung. Ort ist ihre Bedingung, keine Ritualregel. Das allein beweist den Transfer noch nicht.
+Beschluss Nico, 17.12.2026 (Issue #23): Sie fragt nach Johannas Aufenthaltsort, macht die Herausgabe von Verfahren, Anwendungsunterlagen und Anhänger aber nicht von dessen Mitteilung abhängig. Ersetzt die frühere Bedingung „Ihr Preis ist Johannas Aufenthaltsort“. Den Ort kennt sie nur, wenn die Gruppe ihn mitteilt; nur dann kann sie Hilfe und Obhut am Ort anbieten.
+
+Wahre Absicht nur SL: Kontrolle, Zugang und Beobachtung. Die Frage ist keine Ritualregel und beweist den Transfer nicht.
 
 <a id="hw-f03"></a>
 
-## F03 · Konkrete Anleitung nach Offenlegung des Ortes
+## F03 · Anwendungsunterlagen bei angenommener Hilfe
 
 ID: `hw-f03` · übergeordnet: –
 
@@ -1520,7 +1522,7 @@ er-fang
 
 ### bedingung
 
-Johannas tatsächlichen Aufenthaltsort mitteilen; danach Gespräch mit der Professorin; nimmt die Gruppe ihre Hilfe an, gibt sie Exemplar und Anwendungsunterlagen mit. Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
+Im Gespräch ihre Hilfe annehmen: Sie gibt Anhänger, Anwendungsunterlagen und mündliche Unterweisung mit. Die Mitteilung von Johannas Aufenthaltsort ist keine Voraussetzung (Beschluss Nico, 17.12.2026 (Issue #23)). Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
 
 ### inhalt
 
@@ -1564,6 +1566,8 @@ Professorin offenbart nicht freiwillig, dass ihr Exemplar in ihre Infrastruktur 
 Kombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein durch Diebstahl erworbener Anhänger allein ist keine automatisch mitgelieferte Anleitung.
 
 Mündliche Warnung am 17.12.2026 auf die vorbereitete Fassung aus session/HINWEISWEGE.md gebracht (Issue #13). Sachliche Unterweisung, kein Eingeständnis von Schuld oder Transfer.
+
+Beschluss Nico, 17.12.2026 (Issue #23): Herausgabe bei Annahme der Hilfe, unabhängig von der Ortsmitteilung. Keine neue Ritualvoraussetzung. Die Warnungen bleiben unverändert.
 
 ### abschnitt
 
@@ -1663,7 +1667,7 @@ sei dir verschlossen.
 
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Unabhängiger Weg ohne Standortpreis an Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln.
+Unabhängiger Weg ohne Gespräch mit Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln.
 
 Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 

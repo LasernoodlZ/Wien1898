@@ -112,8 +112,8 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [H02 · Das passende Exemplar](texte/hinweis.md#hw-h02) · `hw-h02`
 - [H03 · Herkunftsnotiz zur Träne](texte/hinweis.md#hw-h03) · `hw-h03`
 - [F01 · Die vorsichtige Expertin](texte/hinweis.md#hw-f01) · `hw-f01`
-- [F02 · Ihr Preis ist Johannas Aufenthaltsort](texte/hinweis.md#hw-f02) · `hw-f02`
-- [F03 · Konkrete Anleitung nach Offenlegung des Ortes](texte/hinweis.md#hw-f03) · `hw-f03`
+- [F02 · Sie fragt nach Johannas Aufenthaltsort](texte/hinweis.md#hw-f02) · `hw-f02`
+- [F03 · Anwendungsunterlagen bei angenommener Hilfe](texte/hinweis.md#hw-f03) · `hw-f03`
 - [F04 · Unabhängige Ritualquelle in der Bibliothek](texte/hinweis.md#hw-f04) · `hw-f04`
 - [F05 · Technischer Vergleich der Fangexemplare](texte/hinweis.md#hw-f05) · `hw-f05`
 - [F06 · Versuchsunterlagen zu den Geschwistern](texte/hinweis.md#hw-f06) · `hw-f06`
@@ -159,7 +159,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Johanna hatte konkrete Zukunftspläne](texte/erkenntnis.md#er-plaene) · `er-plaene`
 - [Clara ist Prof. Dr. von Falkenried](texte/erkenntnis.md#er-identitaet) · `er-identitaet`
 - [Georg vertraut der Professorin vorbehaltlos](texte/erkenntnis.md#er-loyal) · `er-loyal`
-- [Die Professorin verlangt Johannas Aufenthaltsort](texte/erkenntnis.md#er-gegenleistung) · `er-gegenleistung`
+- [Die Professorin fragt nach Johannas Aufenthaltsort](texte/erkenntnis.md#er-gegenleistung) · `er-gegenleistung`
 - [Ein Verweis führt zum alten Bibliotheksbestand](texte/erkenntnis.md#er-bibliothek) · `er-bibliothek`
 - [Ein passendes Konjunktionsfulgurit ist beschaffbar](texte/erkenntnis.md#er-material) · `er-material`
 - [Johanna berichtet von Emils Rettungsversuch und ihrem Schlag](texte/erkenntnis.md#er-tat) · `er-tat`

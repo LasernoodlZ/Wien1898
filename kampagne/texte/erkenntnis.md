@@ -396,17 +396,17 @@ Seine Haltung berücksichtigen. Keine unabhängige Bestätigung von Falkenrieds 
 
 <a id="er-gegenleistung"></a>
 
-## Die Professorin verlangt Johannas Aufenthaltsort
+## Die Professorin fragt nach Johannas Aufenthaltsort
 
 ID: `er-gegenleistung` · übergeordnet: –
 
 ### aussage
 
-Konkrete Hilfe bietet sie erst an, wenn sie den Aufenthaltsort kennt. Sie begründet dies mit verantwortlicher Vorbereitung.
+Sie möchte wissen, wo Johanna ist, und begründet das mit Fürsorge und verantwortlicher Vorbereitung. Ihre Hilfe und die Herausgabe der Unterlagen hängen nicht davon ab (Beschluss Nico, 17.12.2026 (Issue #23)).
 
 ### wozu
 
-Über ihren Preis entscheiden. Keine Kenntnis von Transfertechnik aus dieser Forderung ableiten.
+Entscheiden, ob man ihr den Ort mitteilt. Nur nach Mitteilung kennt sie ihn und kann Hilfe oder Obhut vor Ort anbieten. Keine Kenntnis von Transfertechnik aus dieser Frage ableiten.
 
 <a id="er-bibliothek"></a>
 

@@ -388,7 +388,7 @@ nsc-prof
 
 ### beschreibung
 
-Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten. Sie nennt es ein Verfahren, um Johanna zu helfen, und spricht nicht von Fang, Gefangenschaft oder Transfer; tatsächliche Wirkung siehe Regeln (SL) und F05.
+Verändertes Exemplar. Wird als Hilfe angeboten und bei Annahme mit den Anwendungsunterlagen mitgegeben, unabhängig davon, ob die Gruppe Johannas Aufenthaltsort nennt (Beschluss Issue #23). Sie nennt es ein Verfahren, um Johanna zu helfen, und spricht nicht von Fang, Gefangenschaft oder Transfer; tatsächliche Wirkung siehe Regeln (SL) und F05.
 
 ### regeln
 

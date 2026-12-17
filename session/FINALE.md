@@ -105,7 +105,7 @@ Nicht automatisch auf einen der drei Ausgänge zwingen. Es gibt keine beschlosse
 
 ## 5. Falkenrieds mögliches Angebot
 
-Nur verwenden, wenn die Gruppe ihr den tatsächlichen Ort mitgeteilt hat. Plausible Anreise berücksichtigen. Sie kann ein Angebot schon im Gespräch nach der Offenlegung machen; ein persönliches Auftauchen muss keine Pflichtszene sein.
+Nur verwenden, wenn die Gruppe ihr den tatsächlichen Ort mitgeteilt hat. Plausible Anreise berücksichtigen. Ihr Anhänger und die Anwendungsunterlagen können der Gruppe schon ohne Ortsangabe vorliegen (Issue #23); das bedeutet nicht, dass sie den Ort kennt. Ein Obhutsangebot kann sie schon im Gespräch nach der Mitteilung machen; ein persönliches Auftauchen muss keine Pflichtszene sein.
 
 **Sprechvorschlag:** „Sie braucht Ruhe und jemanden, der ihre Lage versteht. Lassen Sie mich Johanna in meine Obhut nehmen. Ich kann mich um sie kümmern und ihr helfen.“
 
