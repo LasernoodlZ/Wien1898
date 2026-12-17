@@ -126,6 +126,16 @@ Mit Einverständnis der Eltern Emils Zimmer und die Arbeitsunterlagen ansehen.
 
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### abschnitt
+
+Notiz
+
+### spielertext
+
+Mit Moser die ausstehenden Zahlungen durchgehen. Rechnungsbuch liegt hinten in der Werkstatt.
+
 <a id="hw-l04b"></a>
 
 ## L04b · Bertas Bitte
@@ -163,6 +173,22 @@ Berta
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
 Falls die Gruppe Berta nicht zuordnen kann, können die Eltern sie als Kollegin aus der Blumenhandlung identifizieren. Das ist vorhandene Familienkenntnis, kein zusätzlicher Geheimhinweis.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### abschnitt
+
+Brief
+
+### spielertext
+
+Lieber Emil,
+
+könntest du einmal bei uns vorbeikommen? Ich mache mir um Hanna Sorgen. Sie bemüht sich sehr, aber sie ist in letzter Zeit oft so erschöpft.
+
+Bitte sprich zunächst mit mir. Ich möchte nicht, dass sie glaubt, wir würden hinter ihrem Rücken über sie reden.
+
+Berta
 
 <a id="hw-b01"></a>
 
@@ -265,6 +291,12 @@ Sie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald i
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
 Relative Datumszeichen vor dem Handout durch Kalenderdaten ersetzen. Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.
+
+Abschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).
+
+### abschnitt
+
+Einträge
 
 <a id="hw-b04"></a>
 
@@ -520,6 +552,12 @@ Mit Berta oder Kern die begründete Suche besprechen und Zugang zu Hannas persö
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
 Datumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.
+
+Abschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).
+
+### abschnitt
+
+Kalendereinträge
 
 <a id="hw-k05"></a>
 
@@ -845,6 +883,18 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Alte Überlieferung als Teilwissen; Annahme der Bindung ist nötig, bloßes Sehen nicht.
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### abschnitt
+
+Vom Gast, der bei den Schlafenden bleibt
+
+### spielertext
+
+Wo der Gast Aufnahme findet, bleibt er bei dem, der ihm geantwortet hat. Seine Nähe mag Trost sein, doch der Mensch wird müde und verliert die Freude an dem, was ihm einst lieb war.
+
+Wer das Band von außen zerreißen will, ruft die Abwehr des Gastes hervor.
+
 <a id="hw-s03"></a>
 
 ## S03 · Die Träne als Schutz
@@ -883,6 +933,20 @@ Schutzfunktion in spielbarer Klarheit. Bei Handoutgestaltung Zeichnung noch erg�
 
 Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### abschnitt
+
+Von der Träne
+
+### spielertext
+
+Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei. Lege zuvor eine Träne der Gnade zu Boden, ihren offenen Mund nach unten, damit der Mensch an seiner Seele unversehrt bleibe.
+
+Sie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.
+
+Die Träne schützt den Menschen, wenn das Band gelöst und der Gast entlassen oder gefangen wird. Ohne sie kann das Lösen die Seele dauerhaft verletzen. Vor dem Tod des noch gebundenen Gastes aber schützt sie nicht; davon handelt die folgende Warnung.
+
 <a id="hw-s04a"></a>
 
 ## S04a · Warnung vor Tötung
@@ -917,6 +981,18 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze steht seit 17.12.2026 ausdrücklich im Fundtext (Issue #13).
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### abschnitt
+
+Warnung
+
+### spielertext
+
+Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.
+
+Davor schützt auch die Träne nicht. Wird der Gast getötet, solange er noch an den Menschen gebunden ist, so stirbt der Mensch mit ihm, auch wenn die Träne bereitliegt.
+
 <a id="hw-s04b"></a>
 
 ## S04b · Freiwillige Heimkehr
@@ -948,6 +1024,16 @@ Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm a
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Kein zusätzliches Portal nötig. Loslassen muss beiderseitig sein.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### abschnitt
+
+Vom Loslassen
+
+### spielertext
+
+Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam. Doch lege die Träne bereit, damit das Ende des Bandes den Menschen nicht verwunde.
 
 <a id="hw-s05"></a>
 
@@ -1021,6 +1107,53 @@ Original = mobiles lokales Gefängnis. Fundbehälter und genaue Gestaltung offen
 Die bekannte Ausführung ist jetzt auch im Spielertext ausdrücklich erklärt und steht nicht nur im SL-Regelfeld des Gegenstands. Noch kein zusätzlicher Fundort oder Ersatz für verlorenes Quellenwissen.
 
 Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### abschnitt
+
+Anleitung und Wortlaut
+
+### spielertext
+
+**Ausführung der alten Anleitung**
+
+Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten. Ohne sie trägt die gebundene Person beim Einschließen einen dauerhaften Schaden an der Seele davon. Den Gast zu töten, solange er noch gebunden ist, tötet auch den Menschen; davor schützt die Träne nicht.
+
+**Begleittext**
+
+Wo zwei einander nahestehen, mögen sie dem wandernden Gast gemeinsam eine andere Bleibe bereiten. So bewahrt der Anhänger ihren Schlaf. Was in ihm Aufnahme findet, bleibt an ihn gebunden.
+
+**Wortlaut**
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
 
 <a id="hw-s06"></a>
 

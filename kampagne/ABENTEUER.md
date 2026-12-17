@@ -945,6 +945,7 @@ Art: echt
 Fundort: Emils Beobachtungsheft
 Führt zu: Emil beobachtete Hanna aus Sorge
 Bedingung: Moser durch einen glaubwürdigen Familienauftrag oder ein überzeugendes Anliegen zur Einsicht bewegen.
+Abschnitt: Einträge
 
 ## Inhalt
 **D−8**
@@ -963,6 +964,8 @@ Sie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald i
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
 Relative Datumszeichen vor dem Handout durch Kalenderdaten ersetzen. Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.
+
+Abschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).
 
 # Hinweis: B04 · Vergangene Einladung nach Rabenau
 ID: hw-b04
@@ -1426,6 +1429,7 @@ Art: echt
 Fundort: Johannas Taschenkalender
 Führt zu: Johanna suchte und beendete Gespräche in St. Severin
 Bedingung: Mit Berta oder Kern die begründete Suche besprechen und Zugang zu Hannas persönlichem Fach erhalten.
+Abschnitt: Kalendereinträge
 
 ## Inhalt
 **D−15:** Vormittags im Geschäft. Nachmittags übernimmt Berta.
@@ -1443,6 +1447,8 @@ Bedingung: Mit Berta oder Kern die begründete Suche besprechen und Zugang zu Ha
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
 Datumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.
+
+Abschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).
 
 # Hinweis: K05 · Berta über die Gesprächstermine
 ID: hw-k05
@@ -1506,12 +1512,18 @@ Art: echt
 Fundort: Emils Arbeitskalender
 Führt zu: Emils Arbeitsunterlagen führen zur Werkstatt
 Bedingung: Mit Einverständnis der Eltern Emils Zimmer und die Arbeitsunterlagen ansehen.
+Abschnitt: Notiz
 
 ## Inhalt
 „Mit Moser die ausstehenden Zahlungen durchgehen. Rechnungsbuch liegt hinten in der Werkstatt.“
 
+## Spielertext
+Mit Moser die ausstehenden Zahlungen durchgehen. Rechnungsbuch liegt hinten in der Werkstatt.
+
 ## Notizen
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Hinweis: L04b · Bertas Bitte
 ID: hw-l04b
@@ -1519,8 +1531,18 @@ Art: echt
 Fundort: Bertas Nachricht an Emil
 Führt zu: In der Blumenhandlung nachfragen
 Bedingung: Die private Nachricht in Emils Zimmer lesen.
+Abschnitt: Brief
 
 ## Inhalt
+Lieber Emil,
+
+könntest du einmal bei uns vorbeikommen? Ich mache mir um Hanna Sorgen. Sie bemüht sich sehr, aber sie ist in letzter Zeit oft so erschöpft.
+
+Bitte sprich zunächst mit mir. Ich möchte nicht, dass sie glaubt, wir würden hinter ihrem Rücken über sie reden.
+
+Berta
+
+## Spielertext
 Lieber Emil,
 
 könntest du einmal bei uns vorbeikommen? Ich mache mir um Hanna Sorgen. Sie bemüht sich sehr, aber sie ist in letzter Zeit oft so erschöpft.
@@ -1533,6 +1555,8 @@ Berta
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
 Falls die Gruppe Berta nicht zuordnen kann, können die Eltern sie als Kollegin aus der Blumenhandlung identifizieren. Das ist vorhandene Familienkenntnis, kein zusätzlicher Geheimhinweis.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Hinweis: R01 · Reiters Einschätzung der Todesverletzung
 ID: hw-r01
@@ -1585,8 +1609,14 @@ Art: echt
 Fundort: Überlieferung vom nächtlichen Gast
 Führt zu: Es besteht eine angenommene Bindung
 Bedingung: Grete oder Konrad um passende Überlieferungen bitten und die Abhandlung lesen.
+Abschnitt: Vom Gast, der bei den Schlafenden bleibt
 
 ## Inhalt
+Wo der Gast Aufnahme findet, bleibt er bei dem, der ihm geantwortet hat. Seine Nähe mag Trost sein, doch der Mensch wird müde und verliert die Freude an dem, was ihm einst lieb war.
+
+Wer das Band von außen zerreißen will, ruft die Abwehr des Gastes hervor.
+
+## Spielertext
 Wo der Gast Aufnahme findet, bleibt er bei dem, der ihm geantwortet hat. Seine Nähe mag Trost sein, doch der Mensch wird müde und verliert die Freude an dem, was ihm einst lieb war.
 
 Wer das Band von außen zerreißen will, ruft die Abwehr des Gastes hervor.
@@ -1596,14 +1626,24 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Alte Überlieferung als Teilwissen; Annahme der Bindung ist nötig, bloßes Sehen nicht.
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 # Hinweis: S03 · Die Träne als Schutz
 ID: hw-s03
 Art: echt
 Fundort: Überlieferung vom nächtlichen Gast
 Führt zu: Die Träne schützt vor dem Rückstoß
 Bedingung: Den Schutzabschnitt mit der Zeichnung der Glasröhre lesen.
+Abschnitt: Von der Träne
 
 ## Inhalt
+Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei. Lege zuvor eine Träne der Gnade zu Boden, ihren offenen Mund nach unten, damit der Mensch an seiner Seele unversehrt bleibe.
+
+Sie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.
+
+Die Träne schützt den Menschen, wenn das Band gelöst und der Gast entlassen oder gefangen wird. Ohne sie kann das Lösen die Seele dauerhaft verletzen. Vor dem Tod des noch gebundenen Gastes aber schützt sie nicht; davon handelt die folgende Warnung.
+
+## Spielertext
 Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei. Lege zuvor eine Träne der Gnade zu Boden, ihren offenen Mund nach unten, damit der Mensch an seiner Seele unversehrt bleibe.
 
 Sie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.
@@ -1617,14 +1657,22 @@ Schutzfunktion in spielbarer Klarheit. Bei Handoutgestaltung Zeichnung noch erg�
 
 Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 # Hinweis: S04a · Warnung vor Tötung
 ID: hw-s04a
 Art: echt
 Fundort: Überlieferung vom nächtlichen Gast
 Führt zu: Tötung setzt die gespeicherte Energie frei
 Bedingung: Die Warnung in der alten Abhandlung lesen.
+Abschnitt: Warnung
 
 ## Inhalt
+Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.
+
+Davor schützt auch die Träne nicht. Wird der Gast getötet, solange er noch an den Menschen gebunden ist, so stirbt der Mensch mit ihm, auch wenn die Träne bereitliegt.
+
+## Spielertext
 Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.
 
 Davor schützt auch die Träne nicht. Wird der Gast getötet, solange er noch an den Menschen gebunden ist, so stirbt der Mensch mit ihm, auch wenn die Träne bereitliegt.
@@ -1634,14 +1682,20 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze steht seit 17.12.2026 ausdrücklich im Fundtext (Issue #13).
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 # Hinweis: S04b · Freiwillige Heimkehr
 ID: hw-s04b
 Art: echt
 Fundort: Überlieferung vom nächtlichen Gast
 Führt zu: Freiwilliges beiderseitiges Loslassen ermöglicht Heimkehr
 Bedingung: Den Abschnitt über das Loslassen lesen.
+Abschnitt: Vom Loslassen
 
 ## Inhalt
+Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam. Doch lege die Träne bereit, damit das Ende des Bandes den Menschen nicht verwunde.
+
+## Spielertext
 Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam. Doch lege die Träne bereit, damit das Ende des Bandes den Menschen nicht verwunde.
 
 ## Notizen
@@ -1649,12 +1703,15 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Kein zusätzliches Portal nötig. Loslassen muss beiderseitig sein.
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 # Hinweis: S05 · Das alte Nachtgeflecht und sein Spruch
 ID: hw-s05
 Art: echt
 Fundort: Nachtgeflecht aus St. Severin
 Führt zu: Ein Nachtgeflecht kann das Wesen binden
 Bedingung: Im Bestand auf das Original und die zugehörige Ritualüberlieferung stoßen; Zugang plausibel begründen.
+Abschnitt: Anleitung und Wortlaut
 
 ## Inhalt
 **Ausführung der alten Anleitung**
@@ -1662,6 +1719,46 @@ Bedingung: Im Bestand auf das Original und die zugehörige Ritualüberlieferung 
 Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten. Ohne sie trägt die gebundene Person beim Einschließen einen dauerhaften Schaden an der Seele davon. Den Gast zu töten, solange er noch gebunden ist, tötet auch den Menschen; davor schützt die Träne nicht.
 
 **Begleittext – Entwurf**
+
+Wo zwei einander nahestehen, mögen sie dem wandernden Gast gemeinsam eine andere Bleibe bereiten. So bewahrt der Anhänger ihren Schlaf. Was in ihm Aufnahme findet, bleibt an ihn gebunden.
+
+**Wortlaut**
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Spielertext
+**Ausführung der alten Anleitung**
+
+Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten. Ohne sie trägt die gebundene Person beim Einschließen einen dauerhaften Schaden an der Seele davon. Den Gast zu töten, solange er noch gebunden ist, tötet auch den Menschen; davor schützt die Träne nicht.
+
+**Begleittext**
 
 Wo zwei einander nahestehen, mögen sie dem wandernden Gast gemeinsam eine andere Bleibe bereiten. So bewahrt der Anhänger ihren Schlaf. Was in ihm Aufnahme findet, bleibt an ihn gebunden.
 
@@ -1704,6 +1801,8 @@ Original = mobiles lokales Gefängnis. Fundbehälter und genaue Gestaltung offen
 Die bekannte Ausführung ist jetzt auch im Spielertext ausdrücklich erklärt und steht nicht nur im SL-Regelfeld des Gegenstands. Noch kein zusätzlicher Fundort oder Ersatz für verlorenes Quellenwissen.
 
 Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Hinweis: S06 · Jüngere naturkundliche Schrift
 ID: hw-s06
@@ -2125,9 +2224,16 @@ Private Aufzeichnungen zum Geschwisterversuch. Inhaltlicher Kenntnisstand nach d
 # Gegenstand: Bertas Nachricht an Emil
 ID: obj-berta
 Fundort: Emils Zimmer
+Spielername: Brief an Emil
 
 ## Beschreibung
 Kurze private Nachricht, die Sorge um Hanna ausdrückt.
+
+## Spielerbeschreibung
+Ein kurzer, handgeschriebener Brief an Emil.
+
+## Notizen
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Gegenstand: Besuchskarte Falkenried
 ID: obj-karte
@@ -2139,16 +2245,30 @@ Fundort: Private Unterlagen Rabenau
 # Gegenstand: Emils Arbeitskalender
 ID: obj-kal-emil
 Fundort: Emils Zimmer
+Spielername: Emils Arbeitskalender
 
 ## Beschreibung
 Zwischen Arbeitsnotizen und Einbandentwürfen.
 
+## Spielerbeschreibung
+Ein abgegriffener Kalender zwischen Arbeitsnotizen und Einbandentwürfen.
+
+## Notizen
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 # Gegenstand: Emils Beobachtungsheft
 ID: obj-heft
 Fundort: Schreibzimmer der Buchbinderei
+Spielername: Emils Notizheft
 
 ## Beschreibung
 Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt.
+
+## Spielerbeschreibung
+Ein kleines Heft mit privaten Notizen in Emils Handschrift.
+
+## Notizen
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Gegenstand: Emils offene Spielrechnung
 ID: obj-schuld
@@ -2225,9 +2345,16 @@ Vertrauliche Unterlage des Arztes; Einsicht nicht automatisch.
 # Gegenstand: Johannas Taschenkalender
 ID: obj-kal-hanna
 Fundort: Arbeitsraum der Blumenhandlung
+Spielername: Johannas Taschenkalender
 
 ## Beschreibung
 Im persönlichen Fach des Holzschranks, zwischen Schürze und Kleinigkeiten. Arbeitsorganisation, Zukunftspläne und Gesprächstermine.
+
+## Spielerbeschreibung
+Ein kleiner, viel benutzter Taschenkalender.
+
+## Notizen
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Gegenstand: Karte zur Bibliotheksablage
 ID: obj-bibkarte
@@ -2281,6 +2408,7 @@ Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte 
 # Gegenstand: Nachtgeflecht aus St. Severin
 ID: obj-nacht-kirche
 Fundort: Registratur St. Severin
+Spielername: Altes Nachtgeflecht
 
 ## Beschreibung
 Altes Original eines schlafschützenden Anhängers. Lokales mobiles Gefängnis, keine Verbindung zu Falkenrieds Infrastruktur. Genauer Fundbehälter und endgültiges Aussehen offen.
@@ -2317,8 +2445,13 @@ Hier sei dir Raum.
 Was jenseits dieses Kreises liegt,
 sei dir verschlossen.
 
+## Spielerbeschreibung
+Ein alter, schlafschützender Anhänger aus der Registratur von St. Severin.
+
 ## Notizen
 Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Gegenstand: Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen
 ID: obj-schrift
@@ -2364,9 +2497,16 @@ Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna ge
 # Gegenstand: Überlieferung vom nächtlichen Gast
 ID: obj-alt
 Fundort: Registratur St. Severin
+Spielername: Alte Abhandlung aus St. Severin
 
 ## Beschreibung
 Alte Abhandlung mit Zeichnung einer natürlichen Glasröhre sowie Abschnitten zu Bindung, Schutz, Heimkehr und Gefangennahme. Exaktes Alter und Herkunft noch offen.
+
+## Spielerbeschreibung
+Eine alte, handgeschriebene Abhandlung mit der Zeichnung einer röhrenförmigen Glasbildung.
+
+## Notizen
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 # Notiz: Mittagsereignis · Gretes Nachricht
 ID: notiz-ereignis-mittag

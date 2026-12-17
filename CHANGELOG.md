@@ -1,5 +1,9 @@
 # Änderungen
 
+## 17.12.2026 · Inventarentwürfe (Issue #15)
+
+- Spielername/-text für sechs Fundstücke und Abschnittstitel/Spielertexte ihrer Hinweise vorbereitet (Übersicht session/entwuerfe/F19-inventar.md). Heft und Taschenkalender ohne Spielertext, bis Kalenderdaten entschieden sind. Keine Freigaben, F19 in_arbeit.
+
 ## 17.12.2026 · Entwurf F06-Versuchsakte (Issue #14)
 
 - session/entwuerfe/F17-versuchsakte.md: lesbarer Handoutentwurf zu hw-f06 mit Quellentabelle. Nicht übernommen, keine Freigabe. F17 in_arbeit.

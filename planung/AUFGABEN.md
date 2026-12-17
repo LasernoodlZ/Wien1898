@@ -240,7 +240,7 @@ Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis e
 
 ## F19 · Wichtige Fundstücke für Spieler vorbereiten
 
-- [ ] **P1 · Inhalt · offen**
+- [ ] **P1 · Inhalt · in_arbeit**
 
 Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft und Ritualunterlagen ergänzen. Nur die Einladung besitzt bisher Spielerfelder; Illustrationen sind optional.
 
@@ -249,6 +249,8 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 **Abhängigkeiten:** F09, F11
 
 **Bezug:** `obj-kal-emil`, `obj-berta`, `obj-heft`, `obj-kal-hanna`, `obj-alt`, `obj-nacht-kirche`
+
+**Nachweis:** 17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben.
 
 ## F20 · Veraltete App-Aussagen in Abenteuertexten korrigieren
 

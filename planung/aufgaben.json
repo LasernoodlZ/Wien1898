@@ -313,7 +313,7 @@
   {
     "id": "F19",
     "priority": "P1",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Wichtige Fundstücke für Spieler vorbereiten",
     "kind": "Inhalt",
     "action": "Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft und Ritualunterlagen ergänzen. Nur die Einladung besitzt bisher Spielerfelder; Illustrationen sind optional.",
@@ -329,7 +329,8 @@
     "dependsOn": [
       "F09",
       "F11"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben."
   },
   {
     "id": "F20",

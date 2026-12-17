@@ -16,6 +16,18 @@ raum-emil
 
 Zwischen Arbeitsnotizen und Einbandentwürfen.
 
+### spielername
+
+Emils Arbeitskalender
+
+### spielertext
+
+Ein abgegriffener Kalender zwischen Arbeitsnotizen und Einbandentwürfen.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 <a id="obj-berta"></a>
 
 ## Bertas Nachricht an Emil
@@ -30,6 +42,18 @@ raum-emil
 
 Kurze private Nachricht, die Sorge um Hanna ausdrückt.
 
+### spielername
+
+Brief an Emil
+
+### spielertext
+
+Ein kurzer, handgeschriebener Brief an Emil.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 <a id="obj-heft"></a>
 
 ## Emils Beobachtungsheft
@@ -43,6 +67,18 @@ raum-buch-schreib
 ### beschreibung
 
 Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt.
+
+### spielername
+
+Emils Notizheft
+
+### spielertext
+
+Ein kleines Heft mit privaten Notizen in Emils Handschrift.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 <a id="obj-einladung"></a>
 
@@ -87,6 +123,18 @@ raum-blumen-hinten
 ### beschreibung
 
 Im persönlichen Fach des Holzschranks, zwischen Schürze und Kleinigkeiten. Arbeitsorganisation, Zukunftspläne und Gesprächstermine.
+
+### spielername
+
+Johannas Taschenkalender
+
+### spielertext
+
+Ein kleiner, viel benutzter Taschenkalender.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 <a id="obj-akte"></a>
 
@@ -143,6 +191,18 @@ raum-register
 ### beschreibung
 
 Alte Abhandlung mit Zeichnung einer natürlichen Glasröhre sowie Abschnitten zu Bindung, Schutz, Heimkehr und Gefangennahme. Exaktes Alter und Herkunft noch offen.
+
+### spielername
+
+Alte Abhandlung aus St. Severin
+
+### spielertext
+
+Eine alte, handgeschriebene Abhandlung mit der Zeichnung einer röhrenförmigen Glasbildung.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 <a id="obj-schrift"></a>
 
@@ -208,6 +268,16 @@ sei dir verschlossen.
 ### notizen
 
 Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### spielername
+
+Altes Nachtgeflecht
+
+### spielertext
+
+Ein alter, schlafschützender Anhänger aus der Registratur von St. Severin.
 
 <a id="obj-traene"></a>
 
