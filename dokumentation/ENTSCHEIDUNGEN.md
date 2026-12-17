@@ -26,6 +26,8 @@ Stand 17.12.2026. Kategorien: **vorhanden** = in aktuellen Daten; **dokumentiert
 
 Überblick und Mittagsnotiz behaupten fehlende Karte beziehungsweise fehlendes Aufpoppen. Tatsächlich sind Karte und Ereigniseintrag vorhanden, die Umsetzung ist dokumentiert. F20 korrigiert nur die technischen Statussätze. Historische Auftragsdateien bleiben als historische Dokumente lesbar.
 
+**Stand 17.12.2026:** Im Repository korrigiert (F20 erledigt, Auftrag von Nico im Projektthread). Betroffen: overview.verlauf, overview.notizen, hw-s09, notiz-ereignis-mittag. Übernahme in die laufende App steht noch aus.
+
 ## Offene Entscheidungen vor Freitag
 
 | Thema | Aufgabe |
@@ -58,3 +60,7 @@ Je Beschluss: Datum · Thema · Entscheidung im Wortlaut oder präziser Zusammen
 **App:** Noch nicht übernommen.
 
 **Leitungshilfen:** [SPIELLOGIK](../session/SPIELLOGIK.md), [FINALE](../session/FINALE.md), [HINWEISWEGE](../session/HINWEISWEGE.md). Wortlautvorschläge und zusätzliche Fundplatzierung bleiben als solche gekennzeichnet.
+
+## Protokoll
+
+- **17.12.2026 · Platzhalter (F09).** Nico im Projektthread: Dorfname frei wählbar, nahe Wien, etwa zwei Kutschenstunden; Hausnummern wie historisch üblich (Wien nummerierte seit 1862 straßenweise). Umsetzung durch Claude: Dorf Lindenhain im Wienerwald, Absetzpunkt Wegkapelle am Dorfrand; Rabenau Wien IV., Wohllebengasse 9; Falkenried Wien XIII., Gloriettegasse 21; Heller Burggasse 38; Einladung „Donnerstag, halb acht Uhr“; Spielschuld „bis Monatsende“, Unterschrift „E. Leitner“; Etikett „Nr. 1147 · 4 fl. 50 kr.“. Betroffen: hw-b04, hw-a03, hw-a05, hw-s06, hw-s07, hw-s09, hw-h02, hw-f07, hw-g02, er-land, nsc-konrad, nsc-grete, nsc-kutscher, nsc-johanna, nsc-wesen, ort-land, notiz-zeit, notiz-ereignis-mittag, ereignis-grete-mittag. Repository: übernommen. App: offen. Spielschuld A03: 1.000 Gulden (Nico, 17.12.2026). Dorf Lindenhain von Nico bestätigt.

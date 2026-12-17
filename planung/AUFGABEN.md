@@ -112,7 +112,7 @@ Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachri
 
 ## F09 · Platzhalter konsistent schließen
 
-- [ ] **P0 · Inhalt · offen**
+- [x] **P0 · Inhalt · erledigt**
 
 Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.
 
@@ -121,6 +121,8 @@ Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Abse
 **Abhängigkeiten:** keine
 
 **Bezug:** `hw-b04`, `hw-a03`, `hw-a05`, `hw-s06`, `hw-s07`, `hw-s09`, `hw-h02`, `hw-f07`, `hw-g02`
+
+**Nachweis:** 17.12.2026, Claude nach Nicos Freigabe: alle 18 Platzhalterfelder in wien-1898.json geschlossen; planung/PLATZHALTER.md leer; check.cjs ohne Fehler. Protokoll in ENTSCHEIDUNGEN.md. Übernahme in die App steht aus.
 
 ## F10 · Einstieg und Auftrag spielbereit machen
 
@@ -248,7 +250,7 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 
 ## F20 · Veraltete App-Aussagen in Abenteuertexten korrigieren
 
-- [ ] **P1 · Dokumentation · offen**
+- [x] **P1 · Dokumentation · erledigt**
 
 Überblick, S09 und Mittagsnotiz behaupten noch, Karte oder Ereignisfunktion fehlten. Nur technische Statussätze korrigieren; erzählerische Unsicherheiten nicht beseitigen.
 
@@ -257,6 +259,8 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 **Abhängigkeiten:** keine
 
 **Bezug:** `overview.verlauf`, `overview.notizen`, `hw-s09`, `notiz-ereignis-mittag`
+
+**Nachweis:** 17.12.2026, Claude: overview.verlauf, overview.notizen, hw-s09 (notizen) und notiz-ereignis-mittag (App-Stand) beschreiben Karte und Ereignis Gretes Nachricht als vorhanden; Wortlaut für S09 und Mittagsnotiz aus dem übernommenen Material (mit-Ereignis) angeglichen. Nur Repository; Übernahme in die laufende App steht aus.
 
 ## F21 · Optionalen Kutscherzugang konkretisieren
 
@@ -272,7 +276,7 @@ Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar
 
 ## F22 · Wichtige NSC als kurze Spielhilfen vorbereiten
 
-- [ ] **P1 · Inhalt · offen**
+- [ ] **P1 · Inhalt · in_arbeit**
 
 Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna Auftreten, Ziel, Grenze und zentrale Auskunft griffbereit halten.
 
@@ -281,6 +285,8 @@ Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna
 **Abhängigkeiten:** F11
 
 **Bezug:** `nsc-prof`, `nsc-johanna`
+
+**Nachweis:** 17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind.
 
 ## F23 · Generalprobe der Ermittlungswege
 

@@ -30,7 +30,7 @@ nsc-grete
 
 ### erinnerung
 
-Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?
+Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?
 
 ### weitergabe
 

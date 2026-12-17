@@ -166,7 +166,7 @@ Hanna
 
 morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
 vormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
-mittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.
+mittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).
 nachmittags: [[Stube im Großelternhaus]]
 abends: [[Stube im Großelternhaus]]
 
@@ -543,7 +543,7 @@ Bedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nic
 
 [[S07 · Konrad empfiehlt Heller]]
 Bedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.
-„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“
+„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“
 
 [[S08 · Konrads unsichere Sichtung]]
 Bedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.
@@ -589,11 +589,11 @@ Grete Hofer, Grete
 Bedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.
 **Gretes Beobachtung**
 
-„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“
 
 **Nachricht, falls die Gruppe bereits weitergezogen ist**
 
-An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
 
 Grete Hofer, St. Severin
 
@@ -671,7 +671,7 @@ Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Kein
 
 morgens: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.
 vormittags: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.
-mittags: Fahrt nach [Ortschaft], nicht stationär am Vorplatz.
+mittags: Fahrt nach Lindenhain, nicht stationär am Vorplatz.
 nachmittags: Aufenthaltsort und Rückkehr offen; nur nach plausibler Suche verfügbar.
 abends: Aufenthaltsort offen.
 
@@ -679,7 +679,7 @@ abends: Aufenthaltsort offen.
 
 [[G02 · Bestätigung durch den Kutscher]]
 Bedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
-„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“
+„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“
 
 <a id="nsc-prof"></a>
 
@@ -851,7 +851,7 @@ Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Kein
 
 morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
 vormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
-mittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.
+mittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).
 nachmittags: [[Stube im Großelternhaus]]
 abends: [[Stube im Großelternhaus]]
 
