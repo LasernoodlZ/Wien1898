@@ -112,7 +112,7 @@ Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Abse
 
 **Bezug:** `hw-b04`, `hw-a03`, `hw-a05`, `hw-s06`, `hw-s07`, `hw-s09`, `hw-h02`, `hw-f07`, `hw-g02`
 
-**Nachweis:** 17.12.2026, Claude: Vorschlag in session/vorschlag-f09-platzhalter.md. Wartet auf Nicos Bestätigung; noch nichts in wien-1898.json übernommen.
+**Nachweis:** 17.12.2026, Claude: Nach Nicos Freigabe 17 von 18 Platzhalterfeldern in wien-1898.json geschlossen (siehe ENTSCHEIDUNGEN.md, Protokoll). Offen: [Betrag] in hw-a03; wartet auf Nicos Entscheidung.
 
 ## F10 · Einstieg und Auftrag spielbereit machen
 

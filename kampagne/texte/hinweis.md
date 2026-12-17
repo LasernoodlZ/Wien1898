@@ -292,11 +292,11 @@ Die privaten Unterlagen im Schreibzimmer einsehen.
 
 Lieber Herr Leitner,
 
-ich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].
+ich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
 
 Mit verbindlichen Grüßen
 Theodor Rabenau
-[Adresse]
+Wien IV., Wohllebengasse 9
 
 ### notizen
 
@@ -312,11 +312,11 @@ Vorderseite
 
 Lieber Herr Leitner,
 
-ich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].
+ich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
 
 Mit verbindlichen Grüßen
 Theodor Rabenau
-[Adresse]
+Wien IV., Wohllebengasse 9
 
 <a id="hw-b05"></a>
 
@@ -703,9 +703,9 @@ Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen gelangen.
 
 Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].
 
-Ausgleich bis [Datum].
+Ausgleich bis Monatsende.
 
-[Unterschrift Emil Leitner]
+E. Leitner
 
 ### notizen
 
@@ -770,7 +770,7 @@ Nach Kontaktmöglichkeit fragen oder entsprechende Korrespondenz einsehen.
 ### inhalt
 
 Prof. Dr. von Falkenried
-[Korrespondenzadresse in Wien]
+Wien XIII., Gloriettegasse 21
 Besuche nach Vereinbarung.
 
 ### notizen
@@ -1038,7 +1038,7 @@ Die modernere Schrift zwischen den alten Beständen lesen.
 
 **Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen**
 Prof. Dr. von Falkenried
-[Korrespondenzadresse]
+Wien XIII., Gloriettegasse 21
 
 Die als „Tränen der Gnade“ bezeichneten Gegenstände sind röhrenförmige natürliche Glasbildungen. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre überlieferte Verwendung verdient eine gesonderte Prüfung.
 
@@ -1072,7 +1072,7 @@ Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.
 
 ### inhalt
 
-„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“
+„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“
 
 ### notizen
 
@@ -1136,11 +1136,11 @@ Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beo
 
 **Gretes Beobachtung**
 
-„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“
 
 **Nachricht, falls die Gruppe bereits weitergezogen ist**
 
-An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
 
 Grete Hofer, St. Severin
 
@@ -1212,7 +1212,7 @@ Passendes Stück ansehen und erwerben oder auf andere plausible Weise bekommen.
 
 Konjunktionsfulgurit
 Röhrenförmige natürliche Glasbildung
-[Inventarnummer] · [Preis]
+Nr. 1147 · 4 fl. 50 kr.
 
 ### notizen
 
@@ -1504,7 +1504,7 @@ Brief samt zugehörigem Umschlag in privaten Papieren finden.
 
 **Umschlag**
 An Prof. Dr. von Falkenried
-[Adresse]
+Wien XIII., Gloriettegasse 21
 
 **Briefentwurf**
 Liebe Clara,
@@ -1639,7 +1639,7 @@ Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
 
 ### inhalt
 
-„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“
+„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“
 
 ### notizen
 

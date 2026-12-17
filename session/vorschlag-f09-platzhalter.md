@@ -1,6 +1,8 @@
 # Vorschlag zu F09 · Platzhalter schließen
 
-**Status: Vorschlag von Claude, 17.12.2026. Noch nicht von Nico bestätigt und nicht in `kampagne/wien-1898.json` übernommen.** Grundlage: [PLATZHALTER.md](../planung/PLATZHALTER.md) (18 Felder). Nach Bestätigung einzeln übertragen, rendern und prüfen.
+**Stand 17.12.2026, nachts:** Nico hat Dorf (Wahl frei, nahe Wien, zwei Kutschenstunden) und Adressen mit Hausnummern freigegeben. Übernommen in `kampagne/wien-1898.json`: Dorf **Lindenhain im Wienerwald** (statt „Erlach“, weil es in Niederösterreich ein reales Erlach gibt), Absetzpunkt Wegkapelle, Adressen mit Hausnummern, Einladung, Datum und Unterschrift der Spielschuld, Hellers Etikett. **Offen ist nur noch der Betrag der Spielschuld (`[Betrag]` in A03).**
+
+Ursprünglicher Vorschlag von Claude: Grundlage: [PLATZHALTER.md](../planung/PLATZHALTER.md) (18 Felder). Nach Bestätigung einzeln übertragen, rendern und prüfen.
 
 Leitlinien: Keine realen Hausnummern, keine historischen Tatsachen behaupten, die Spielertexte nur so konkret machen, wie es am Tisch hilft. Wo eine Angabe nichts zur Spur beiträgt, wird sie gestrichen statt erfunden.
 
@@ -10,7 +12,7 @@ Leitlinien: Keine realen Hausnummern, keine historischen Tatsachen behaupten, di
 
 | Option | Vorschlag | Für / gegen |
 |---|---|---|
-| **A (empfohlen)** | Fiktives Dorf **„Erlach im Wienerwald“** | Passt zur fiktiven Kirche St. Severin, keine historischen Fakten nötig. Vor Übernahme kurz prüfen, ob der Name nicht mit einem realen Ort in der Nähe kollidiert. |
+| **A (empfohlen)** | Fiktives Dorf (ursprünglich „Erlach“, übernommen: **Lindenhain**) | Passt zur fiktiven Kirche St. Severin, keine historischen Fakten nötig. Vor Übernahme kurz prüfen, ob der Name nicht mit einem realen Ort in der Nähe kollidiert. |
 | B | Realer Ort im Wienerwald westlich der Stadt | Klingt authentisch, erzeugt aber Erwartungen an reale Geografie und Zeitangaben. |
 
 **Fahrzeit (Vorschlag):** etwa zwei Stunden mit der Mietkutsche. Das passt zum Zeitstrahl: Abfahrt mittags, Ankunft früher Nachmittag.

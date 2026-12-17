@@ -48,3 +48,7 @@ Exakte kosmische Ursache, Falkenrieds familiäre Schutzform, langfristige Versch
 ## Beschlüsse ab jetzt protokollieren
 
 Je Beschluss: Datum · Thema · Entscheidung im Wortlaut oder präziser Zusammenfassung · Ursprung · betroffene IDs · Übernahme in Repository · Übernahme in App · Prüfung. Eine Entscheidung und ihre technische Übernahme sind zwei getrennte Zustände.
+
+## Protokoll
+
+- **17.12.2026 · Platzhalter (F09).** Nico im Projektthread: Dorfname frei wählbar, nahe Wien, etwa zwei Kutschenstunden; Hausnummern wie historisch üblich (Wien nummerierte seit 1862 straßenweise). Umsetzung durch Claude: Dorf Lindenhain im Wienerwald, Absetzpunkt Wegkapelle am Dorfrand; Rabenau Wien IV., Wohllebengasse 9; Falkenried Wien XIII., Gloriettegasse 21; Heller Burggasse 38; Einladung „Donnerstag, halb acht Uhr“; Spielschuld „bis Monatsende“, Unterschrift „E. Leitner“; Etikett „Nr. 1147 · 4 fl. 50 kr.“. Betroffen: hw-b04, hw-a03, hw-a05, hw-s06, hw-s07, hw-s09, hw-h02, hw-f07, hw-g02, er-land, nsc-konrad, nsc-grete, nsc-kutscher, nsc-johanna, nsc-wesen, ort-land, notiz-zeit, notiz-ereignis-mittag, ereignis-grete-mittag. Repository: übernommen. App: offen. **Betrag der Spielschuld noch offen.**

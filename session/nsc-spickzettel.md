@@ -60,12 +60,12 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 
 ### Pfarrer Konrad Auer · 59, Vertrauter der Familie
 - **Will:** Johanna helfen und Vertraulichkeit wahren.
-- **Gibt preis:** S01 Johanna beschrieb eine Nähe, die guttat und veränderte; sie kam nach seinen Fragen nicht mehr. S07 empfiehlt Heller für die Zeichnung. S08 glaubt, sie heute Morgen in fremdem Mantel gesehen zu haben.
+- **Gibt preis:** S01 Johanna beschrieb eine Nähe, die guttat und veränderte; sie kam nach seinen Fragen nicht mehr. S07 empfiehlt Heller (Burggasse 38) für die Zeichnung. S08 glaubt, sie heute Morgen in fremdem Mantel gesehen zu haben.
 - **Grenze:** Emils Beichte (Spiel, Geld) bleibt geschützt und ist kein Lösungsweg.
 
 ### Grete (Margarete) Hofer · 62, Pfarrhaus und Registratur
 - **Will:** Bestände pflegen und bei berechtigter Suche helfen.
-- **Gibt preis:** Hilft bei alten Überlieferungen (S02 bis S05). **Ab Mittag:** S09 Abfahrt einer jungen Frau nach [Ortschaft]; persönlich oder per Bote über die Leitners.
+- **Gibt preis:** Hilft bei alten Überlieferungen (S02 bis S05). **Ab Mittag:** S09 Abfahrt einer jungen Frau nach Lindenhain; persönlich oder per Bote über die Leitners.
 - **Grenze:** Vor Mittag kein Wissen über die Abfahrt. Kein allwissender Bote.
 
 ## Hellers Naturalienhandlung
@@ -103,4 +103,4 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 - **Grenze:** Greift bei gewaltsamer Trennung an, sofern das Ritual nicht abgesichert ist. Spricht über Johanna.
 
 ### Kutscher (optional)
-- Bestätigt G02 nach der Fahrt. Name und Auffindbarkeit offen (F21); kein Flaschenhals.
+- Bestätigt G02 nach der Fahrt: Lindenhain, ausgestiegen an der Wegkapelle am Dorfrand. Name und Auffindbarkeit offen (F21); kein Flaschenhals.

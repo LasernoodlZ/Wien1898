@@ -428,14 +428,14 @@
       "order": 30,
       "f": {
         "kurz": "Johannas später Rückzugsort und bevorzugter Finalschauplatz.",
-        "beschreibung": "Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.\n\nJohanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorfname und Fahrzeit bleiben offen.",
+        "beschreibung": "Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.\n\nJohanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorf: Lindenhain im Wienerwald, etwa zwei Kutschenstunden von Wien (Beschluss 17.12.2026).",
         "notizen": "Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.\n\nAnkunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.",
         "tageszeiten": "morgens: Johanna ist noch nicht hier.\nmittags: Arbeitsentwurf: Sie bricht nach ihren gescheiterten Kontaktversuchen mit einer Kutsche auf.\nnachmittags: Arbeitsentwurf: Johanna erreicht das Haus.\nabends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Verlauf und Eingreifen der Professorin noch offen.",
         "vorlesen": "Etwas abseits des Dorfes steht ein kleines Haus mit verputzten Wänden und hölzernen Fensterläden. Ein niedriger Zaun umgibt den Garten; hinter dem Haus wachsen alte Obstbäume. Der schmale Weg endet an einer schlichten Haustür. Von hier aus könnt ihr nicht erkennen, ob jemand im Inneren ist."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T12:31:02.050Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "raum-land-stube",
@@ -523,12 +523,12 @@
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
         "aliase": "Hanna",
-        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
+        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
         "weiss": "[[G03 · Johanna erinnert sich an den Schlag]]\nBedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen.\n„Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“\n\n[[G04 · Das Wesen will bleiben und überleben]]\nBedingung: Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.\nJohanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“\n\n[[G05 · Loslassen statt Vernichtung]]\nBedingung: Über Johanna Verständnis, Sicherheit und eine freiwillige Alternative vermitteln.\nMögliche Annäherung im Gespräch, kein festes Kennwort: „Du musst nicht sterben. Aber du kannst nicht bei ihr bleiben, ohne ihr weiter zu nehmen. Wir wollen, dass ihr beide leben könnt.“\n\nJohanna muss selbst loslassen wollen. Über sie muss auch das Wesen eine Rückkehr als Überleben verstehen und freiwillig zustimmen."
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "nsc-moser",
@@ -698,11 +698,11 @@
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "weiss": "[[S01 · Konrads Gespräche mit Johanna]]\nBedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nicht um Emils geschützte Beichte.\n„Sie beschrieb eine Nähe, die ihr guttat und sie zugleich veränderte. Ich fragte sie, ob sie noch frei entscheiden könne und ob diese Nähe sie schwäche. Danach hatte ich das Gefühl, sie glaube, ich wolle ihr etwas nehmen. Sie kam nicht mehr.“\n\n[[S07 · Konrad empfiehlt Heller]]\nBedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.\n„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“\n\n[[S08 · Konrads unsichere Sichtung]]\nBedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.\n„Heute Morgen stand eine junge Frau eine Weile abseits. Ein Mantel, den ich an Johanna nicht kannte. Ich war gerade im Gespräch und dachte erst später, sie könnte es gewesen sein. Als ich wieder hinsah, war sie fort.“"
+        "weiss": "[[S01 · Konrads Gespräche mit Johanna]]\nBedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nicht um Emils geschützte Beichte.\n„Sie beschrieb eine Nähe, die ihr guttat und sie zugleich veränderte. Ich fragte sie, ob sie noch frei entscheiden könne und ob diese Nähe sie schwäche. Danach hatte ich das Gefühl, sie glaube, ich wolle ihr etwas nehmen. Sie kam nicht mehr.“\n\n[[S07 · Konrad empfiehlt Heller]]\nBedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.\n„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“\n\n[[S08 · Konrads unsichere Sichtung]]\nBedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.\n„Heute Morgen stand eine junge Frau eine Weile abseits. Ein Mantel, den ich an Johanna nicht kannte. Ich war gerade im Gespräch und dachte erst später, sie könnte es gewesen sein. Als ich wieder hinsah, war sie fort.“"
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "nsc-grete",
@@ -718,11 +718,11 @@
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
         "aliase": "Grete Hofer, Grete",
-        "weiss": "[[S09 · Grete beobachtet die Abfahrt]]\nBedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.\n**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin"
+        "weiss": "[[S09 · Grete beobachtet die Abfahrt]]\nBedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.\n**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin"
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "nsc-heller",
@@ -757,12 +757,12 @@
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "zeitplan": "morgens: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nvormittags: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nmittags: Fahrt nach [Ortschaft], nicht stationär am Vorplatz.\nnachmittags: Aufenthaltsort und Rückkehr offen; nur nach plausibler Suche verfügbar.\nabends: Aufenthaltsort offen.",
-        "weiss": "[[G02 · Bestätigung durch den Kutscher]]\nBedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.\n„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“"
+        "zeitplan": "morgens: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nvormittags: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nmittags: Fahrt nach Lindenhain, nicht stationär am Vorplatz.\nnachmittags: Aufenthaltsort und Rückkehr offen; nur nach plausibler Suche verfügbar.\nabends: Aufenthaltsort offen.",
+        "weiss": "[[G02 · Bestätigung durch den Kutscher]]\nBedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.\n„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“"
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "nsc-prof",
@@ -839,12 +839,12 @@
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
+        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
         "weiss": "Kein zusätzliches frei verfügbares Hinweiswissen ausgearbeitet. Nicht automatisch Kenntnis anderer Quellen voraussetzen."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "er-start",
@@ -1133,12 +1133,12 @@
       "parent": null,
       "order": 72,
       "f": {
-        "aussage": "Grete beobachtete die Abfahrt einer jungen Frau nach [Ortschaft]. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.",
+        "aussage": "Grete beobachtete die Abfahrt einer jungen Frau nach Lindenhain. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.",
         "wozu": "[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu diesem Dorf fragen. Erst [[Die Familie besitzt im genannten Dorf ein vertrautes Haus]] konkretisiert den Rückzugsort."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "er-transfer",
@@ -1572,14 +1572,14 @@
         "fundort": "obj-einladung",
         "erkenntnis": "er-rabenau",
         "bedingung": "Die privaten Unterlagen im Schreibzimmer einsehen.",
-        "inhalt": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].\n\nMit verbindlichen Grüßen\nTheodor Rabenau\n[Adresse]",
+        "inhalt": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9",
         "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatum liegt zurück. Keine zusätzliche Mahnung und kein unmittelbar bevorstehender Termin, der die Gruppe sofort nach Rabenau drängt.",
         "abschnitt": "Vorderseite",
-        "spielertext": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].\n\nMit verbindlichen Grüßen\nTheodor Rabenau\n[Adresse]"
+        "spielertext": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9"
       },
-      "v": 3,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T22:27:19.009Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-b05",
@@ -1792,12 +1792,12 @@
         "fundort": "obj-schuld",
         "erkenntnis": "er-geld",
         "bedingung": "Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen gelangen.",
-        "inhalt": "Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].\n\nAusgleich bis [Datum].\n\n[Unterschrift Emil Leitner]",
+        "inhalt": "Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].\n\nAusgleich bis Monatsende.\n\nE. Leitner",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBetrag, Datierung und genaue Rechtsform offen. Keine historische Vertragsbehauptung."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-a04",
@@ -1828,12 +1828,12 @@
         "fundort": "obj-karte",
         "erkenntnis": "er-kontakt",
         "bedingung": "Nach Kontaktmöglichkeit fragen oder entsprechende Korrespondenz einsehen.",
-        "inhalt": "Prof. Dr. von Falkenried\n[Korrespondenzadresse in Wien]\nBesuche nach Vereinbarung.",
+        "inhalt": "Prof. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\nBesuche nach Vereinbarung.",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nÖffentlicher Titel ohne Clara. Noch keine reale Adresse festlegen."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-s01",
@@ -1954,12 +1954,12 @@
         "fundort": "obj-schrift",
         "erkenntnis": "er-expertin",
         "bedingung": "Die modernere Schrift zwischen den alten Beständen lesen.",
-        "inhalt": "**Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen**\nProf. Dr. von Falkenried\n[Korrespondenzadresse]\n\nDie als „Tränen der Gnade“ bezeichneten Gegenstände sind röhrenförmige natürliche Glasbildungen. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre überlieferte Verwendung verdient eine gesonderte Prüfung.",
+        "inhalt": "**Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen**\nProf. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\n\nDie als „Tränen der Gnade“ bezeichneten Gegenstände sind röhrenförmige natürliche Glasbildungen. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre überlieferte Verwendung verdient eine gesonderte Prüfung.",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nFachliche Ansprechperson; kein Schuldeingeständnis. Zeichnung kann Heller gezeigt werden."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-s07",
@@ -1972,12 +1972,12 @@
         "fundort": "nsc-konrad",
         "erkenntnis": "er-heller",
         "bedingung": "Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.",
-        "inhalt": "„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“",
+        "inhalt": "„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-s08",
@@ -2008,12 +2008,12 @@
         "fundort": "nsc-grete",
         "erkenntnis": "er-land",
         "bedingung": "Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.",
-        "inhalt": "**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin",
+        "inhalt": "**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin",
         "notizen": "Festgelegt: neue Beobachtung ab der von der SL eingestellten Mittagsphase. Gretes Nachricht ist ein zweiter Übermittlungsweg desselben Hinweises, kein unabhängiger zusätzlicher Beleg.\n\nIst die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezogen und hat nach Johanna gefragt, lässt Grete die Nachricht durch einen Boten zur Familie Leitner bringen. Die Eltern leiten sie an einen bekannten oder vereinbarten Aufenthaltsort weiter; andernfalls bleibt sie zunächst dort. Kennt niemand den Aufenthaltsort der Gruppe, wählt die SL eine plausible spätere Begegnung oder Zustellung. Kein sofortiger allwissender Bote.\n\nDer App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. In der App als Ereignis [[Gretes Nachricht]] umgesetzt."
       },
-      "v": 5,
+      "v": 6,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:39:47.244Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-h01",
@@ -2044,12 +2044,12 @@
         "fundort": "obj-traene",
         "erkenntnis": "er-material",
         "bedingung": "Passendes Stück ansehen und erwerben oder auf andere plausible Weise bekommen.",
-        "inhalt": "**Sammlungsschild – Entwurf**\n\nKonjunktionsfulgurit\nRöhrenförmige natürliche Glasbildung\n[Inventarnummer] · [Preis]",
+        "inhalt": "**Sammlungsschild – Entwurf**\n\nKonjunktionsfulgurit\nRöhrenförmige natürliche Glasbildung\nNr. 1147 · 4 fl. 50 kr.",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nGegenstand ist beschaffbar. Das Etikett selbst erklärt keine Magie; die Verwendung stammt aus anderen Quellen. Lieferkette muss nicht ermittelt werden."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-f01",
@@ -2170,12 +2170,12 @@
         "fundort": "obj-brief-clara",
         "erkenntnis": "er-identitaet",
         "bedingung": "Brief samt zugehörigem Umschlag in privaten Papieren finden.",
-        "inhalt": "**Umschlag**\nAn Prof. Dr. von Falkenried\n[Adresse]\n\n**Briefentwurf**\nLiebe Clara,\n\nder junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine zusätzliche Einnahme. Von seiner Schwester erzählt er mit großer Zuneigung. Ich verstehe, weshalb dich die beiden interessieren. Termine besprich bitte unmittelbar mit ihm.\n\nTheodor",
+        "inhalt": "**Umschlag**\nAn Prof. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\n\n**Briefentwurf**\nLiebe Clara,\n\nder junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine zusätzliche Einnahme. Von seiner Schwester erzählt er mit großer Zuneigung. Ich verstehe, weshalb dich die beiden interessieren. Termine besprich bitte unmittelbar mit ihm.\n\nTheodor",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nIdentifikation über zusammengehörigen Umschlag und Brief. Persönliche Vertrautheit des Absenders bleibt Entwurf."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-f08",
@@ -2242,12 +2242,12 @@
         "fundort": "nsc-kutscher",
         "erkenntnis": "er-land",
         "bedingung": "Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.",
-        "inhalt": "„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“",
+        "inhalt": "„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nOptionale Bestätigung, kein notwendiger Flaschenhals. Person, Auffindbarkeit und Absetzpunkt noch offen; nicht als bereits anwesenden Zeugen im Haus behandeln."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-g03",
@@ -2323,11 +2323,11 @@
       "parent": null,
       "order": 142,
       "f": {
-        "text": "D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortschaft]. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nD abends: bevorzugtes Finale dort. Falkenrieds etwaiges späteres Eingreifen noch konkretisieren; sie kennt Johannas Aufenthaltsort nicht automatisch.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
+        "text": "D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Lindenhain. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nD abends: bevorzugtes Finale dort. Falkenrieds etwaiges späteres Eingreifen noch konkretisieren; sie kennt Johannas Aufenthaltsort nicht automatisch.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "notiz-wesen",
@@ -2517,11 +2517,11 @@
       "parent": null,
       "order": 156,
       "f": {
-        "text": "**Auslöser:** Die SL setzt in „Sitzung leiten“ die Tageszeit auf mittags. Bei übersprungener Mittagsphase ab nachmittags als noch offenes Ereignis anbieten.\n\n**Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.\n\n**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“\n\n**Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.\n\n**Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.\n\n**App-Stand (16.12.2026):** Umgesetzt als Ereignis [[Gretes Nachricht]]. Es erscheint in „Sitzung leiten“ als Erinnerung, sobald die SL mittags einstellt oder die Mittagsphase überspringt. Zustände: fällig, zurückgestellt, mitgeteilt, entfällt; dauerhaft im Spielstand, Zurückstellen der Tageszeit erzeugt keine Wiederholung. S09 wird erst bei „Den Figuren mitgeteilt“ als erzählt markiert."
+        "text": "**Auslöser:** Die SL setzt in „Sitzung leiten“ die Tageszeit auf mittags. Bei übersprungener Mittagsphase ab nachmittags als noch offenes Ereignis anbieten.\n\n**Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.\n\n**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“\n\n**Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.\n\n**Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.\n\n**App-Stand (16.12.2026):** Umgesetzt als Ereignis [[Gretes Nachricht]]. Es erscheint in „Sitzung leiten“ als Erinnerung, sobald die SL mittags einstellt oder die Mittagsphase überspringt. Zustände: fällig, zurückgestellt, mitgeteilt, entfällt; dauerhaft im Spielstand, Zurückstellen der Tageszeit erzeugt keine Wiederholung. S09 wird erst bei „Den Figuren mitgeteilt“ als erzählt markiert."
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T14:05:19.981Z",
-      "updated": "2026-12-17T00:39:47.244Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "ereignis-grete-mittag",
@@ -2536,14 +2536,14 @@
         "hinweise": [
           "hw-s09"
         ],
-        "erinnerung": "Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?",
+        "erinnerung": "Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?",
         "weitergabe": "**Gruppe ist in St. Severin:** Grete spricht sie direkt an.\n\n**Gruppe ist nach einer vorherigen Suche weitergezogen:** Grete schickt einen Boten an die Familie Leitner. Die Eltern leiten die Nachricht nur an einen bekannten oder vereinbarten Aufenthaltsort weiter oder bewahren sie bis zu einem plausiblen Kontakt auf.\n\nKein allwissender Bote, kein automatisch eintretendes Figurenwissen. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.",
         "folgen": "[[G01 · Marianne kennt das Haus im genannten Dorf]] kann nach Mitteilung des Dorfnamens das Haus konkretisieren. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.",
         "notizen": "Redaktionsgrundlage: [[Mittagsereignis · Gretes Nachricht]]. Gretes Nachricht ist ein zweiter Übermittlungsweg desselben Hinweises, kein unabhängiger zusätzlicher Beleg."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T14:39:24.638Z",
-      "updated": "2026-12-16T14:39:24.638Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "karte-wien",

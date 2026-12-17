@@ -336,7 +336,7 @@ Etwas abseits des Dorfes steht ein kleines Haus mit verputzten Wänden und hölz
 ## Beschreibung
 Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.
 
-Johanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorfname und Fahrzeit bleiben offen.
+Johanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorf: Lindenhain im Wienerwald, etwa zwei Kutschenstunden von Wien (Beschluss 17.12.2026).
 
 ## Je nach Tageszeit
 morgens: Johanna ist noch nicht hier.
@@ -611,7 +611,7 @@ Tötete Emil unter Einfluss der bestehenden Bindung. Noch weitgehend klar, aber 
 ## Zeitplan
 morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
 vormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
-mittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.
+mittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).
 nachmittags: [[Stube im Großelternhaus]]
 abends: [[Stube im Großelternhaus]]
 
@@ -635,7 +635,7 @@ Keine böse Gesamtabsicht. Bindung als höchster Wert; greift bei absichtlicher 
 ## Zeitplan
 morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
 vormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.
-mittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.
+mittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).
 nachmittags: [[Stube im Großelternhaus]]
 abends: [[Stube im Großelternhaus]]
 
@@ -653,12 +653,12 @@ Seiner Arbeit nachgehen.
 ## Weiß
 [[G02 · Bestätigung durch den Kutscher]]
 Bedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
-„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“
+„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“
 
 ## Zeitplan
 morgens: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.
 vormittags: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.
-mittags: Fahrt nach [Ortschaft], nicht stationär am Vorplatz.
+mittags: Fahrt nach Lindenhain, nicht stationär am Vorplatz.
 nachmittags: Aufenthaltsort und Rückkehr offen; nur nach plausibler Suche verfügbar.
 abends: Aufenthaltsort offen.
 
@@ -701,11 +701,11 @@ Die Bestände pflegen und bei berechtigter Suche helfen.
 Bedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.
 **Gretes Beobachtung**
 
-„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“
 
 **Nachricht, falls die Gruppe bereits weitergezogen ist**
 
-An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
 
 Grete Hofer, St. Severin
 
@@ -747,7 +747,7 @@ Bedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nic
 
 [[S07 · Konrad empfiehlt Heller]]
 Bedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.
-„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“
+„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“
 
 [[S08 · Konrads unsichere Sichtung]]
 Bedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.
@@ -863,9 +863,9 @@ Bedingung: Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen g
 ## Inhalt
 Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].
 
-Ausgleich bis [Datum].
+Ausgleich bis Monatsende.
 
-[Unterschrift Emil Leitner]
+E. Leitner
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -896,7 +896,7 @@ Bedingung: Nach Kontaktmöglichkeit fragen oder entsprechende Korrespondenz eins
 
 ## Inhalt
 Prof. Dr. von Falkenried
-[Korrespondenzadresse in Wien]
+Wien XIII., Gloriettegasse 21
 Besuche nach Vereinbarung.
 
 ## Notizen
@@ -966,20 +966,20 @@ Abschnitt: Vorderseite
 ## Inhalt
 Lieber Herr Leitner,
 
-ich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].
+ich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
 
 Mit verbindlichen Grüßen
 Theodor Rabenau
-[Adresse]
+Wien IV., Wohllebengasse 9
 
 ## Spielertext
 Lieber Herr Leitner,
 
-ich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].
+ich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
 
 Mit verbindlichen Grüßen
 Theodor Rabenau
-[Adresse]
+Wien IV., Wohllebengasse 9
 
 ## Notizen
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
@@ -1186,7 +1186,7 @@ Bedingung: Brief samt zugehörigem Umschlag in privaten Papieren finden.
 ## Inhalt
 **Umschlag**
 An Prof. Dr. von Falkenried
-[Adresse]
+Wien XIII., Gloriettegasse 21
 
 **Briefentwurf**
 Liebe Clara,
@@ -1253,7 +1253,7 @@ Führt zu: Eine junge Frau fuhr in das genannte Dorf
 Bedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
 
 ## Inhalt
-„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“
+„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -1334,7 +1334,7 @@ Bedingung: Passendes Stück ansehen und erwerben oder auf andere plausible Weise
 
 Konjunktionsfulgurit
 Röhrenförmige natürliche Glasbildung
-[Inventarnummer] · [Preis]
+Nr. 1147 · 4 fl. 50 kr.
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -1665,7 +1665,7 @@ Bedingung: Die modernere Schrift zwischen den alten Beständen lesen.
 ## Inhalt
 **Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen**
 Prof. Dr. von Falkenried
-[Korrespondenzadresse]
+Wien XIII., Gloriettegasse 21
 
 Die als „Tränen der Gnade“ bezeichneten Gegenstände sind röhrenförmige natürliche Glasbildungen. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre überlieferte Verwendung verdient eine gesonderte Prüfung.
 
@@ -1682,7 +1682,7 @@ Führt zu: Heller kann das natürliche Material bestimmen
 Bedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.
 
 ## Inhalt
-„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“
+„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -1712,11 +1712,11 @@ Bedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stell
 ## Inhalt
 **Gretes Beobachtung**
 
-„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“
 
 **Nachricht, falls die Gruppe bereits weitergezogen ist**
 
-An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
 
 Grete Hofer, St. Severin
 
@@ -1839,7 +1839,7 @@ Die noch nicht abschließend gestaltete Karte weist auf Bibliothek und alte Schu
 ID: er-land
 
 ## Aussage
-Grete beobachtete die Abfahrt einer jungen Frau nach [Ortschaft]. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.
+Grete beobachtete die Abfahrt einer jungen Frau nach Lindenhain. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.
 
 ## Wozu
 [[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu diesem Dorf fragen. Erst [[Die Familie besitzt im genannten Dorf ein vertrautes Haus]] konkretisiert den Rückzugsort.
@@ -2043,7 +2043,7 @@ Quelle: Margarete Hofer
 - [[S09 · Grete beobachtet die Abfahrt]]
 
 ## Erinnerung
-Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?
+Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?
 
 ## Weitergabe
 **Gruppe ist in St. Severin:** Grete spricht sie direkt an.
@@ -2310,7 +2310,7 @@ ID: notiz-ereignis-mittag
 
 **Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.
 
-**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“
+**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“
 
 **Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.
 
@@ -2358,7 +2358,7 @@ D−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive s
 
 D morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.
 
-D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortschaft]. Wissen erst danach verfügbar.
+D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Lindenhain. Wissen erst danach verfügbar.
 
 D früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.
 
