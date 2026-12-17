@@ -1,5 +1,11 @@
 # Änderungen
 
+## 17.12.2026 · F07 Herkunftsnotiz bei Heller (Issue #17)
+
+- Neu: Gegenstand obj-herkunft („Alte Herkunftsnotiz“, bei Heller) und Hinweis hw-h03 → er-heimkehr mit Nicos freigegebenem, leicht geglättetem Text. Spielername, Spielertext und Abschnitt vorbereitet; keine Freigabe.
+- nsc-heller.weiss, Spickzettel, HINWEISWEGE, UEBERGABE, PROJEKTSTAND, ENTSCHEIDUNGEN angepasst; Bibliotheksvorschlag hw-f04b als ersetzt markiert. F07 erledigt. Inhalt jetzt 161 Einträge.
+- Nur Repository, App unberührt.
+
 ## 17.12.2026 · Restwidersprüche und Spickzettel (Issue #12)
 
 - obj-traene: „Preis noch offen“ durch Hellers Etikett (Nr. 1147 · 4 fl. 50 kr.) ersetzt. obj-karte: Adresse Gloriettegasse 21 statt „noch offen“. hw-g02: Absetzpunkt Wegkapelle eingetragen; Person und Auffindbarkeit bleiben offen (F21). notiz-redaktion: F09-Angaben als festgelegt vermerkt.

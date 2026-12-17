@@ -99,7 +99,7 @@
   {
     "id": "F07",
     "priority": "P0",
-    "status": "in_arbeit",
+    "status": "erledigt",
     "title": "Zweiten Zugang zum Heimkehrwissen ausarbeiten",
     "kind": "Inhalt",
     "action": "S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.",
@@ -107,12 +107,13 @@
     "references": [
       "hw-s04b",
       "hw-g05",
-      "er-heimkehr"
+      "er-heimkehr",
+      "hw-h03"
     ],
     "dependsOn": [
       "F05"
     ],
-    "evidence": "17.12.2026 · Zweiter Bibliothekszugang samt Spielertext und vorgeschlagener ID in session/HINWEISWEGE.md vorbereitet. Neue Platzierung noch nicht bestätigt/importiert."
+    "evidence": "17.12.2026, Claude (Issue #17, Beschluss Nico): Herkunftsnotiz bei Heller als obj-herkunft (Fundort raum-heller, Spielername/-text) und hw-h03 (→ er-heimkehr, Abschnitt „Notiz“, Spielertext) angelegt; nsc-heller.weiss ergänzt. S04b unverändert. Kein Kaufzwang, kein Rätsel, keine Falkenried-Abhängigkeit. Bibliotheksvorschlag hw-f04b in HINWEISWEGE/UEBERGABE als ersetzt markiert. render/check erfolgreich. App: nicht übernommen, keine Spielerfreigabe."
   },
   {
     "id": "F08",

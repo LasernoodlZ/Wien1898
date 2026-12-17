@@ -1,6 +1,6 @@
 # Hinweiswege und Warnungen vor dem Finale
 
-Stand: 17.12.2026. Bestehende Quellen und vorbereitete Ausweichwege. **Neue Textfassungen und der zweite Heimkehrfund unten sind redaktionelle Vorschläge, noch nicht zusätzlich in die Abenteuerdatei importiert.**
+Stand: 17.12.2026. Bestehende Quellen und vorbereitete Ausweichwege. **Neue Textfassungen unten sind redaktionelle Vorschläge.** Der zweite Heimkehrfund liegt seit Nicos Beschluss vom 17.12.2026 bei Heller (H03, obj-herkunft) und ist in der Abenteuerdatei angelegt.
 
 ## Was die Gruppe unterscheiden können muss
 
@@ -8,7 +8,7 @@ Stand: 17.12.2026. Bestehende Quellen und vorbereitete Ausweichwege. **Neue Text
 |---|---|---|
 | Das Band lässt sich schützen | S03; weitere Unterweisung F03 | Schutz vor Tötung ausdrücklich ausschließen. |
 | Tötung des gebundenen Wesens tötet Johanna | S04a | Warnung in alternativen erreichbaren Anleitungen wiederholen. |
-| Freiwillige beiderseitige Heimkehr ist möglich | S04b | Bislang nur dieser ausgearbeitete Zugang vor dem Finale. |
+| Freiwillige beiderseitige Heimkehr ist möglich | S04b; H03 (Herkunftsnotiz bei Heller) | Zwei erreichbare Fundorte, nicht automatisch zwei unabhängige Autoren. |
 | Fangritual und zwei Stimmen | S05, F03 oder F04 | Ein gestohlener Anhänger liefert die mündliche Unterweisung nicht automatisch. |
 | Fassung der Professorin ist ein Transfer | F05 | Nicht aus F02 oder einem Wegweiser automatisch ableiten. |
 | Johanna ist ins Umland gefahren | S09 ab Mittag, optional G02 | Dorf ist noch nicht das konkrete Haus und die Mitteilung keine Ankunftsbestätigung. |
@@ -28,7 +28,15 @@ Die folgenden Fassungen präzisieren vorhandene Folgen und den Beschluss zur Tr�
 
 Das ist sachlich brauchbare Unterweisung, kein Eingeständnis des Transfers. Nach Einigung über die Textfassung in den jeweiligen tatsächlichen Fund/Unterweisungstext übernehmen, nicht nur in interne Regeln schreiben. Nicht alle Warnungen hinter derselben optionalen Quelle verstecken.
 
-## Zweiter Zugang zum Heimkehrwissen · ausgearbeiteter Vorschlag
+## Zweiter Zugang zum Heimkehrwissen · umgesetzt bei Heller
+
+**Beschluss Nico, 17.12.2026 (Issue #17):** Bei Hellers Träne liegt eine alte Herkunftsnotiz aus einem Nachlass (Gegenstand obj-herkunft, Hinweis hw-h03 → er-heimkehr). Zugang beim Betrachten oder Besprechen der Glasröhre; kein Kauf, kein Geheimwort, kein Suchrätsel. Heller hält den Inhalt für Volksglauben und kennt keine übernatürliche Wirkung. H01 bleibt Materialbestimmung, H02 Beschaffbarkeit.
+
+> Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.
+
+## Ersetzter Vorschlag · Bibliothek Falkenried (historisch)
+
+*Durch den Heller-Beschluss ersetzt. hw-f04b wurde nie angelegt und wird nicht angelegt.*
 
 **Ort:** Bereits vorhandene Bibliothek Falkenried. **Träger:** Die bereits dort vorhandene alte Überlieferung beim Original-Nachtgeflecht. Kein neuer NPC und kein neuer Geheimraum nötig. **Vorläufige Hinweis-ID:** hw-f04b; Erkenntnis er-heimkehr. Noch kein zusätzlicher Datensatz angelegt.
 
@@ -71,7 +79,7 @@ Nach Mitteilung des Dorfnamens kann G01 bei Marianne das Familienhaus zuordnen. 
 | Verlauf | Ergebnis / noch nötig |
 |---|---|
 | Kirche besucht, freiwillige Heimkehr gefunden | S04b liefert das nötige Wissen; passende Warnungen und Schutz ergänzen. |
-| Kirche übersehen, Bibliothek erkundet | Mit dem oben vorgeschlagenen zweiten Text möglich; ohne Übernahme weiterhin Lücke. |
+| Kirche übersehen, Heller besucht | H03 liefert das Heimkehrwissen; kein Geschäft mit Falkenried und keine Ortsmitteilung nötig. |
 | Professorin gemieden | Kein automatisches Scheitern: Kirchenoriginal, Heller und Heimkehrwissen bleiben zugänglich. |
 | Professorin erhält Ort, Gruppe lehnt Obhut ab | Sie kennt nur die mitgeteilten Angaben. Ablehnung löst keinen verpflichtenden Kampf aus. |
 | Professorin erhält keinen Ort | Kein Auftritt beim Haus. |

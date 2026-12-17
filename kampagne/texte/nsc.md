@@ -637,6 +637,10 @@ Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Kein
 Bedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.
 „Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“
 
+[[H03 · Herkunftsnotiz zur Träne]]
+Bedingung: Glasröhre betrachten oder besprechen; kein Kauf nötig.
+Heller zeigt die alte Herkunftsnotiz aus einem Nachlass bereitwillig und hält ihren Inhalt für überlieferten Volksglauben. Kein Magiewissen.
+
 <a id="nsc-kutscher"></a>
 
 ## Kutscher der Fahrt ins Umland

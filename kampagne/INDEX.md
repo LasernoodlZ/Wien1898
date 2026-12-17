@@ -71,7 +71,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Georg Weiss](texte/nsc.md#nsc-georg) · `nsc-georg`
 - [Johannas Schleierträger](texte/nsc.md#nsc-wesen) · `nsc-wesen`
 
-## Hinweise · 49
+## Hinweise · 50
 
 [Alle Hinweise lesen](texte/hinweis.md)
 
@@ -110,6 +110,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [S09 · Grete beobachtet die Abfahrt](texte/hinweis.md#hw-s09) · `hw-s09`
 - [H01 · Bestimmung des Fundstücks](texte/hinweis.md#hw-h01) · `hw-h01`
 - [H02 · Das passende Exemplar](texte/hinweis.md#hw-h02) · `hw-h02`
+- [H03 · Herkunftsnotiz zur Träne](texte/hinweis.md#hw-h03) · `hw-h03`
 - [F01 · Die vorsichtige Expertin](texte/hinweis.md#hw-f01) · `hw-f01`
 - [F02 · Ihr Preis ist Johannas Aufenthaltsort](texte/hinweis.md#hw-f02) · `hw-f02`
 - [F03 · Konkrete Anleitung nach Offenlegung des Ortes](texte/hinweis.md#hw-f03) · `hw-f03`
@@ -164,7 +165,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Beide müssen dem Loslassen zustimmen](texte/erkenntnis.md#er-loslassen) · `er-loslassen`
 - [Die Familie besitzt im genannten Dorf ein vertrautes Haus](texte/erkenntnis.md#er-haus) · `er-haus`
 
-## Gegenstände · 18
+## Gegenstände · 19
 
 [Alle Gegenstände lesen](texte/gegenstand.md)
 
@@ -180,6 +181,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen](texte/gegenstand.md#obj-schrift) · `obj-schrift`
 - [Nachtgeflecht aus St. Severin](texte/gegenstand.md#obj-nacht-kirche) · `obj-nacht-kirche`
 - [Träne der Gnade bei Heller](texte/gegenstand.md#obj-traene) · `obj-traene`
+- [Herkunftsnotiz zur Träne](texte/gegenstand.md#obj-herkunft) · `obj-herkunft`
 - [Nachtgeflecht aus der Bibliothek](texte/gegenstand.md#obj-nacht-bib) · `obj-nacht-bib`
 - [Falkenrieds Transfer-Nachtgeflecht](texte/gegenstand.md#obj-nacht-prof) · `obj-nacht-prof`
 - [Aufzeichnung zum verbundenen Fangexemplar](texte/gegenstand.md#obj-transfer) · `obj-transfer`

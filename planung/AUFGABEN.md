@@ -84,7 +84,7 @@ Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden un
 
 ## F07 · Zweiten Zugang zum Heimkehrwissen ausarbeiten
 
-- [ ] **P0 · Inhalt · in_arbeit**
+- [x] **P0 · Inhalt · erledigt**
 
 S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.
 
@@ -92,9 +92,9 @@ S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten p
 
 **Abhängigkeiten:** F05
 
-**Bezug:** `hw-s04b`, `hw-g05`, `er-heimkehr`
+**Bezug:** `hw-s04b`, `hw-g05`, `er-heimkehr`, `hw-h03`
 
-**Nachweis:** 17.12.2026 · Zweiter Bibliothekszugang samt Spielertext und vorgeschlagener ID in session/HINWEISWEGE.md vorbereitet. Neue Platzierung noch nicht bestätigt/importiert.
+**Nachweis:** 17.12.2026, Claude (Issue #17, Beschluss Nico): Herkunftsnotiz bei Heller als obj-herkunft (Fundort raum-heller, Spielername/-text) und hw-h03 (→ er-heimkehr, Abschnitt „Notiz“, Spielertext) angelegt; nsc-heller.weiss ergänzt. S04b unverändert. Kein Kaufzwang, kein Rätsel, keine Falkenried-Abhängigkeit. Bibliotheksvorschlag hw-f04b in HINWEISWEGE/UEBERGABE als ersetzt markiert. render/check erfolgreich. App: nicht übernommen, keine Spielerfreigabe.
 
 ## F08 · Gretes Nachricht am Tisch zustellbar machen
 

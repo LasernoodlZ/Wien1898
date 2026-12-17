@@ -229,6 +229,32 @@ Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. 
 
 Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt.
 
+<a id="obj-herkunft"></a>
+
+## Herkunftsnotiz zur Träne
+
+ID: `obj-herkunft` · übergeordnet: –
+
+### fundort
+
+raum-heller
+
+### beschreibung
+
+Alte handschriftliche Notiz aus einem Nachlass, die bei Hellers Träne liegt. Heller hält ihren Inhalt für überlieferten Volksglauben und kennt keine übernatürliche Wirkung.
+
+### spielername
+
+Alte Herkunftsnotiz
+
+### spielertext
+
+Ein vergilbter Zettel in alter Handschrift, der bei der Glasröhre lag.
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #17, F07): zweiter erreichbarer Zugang zum Heimkehrwissen bei Heller statt in Falkenrieds Bibliothek. Leicht zugänglich beim Betrachten oder Besprechen der Glasröhre; kein Kauf, kein Geheimwort, kein Suchrätsel. Kein Hinweis auf Falkenrieds Schuld oder Transfertechnik. Zweiter Fundort, nicht automatisch ein unabhängiger historischer Autor.
+
 <a id="obj-nacht-bib"></a>
 
 ## Nachtgeflecht aus der Bibliothek

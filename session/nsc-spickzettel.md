@@ -72,7 +72,7 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 
 ### Ernst Heller · 61, Naturalienhändler
 - **Will:** Sachkundig beraten und verkaufen.
-- **Gibt preis:** H01 bestimmt die Zeichnung als Konjunktionsfulgurit. H02 verkauft ein passendes Exemplar (die Träne).
+- **Gibt preis:** H01 bestimmt die Zeichnung als Konjunktionsfulgurit. H02 verkauft ein passendes Exemplar (die Träne). H03 zeigt beim Betrachten oder Besprechen der Glasröhre bereitwillig die beiliegende alte Herkunftsnotiz (Heimkehr durch beiderseitiges Loslassen); hält sie für Volksglauben. Kein Kauf nötig.
 - **Grenze:** Kennt weder die Wirkung noch die Professorin; kein Magiewissen. Nennt seinen Lieferanten nicht.
 
 ## Haus Falkenried

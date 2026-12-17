@@ -2,7 +2,7 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-17T02:15:35.335Z",
+  "updated": "2026-12-17T02:16:57.884Z",
   "rev": 100,
   "entries": [
     {
@@ -738,11 +738,11 @@
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "weiss": "[[H01 · Bestimmung des Fundstücks]]\nBedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.\n„Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“"
+        "weiss": "[[H01 · Bestimmung des Fundstücks]]\nBedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.\n„Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“\n\n[[H03 · Herkunftsnotiz zur Träne]]\nBedingung: Glasröhre betrachten oder besprechen; kein Kauf nötig.\nHeller zeigt die alte Herkunftsnotiz aus einem Nachlass bereitwillig und hält ihren Inhalt für überlieferten Volksglauben. Kein Magiewissen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T02:16:57.884Z"
     },
     {
       "id": "nsc-kutscher",
@@ -1329,6 +1329,23 @@
       "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
       "updated": "2026-12-17T02:15:35.335Z"
+    },
+    {
+      "id": "obj-herkunft",
+      "type": "gegenstand",
+      "title": "Herkunftsnotiz zur Träne",
+      "parent": null,
+      "order": 167,
+      "f": {
+        "fundort": "raum-heller",
+        "beschreibung": "Alte handschriftliche Notiz aus einem Nachlass, die bei Hellers Träne liegt. Heller hält ihren Inhalt für überlieferten Volksglauben und kennt keine übernatürliche Wirkung.",
+        "spielername": "Alte Herkunftsnotiz",
+        "spielertext": "Ein vergilbter Zettel in alter Handschrift, der bei der Glasröhre lag.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #17, F07): zweiter erreichbarer Zugang zum Heimkehrwissen bei Heller statt in Falkenrieds Bibliothek. Leicht zugänglich beim Betrachten oder Besprechen der Glasröhre; kein Kauf, kein Geheimwort, kein Suchrätsel. Kein Hinweis auf Falkenrieds Schuld oder Transfertechnik. Zweiter Fundort, nicht automatisch ein unabhängiger historischer Autor."
+      },
+      "v": 1,
+      "created": "2026-12-17T02:16:57.884Z",
+      "updated": "2026-12-17T02:16:57.884Z"
     },
     {
       "id": "obj-nacht-bib",
@@ -2051,6 +2068,26 @@
       "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
       "updated": "2026-12-17T00:44:00.462Z"
+    },
+    {
+      "id": "hw-h03",
+      "type": "hinweis",
+      "title": "H03 · Herkunftsnotiz zur Träne",
+      "parent": null,
+      "order": 168,
+      "f": {
+        "art": "echt",
+        "fundort": "obj-herkunft",
+        "erkenntnis": "er-heimkehr",
+        "bedingung": "Die Glasröhre bei Heller betrachten oder mit ihm besprechen. Heller zeigt die beiliegende Notiz bereitwillig; Kauf der Röhre nicht nötig.",
+        "inhalt": "Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.",
+        "abschnitt": "Notiz",
+        "spielertext": "Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #17). Freigegebene Textgrundlage, redaktionell geglättet (\"auch dieser\" → \"auch der Gast\"). Beiderseitige Freiwilligkeit und Schutzvorbereitung bleiben eindeutig; die Träne erzwingt keine Heimkehr. Grundsatz gilt weiter: Wird das noch gebundene Wesen getötet, stirbt Johanna auch mit Träne. Heller trägt die Notiz nicht als Expertenwissen vor. S04b bleibt der Kirchenzugang. Ersetzt den Bibliotheksvorschlag hw-f04b (nie angelegt)."
+      },
+      "v": 1,
+      "created": "2026-12-17T02:16:57.884Z",
+      "updated": "2026-12-17T02:16:57.884Z"
     },
     {
       "id": "hw-f01",

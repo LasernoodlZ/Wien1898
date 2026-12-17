@@ -499,6 +499,10 @@ Sachkundig beraten und verkaufen.
 Bedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.
 „Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“
 
+[[H03 · Herkunftsnotiz zur Träne]]
+Bedingung: Glasröhre betrachten oder besprechen; kein Kauf nötig.
+Heller zeigt die alte Herkunftsnotiz aus einem Nachlass bereitwillig und hält ihren Inhalt für überlieferten Volksglauben. Kein Magiewissen.
+
 ## Geheimnis
 Kennt weder die Wirkung der Träne noch die Professorin direkt. Kontaktmann bleibt unbenannt; Quelle wird nicht preisgegeben.
 
@@ -1354,6 +1358,23 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Gegenstand ist beschaffbar. Das Etikett selbst erklärt keine Magie; die Verwendung stammt aus anderen Quellen. Lieferkette muss nicht ermittelt werden.
 
+# Hinweis: H03 · Herkunftsnotiz zur Träne
+ID: hw-h03
+Art: echt
+Fundort: Herkunftsnotiz zur Träne
+Führt zu: Freiwilliges beiderseitiges Loslassen ermöglicht Heimkehr
+Bedingung: Die Glasröhre bei Heller betrachten oder mit ihm besprechen. Heller zeigt die beiliegende Notiz bereitwillig; Kauf der Röhre nicht nötig.
+Abschnitt: Notiz
+
+## Inhalt
+Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.
+
+## Spielertext
+Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.
+
+## Notizen
+Beschluss Nico, 17.12.2026 (Issue #17). Freigegebene Textgrundlage, redaktionell geglättet ("auch dieser" → "auch der Gast"). Beiderseitige Freiwilligkeit und Schutzvorbereitung bleiben eindeutig; die Träne erzwingt keine Heimkehr. Grundsatz gilt weiter: Wird das noch gebundene Wesen getötet, stirbt Johanna auch mit Träne. Heller trägt die Notiz nicht als Expertenwissen vor. S04b bleibt der Kirchenzugang. Ersetzt den Bibliotheksvorschlag hw-f04b (nie angelegt).
+
 # Hinweis: K01 · Johannas frühere Pläne
 ID: hw-k01
 Art: echt
@@ -2165,6 +2186,20 @@ sei dir verschlossen.
 
 ## Notizen
 Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
+
+# Gegenstand: Herkunftsnotiz zur Träne
+ID: obj-herkunft
+Fundort: Verkaufs- und Arbeitstisch Heller
+Spielername: Alte Herkunftsnotiz
+
+## Beschreibung
+Alte handschriftliche Notiz aus einem Nachlass, die bei Hellers Träne liegt. Heller hält ihren Inhalt für überlieferten Volksglauben und kennt keine übernatürliche Wirkung.
+
+## Spielerbeschreibung
+Ein vergilbter Zettel in alter Handschrift, der bei der Glasröhre lag.
+
+## Notizen
+Beschluss Nico, 17.12.2026 (Issue #17, F07): zweiter erreichbarer Zugang zum Heimkehrwissen bei Heller statt in Falkenrieds Bibliothek. Leicht zugänglich beim Betrachten oder Besprechen der Glasröhre; kein Kauf, kein Geheimwort, kein Suchrätsel. Kein Hinweis auf Falkenrieds Schuld oder Transfertechnik. Zweiter Fundort, nicht automatisch ein unabhängiger historischer Autor.
 
 # Gegenstand: Johannas Patientenvermerk
 ID: obj-akte
