@@ -16,6 +16,8 @@ Stand: 17.12.2026. Bestehende Quellen und vorbereitete Ausweichwege. **Neue Text
 
 ## Vorbereitete Warnformulierungen
 
+**Übernommen am 17.12.2026 (Issue #13)** in die Fundtexte hw-s03, hw-s04a, hw-s05, hw-f04 und die mündliche Unterweisung hw-f03. Maßgeblich ist jetzt der Wortlaut in kampagne/wien-1898.json; die Fassungen hier bleiben als Herkunft erhalten.
+
 Die folgenden Fassungen präzisieren vorhandene Folgen und den Beschluss zur Träne. Sie erfinden keine weitere Regel. Claude bearbeitet allgemeine Satzkorrekturen; diese Vorschläge sind deshalb in einem eigenen Dokument gesammelt.
 
 **Ergänzung für S03/S04a und alte Anleitungen:**

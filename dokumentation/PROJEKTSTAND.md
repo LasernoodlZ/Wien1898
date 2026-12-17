@@ -51,6 +51,6 @@ Aktuelle Daten zeigen, was die App tatsächlich enthält. Historische Änderungs
 - F04: dokumentierter Beschluss zum Verschweigen in der Repository-Kopie abgeglichen; F17 bleibt ein noch nicht fertiges Handout.
 - F05/F13: Träne schützt nicht bei Tötung; Falkenried kennt den Ort nur durch die Gruppe und kann dann Hilfe/Obhut anbieten.
 - [Regelblatt](../session/SPIELLOGIK.md), [Finalszene](../session/FINALE.md) und [Hinweiswege](../session/HINWEISWEGE.md) ausgearbeitet.
-- Warnformulierungen sind vorbereitete Vorschläge (F06). Zweite Heimkehrquelle seit 17.12.2026 bei Heller umgesetzt (F07, H03).
+- Warnformulierungen seit 17.12.2026 in den Fundtexten S03, S04a, S05, F03, F04 (F06). Zweite Heimkehrquelle seit 17.12.2026 bei Heller umgesetzt (F07, H03).
 - F08 bleibt für den Fall ohne erneuten Grete-/Elternkontakt offen. F12 bleibt von Warntexten/Zweitquelle abhängig.
 - Aufgaben von Claude (Satzkorrekturen, Platzhaltervorschläge, NSC-Spickzettel) nicht bearbeitet. Laufende App nicht geändert.

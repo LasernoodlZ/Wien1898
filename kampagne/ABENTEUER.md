@@ -1067,7 +1067,7 @@ Führt zu: Ein Nachtgeflecht kann das Wesen binden
 Bedingung: Johannas tatsächlichen Aufenthaltsort mitteilen; danach Gespräch mit der Professorin und Aushändigung ihres Exemplars. Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
 
 ## Inhalt
-„Zwei Menschen, zwischen denen bereits eine Beziehung besteht, müssen den Text gemeinsam sprechen. Legen Sie die Glasröhre vorher im selben Raum auf den Boden, eine Öffnung nach unten. Ohne diese Absicherung riskieren Sie eine Verletzung, die den Körper überdauert. Und töten Sie das Wesen nicht, solange es gebunden ist.“
+„Zwei Menschen, zwischen denen bereits eine Beziehung besteht, müssen den Text gemeinsam sprechen. Legen Sie die Glasröhre vorher im selben Raum auf den Boden, eine Öffnung nach unten. Ohne sie riskieren Sie einen dauerhaften Schaden an Johannas Seele. Töten Sie das Wesen keinesfalls, solange es an sie gebunden ist. Dann stirbt Johanna – auch wenn die Röhre richtig liegt.“
 
 **Erste Stimme**
 
@@ -1105,6 +1105,8 @@ Professorin offenbart nicht freiwillig, dass ihr Exemplar in ihre Infrastruktur 
 
 Kombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein durch Diebstahl erworbener Anhänger allein ist keine automatisch mitgelieferte Anleitung.
 
+Mündliche Warnung am 17.12.2026 auf die vorbereitete Fassung aus session/HINWEISWEGE.md gebracht (Issue #13). Sachliche Unterweisung, kein Eingeständnis von Schuld oder Transfer.
+
 # Hinweis: F04 · Unabhängige Ritualquelle in der Bibliothek
 ID: hw-f04
 Art: echt
@@ -1115,7 +1117,7 @@ Bedingung: Zugang zur Bibliothek und zur alten Überlieferung erhalten oder selb
 ## Inhalt
 **Alte Anleitung zum Original**
 
-Zwei miteinander verbundene Menschen geben dem Gast gemeinsam Aufnahme im Anhänger. Der Gast bleibt bei diesem Geflecht, auch wenn man es fortträgt. Die Träne sei zuvor bereitgelegt, damit die bisher gebundene Seele unversehrt bleibt.
+Zwei miteinander verbundene Menschen geben dem Gast gemeinsam Aufnahme im Anhänger. Der Gast bleibt bei diesem Geflecht, auch wenn man es fortträgt. Die Träne sei zuvor bereitgelegt, damit die bisher gebundene Seele unversehrt bleibt. Ohne sie nimmt die Seele beim Einschließen bleibenden Schaden. Wer aber den noch gebundenen Gast erschlägt, tötet auch den Menschen; davor bewahrt keine Träne.
 
 **Erste Stimme**
 
@@ -1150,6 +1152,8 @@ sei dir verschlossen.
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Unabhängiger Weg ohne Standortpreis an Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln.
+
+Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 
 # Hinweis: F05 · Technischer Vergleich der Fangexemplare
 ID: hw-f05
@@ -1602,10 +1606,14 @@ Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei.
 
 Sie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.
 
+Die Träne schützt den Menschen, wenn das Band gelöst und der Gast entlassen oder gefangen wird. Ohne sie kann das Lösen die Seele dauerhaft verletzen. Vor dem Tod des noch gebundenen Gastes aber schützt sie nicht; davon handelt die folgende Warnung.
+
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Schutzfunktion in spielbarer Klarheit. Bei Handoutgestaltung Zeichnung noch ergänzen.
+
+Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 
 # Hinweis: S04a · Warnung vor Tötung
 ID: hw-s04a
@@ -1617,10 +1625,12 @@ Bedingung: Die Warnung in der alten Abhandlung lesen.
 ## Inhalt
 Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.
 
+Davor schützt auch die Träne nicht. Wird der Gast getötet, solange er noch an den Menschen gebunden ist, so stirbt der Mensch mit ihm, auch wenn die Träne bereitliegt.
+
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze muss in der endgültigen Spielerfassung ausdrücklich erkennbar sein; Formulierungsvorschläge stehen in session/HINWEISWEGE.md des Repositorys.
+Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze steht seit 17.12.2026 ausdrücklich im Fundtext (Issue #13).
 
 # Hinweis: S04b · Freiwillige Heimkehr
 ID: hw-s04b
@@ -1647,7 +1657,7 @@ Bedingung: Im Bestand auf das Original und die zugehörige Ritualüberlieferung 
 ## Inhalt
 **Ausführung der alten Anleitung**
 
-Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten.
+Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten. Ohne sie trägt die gebundene Person beim Einschließen einen dauerhaften Schaden an der Seele davon. Den Gast zu töten, solange er noch gebunden ist, tötet auch den Menschen; davor schützt die Träne nicht.
 
 **Begleittext – Entwurf**
 
@@ -1690,6 +1700,8 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 Original = mobiles lokales Gefängnis. Fundbehälter und genaue Gestaltung offen. Wichtige Regeln stehen beim Gegenstand; Schutzwarnung zusätzlich S03.
 
 Die bekannte Ausführung ist jetzt auch im Spielertext ausdrücklich erklärt und steht nicht nur im SL-Regelfeld des Gegenstands. Noch kein zusätzlicher Fundort oder Ersatz für verlorenes Quellenwissen.
+
+Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 
 # Hinweis: S06 · Jüngere naturkundliche Schrift
 ID: hw-s06

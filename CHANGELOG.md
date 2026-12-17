@@ -1,5 +1,10 @@
 # Änderungen
 
+## 17.12.2026 · Warnungen in Spielerquellen (Issue #13)
+
+- hw-s03, hw-s04a, hw-s05, hw-f04: Klartextwarnungen ergänzt (Schutz bei Trennung/Fang, dauerhafter Seelenschaden ohne Träne, Tod Johannas bei Tötung des gebundenen Wesens auch mit Träne). hw-f03: mündliche Warnung der Professorin nach vorbereiteter Fassung.
+- Keine neuen Quellen, Bedingungen oder Ritualtexte; F07-Notiz unberührt. F06 erledigt. Nur Repository.
+
 ## 17.12.2026 · F07 Herkunftsnotiz bei Heller (Issue #17)
 
 - Neu: Gegenstand obj-herkunft („Alte Herkunftsnotiz“, bei Heller) und Hinweis hw-h03 → er-heimkehr mit Nicos freigegebenem, leicht geglättetem Text. Spielername, Spielertext und Abschnitt vorbereitet; keine Freigabe.

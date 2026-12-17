@@ -70,7 +70,7 @@ Bindung, Annahme, Sichtbarkeit, Energieentzug, Kommunikation, Trennung, Gefangen
 
 ## F06 · Warnungen vor unumkehrbaren Folgen angleichen
 
-- [ ] **P0 · Inhalt · in_arbeit**
+- [x] **P0 · Inhalt · erledigt**
 
 Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden und Johannas Tod bei Tötung informieren lassen; vorhandene Warntexte nach F05 überarbeiten.
 
@@ -80,7 +80,7 @@ Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden un
 
 **Bezug:** `hw-s03`, `hw-s04a`, `hw-f03`, `hw-f04`, `hw-s05`
 
-**Nachweis:** 17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen.
+**Nachweis:** 17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen. 17.12.2026, Claude (Issue #13): Warnungen in die lesbaren Fundtexte übernommen: hw-s03 (Schutz bei Trennung/Fang, Seelenschaden ohne Träne, Verweis auf Tötungsgrenze), hw-s04a (Träne schützt nicht bei Tötung des gebundenen Wesens), hw-s05 und hw-f04 (alte Anleitungen), hw-f03 (mündliche Warnung der Professorin, kein Geständnis). Keine neuen Quellen oder Zugänge, Ritualstimmen unverändert, keine spielertext-Felder betroffen. Manuelle Lesekontrolle der fünf Texte: keine SL-Kommentare, keine Klammern, keine Metapher ohne Klartext. render/check erfolgreich. App nicht übernommen.
 
 ## F07 · Zweiten Zugang zum Heimkehrwissen ausarbeiten
 

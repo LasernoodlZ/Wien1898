@@ -34,9 +34,7 @@ Stand 17.12.2026. Kategorien: **vorhanden** = in aktuellen Daten; **dokumentiert
 |---|---|
 | Gruppe, Sprache, Terminrahmen, abgeschlossen oder Auftakt | F01 |
 | Charaktere und Regeln | F02, F03 |
-| Zweiter zugänglicher Heimkehrtext | F07 |
 | Zustellung ohne vorherigen Kontakt / unbekannter Gruppenort | F08 |
-| Dorf, Reisezeit, Adressen, Datum, Geld | F09 |
 | Weitere individuelle Bestätigung der importierten Entwürfe | F11 |
 
 ## Später offen
