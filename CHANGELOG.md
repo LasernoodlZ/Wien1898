@@ -1,5 +1,9 @@
 # Änderungen
 
+## 17.12.2026 · Entwurf F06-Versuchsakte (Issue #14)
+
+- session/entwuerfe/F17-versuchsakte.md: lesbarer Handoutentwurf zu hw-f06 mit Quellentabelle. Nicht übernommen, keine Freigabe. F17 in_arbeit.
+
 ## 17.12.2026 · Warnungen in Spielerquellen (Issue #13)
 
 - hw-s03, hw-s04a, hw-s05, hw-f04: Klartextwarnungen ergänzt (Schutz bei Trennung/Fang, dauerhafter Seelenschaden ohne Träne, Tod Johannas bei Tötung des gebundenen Wesens auch mit Träne). hw-f03: mündliche Warnung der Professorin nach vorbereiteter Fassung.

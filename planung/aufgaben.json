@@ -282,7 +282,7 @@
   {
     "id": "F17",
     "priority": "P1",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "F06 als lesbares Handout ausformulieren",
     "kind": "Inhalt",
     "action": "Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erstellen; tatsächliche Belege von SL-Wahrheit trennen.",
@@ -293,7 +293,8 @@
     ],
     "dependsOn": [
       "F04"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06."
   },
   {
     "id": "F18",

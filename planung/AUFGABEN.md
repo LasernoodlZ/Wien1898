@@ -214,7 +214,7 @@ Auf einer Testkopie prüfen, dann vor dem Spiel sichern und gewünschten Anfang 
 
 ## F17 · F06 als lesbares Handout ausformulieren
 
-- [ ] **P1 · Inhalt · offen**
+- [ ] **P1 · Inhalt · in_arbeit**
 
 Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erstellen; tatsächliche Belege von SL-Wahrheit trennen.
 
@@ -223,6 +223,8 @@ Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erst
 **Abhängigkeiten:** F04
 
 **Bezug:** `hw-f06`, `obj-versuch`
+
+**Nachweis:** 17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06.
 
 ## F18 · F09 Bibliothekswegweiser fertigstellen
 

@@ -1538,6 +1538,8 @@ Die private Aktenquelle muss tatsächlich entdeckt werden; kein freiwilliges Ges
 
 Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert.
 
+17.12.2026, Claude (Issue #14): Handoutentwurf zur Durchsicht in session/entwuerfe/F17-versuchsakte.md. Noch nicht als spielertext übernommen.
+
 <a id="hw-f07"></a>
 
 ## F07 · Clara und der öffentliche Titel

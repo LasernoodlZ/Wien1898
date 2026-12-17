@@ -2,7 +2,7 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-17T02:18:14.509Z",
+  "updated": "2026-12-17T02:18:56.745Z",
   "rev": 100,
   "entries": [
     {
@@ -2191,11 +2191,11 @@
         "erkenntnis": "er-angebot",
         "bedingung": "Die einschlägigen privaten Forschungsaufzeichnungen entdecken.",
         "inhalt": "**Ausformulierter Teil – Vorschlag**\n\nLeitner, Emil und Johanna. Auffallend enge und beständige Geschwisterbeziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen.\n\n**SL-Auswertung der privaten Unterlagen – inhaltlich entschieden, noch kein fertiger Handout-Wortlaut**\n\n- Johanna nahm die Zuwendung freiwillig an, ohne ihre Folgen zu kennen.\n- Falkenried bemerkte die fortbestehende Bindung.\n- Sie verschwieg diesen Befund gegenüber den Geschwistern.\n- Sie stellte die Folgen als Erschöpfung dar.\n- Sie entließ die Geschwister zur Beobachtung und wollte weitere Untersuchungen vornehmen.\n\n**Weiterhin offen:** Versuchsdatum, genaue Anordnung und technische Einzelheiten.\n\nDie private Aktenquelle muss tatsächlich entdeckt werden; kein freiwilliges Geständnis im Gespräch.",
-        "notizen": "Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert."
+        "notizen": "Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert.\n\n17.12.2026, Claude (Issue #14): Handoutentwurf zur Durchsicht in session/entwuerfe/F17-versuchsakte.md. Noch nicht als spielertext übernommen."
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T02:18:56.745Z"
     },
     {
       "id": "hw-f07",
