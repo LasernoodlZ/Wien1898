@@ -26,6 +26,8 @@ Stand 17.12.2026. Kategorien: **vorhanden** = in aktuellen Daten; **dokumentiert
 
 Überblick und Mittagsnotiz behaupten fehlende Karte beziehungsweise fehlendes Aufpoppen. Tatsächlich sind Karte und Ereigniseintrag vorhanden, die Umsetzung ist dokumentiert. F20 korrigiert nur die technischen Statussätze. Historische Auftragsdateien bleiben als historische Dokumente lesbar.
 
+**Stand 17.12.2026:** Im Repository korrigiert (F20 erledigt, Auftrag von Nico im Projektthread). Betroffen: overview.verlauf, overview.notizen, hw-s09, notiz-ereignis-mittag. Übernahme in die laufende App steht noch aus.
+
 ## Offene Entscheidungen vor Freitag
 
 | Thema | Aufgabe |

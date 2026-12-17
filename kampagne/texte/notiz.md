@@ -80,5 +80,5 @@ ID: `notiz-ereignis-mittag` · übergeordnet: –
 
 **Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.
 
-**Aktueller App-Stand:** Als Vorbereitungsnotiz importierbar. Automatisches Aufpoppen und Ereignisstatus sind ein Auftrag für Claude, noch keine vorhandene Funktion. Vorschlag für spätere Status: offen, erinnert, weitergegeben; Zurückstellen der Tageszeit darf keine Duplikate erzeugen.
+**App-Stand (16.12.2026):** Umgesetzt als Ereignis [[Gretes Nachricht]]. Es erscheint in „Sitzung leiten“ als Erinnerung, sobald die SL mittags einstellt oder die Mittagsphase überspringt. Zustände: fällig, zurückgestellt, mitgeteilt, entfällt; dauerhaft im Spielstand, Zurückstellen der Tageszeit erzeugt keine Wiederholung. S09 wird erst bei „Den Figuren mitgeteilt“ als erzählt markiert.
 

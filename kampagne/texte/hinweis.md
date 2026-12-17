@@ -1150,7 +1150,7 @@ Festgelegt: neue Beobachtung ab der von der SL eingestellten Mittagsphase. Grete
 
 Ist die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezogen und hat nach Johanna gefragt, lässt Grete die Nachricht durch einen Boten zur Familie Leitner bringen. Die Eltern leiten sie an einen bekannten oder vereinbarten Aufenthaltsort weiter; andernfalls bleibt sie zunächst dort. Kennt niemand den Aufenthaltsort der Gruppe, wählt die SL eine plausible spätere Begegnung oder Zustellung. Kein sofortiger allwissender Bote.
 
-Der App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. Die Appfunktion ist noch nicht umgesetzt.
+Der App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. In der App als Ereignis [[Gretes Nachricht]] umgesetzt.
 
 <a id="hw-h01"></a>
 

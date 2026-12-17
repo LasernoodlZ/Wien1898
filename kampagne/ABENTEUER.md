@@ -14,7 +14,7 @@ Emil beobachtete seine veränderte Schwester, erkannte in der Konfrontation den 
 ## Verlauf
 Start im Elternhaus → drei offene Spuren: Buchbinderei, Blumenhandlung, Reiter. Buchbinderei ermöglicht später Rabenau; Blumenhandlung öffnet St. Severin. Kirche führt unabhängig zu Heller und Falkenried und enthält altes Fangexemplar und Warnungen. Johanna fährt erst mittags ins Umland; späterer Reisehinweis und Eltern verknüpfen das Dorf mit dem Großelternhaus. Finale dort nach Ermittlungsfortschritt; Reihenfolge flexibel.
 
-Ab der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. Aufpoppen in der App noch umzusetzen; bis dahin manuell anhand dieser Notiz.
+Ab der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. In der App als Ereignis [[Gretes Nachricht]] umgesetzt: Es erinnert die SL ab Mittag, übermittelt den Figuren aber kein Wissen automatisch.
 
 ## Enden
 1. Freiwillige beidseitige geschützte Trennung: Wesen kehrt durch Loslassen selbst heim, Johanna bleibt unversehrt. Tragik um Emil bleibt.
@@ -23,7 +23,7 @@ Ab der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht
 Andere Lösungswege und Zwischenenden entscheidet Nico situativ.
 
 ## Notizen
-Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf; keine Karte oder automatischen Ereignisse. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet.
+Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf. Stadtplan mit neun Markierungen und das Mittagsereignis sind in der App vorhanden. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet.
 
 # Schauplatz: Wohn- und Geschäftshaus Leitner
 ID: ort-leitner
@@ -1725,7 +1725,7 @@ Festgelegt: neue Beobachtung ab der von der SL eingestellten Mittagsphase. Grete
 
 Ist die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezogen und hat nach Johanna gefragt, lässt Grete die Nachricht durch einen Boten zur Familie Leitner bringen. Die Eltern leiten sie an einen bekannten oder vereinbarten Aufenthaltsort weiter; andernfalls bleibt sie zunächst dort. Kennt niemand den Aufenthaltsort der Gruppe, wählt die SL eine plausible spätere Begegnung oder Zustellung. Kein sofortiger allwissender Bote.
 
-Der App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. Die Appfunktion ist noch nicht umgesetzt.
+Der App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. In der App als Ereignis [[Gretes Nachricht]] umgesetzt.
 
 # Erkenntnis: Beide müssen dem Loslassen zustimmen
 ID: er-loslassen
@@ -2316,7 +2316,7 @@ ID: notiz-ereignis-mittag
 
 **Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.
 
-**Aktueller App-Stand:** Als Vorbereitungsnotiz importierbar. Automatisches Aufpoppen und Ereignisstatus sind ein Auftrag für Claude, noch keine vorhandene Funktion. Vorschlag für spätere Status: offen, erinnert, weitergegeben; Zurückstellen der Tageszeit darf keine Duplikate erzeugen.
+**App-Stand (16.12.2026):** Umgesetzt als Ereignis [[Gretes Nachricht]]. Es erscheint in „Sitzung leiten“ als Erinnerung, sobald die SL mittags einstellt oder die Mittagsphase überspringt. Zustände: fällig, zurückgestellt, mitgeteilt, entfällt; dauerhaft im Spielstand, Zurückstellen der Tageszeit erzeugt keine Wiederholung. S09 wird erst bei „Den Figuren mitgeteilt“ als erzählt markiert.
 
 # Notiz: Redaktionsstand und offene Entscheidungen
 ID: notiz-redaktion

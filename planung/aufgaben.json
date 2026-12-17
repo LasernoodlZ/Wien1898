@@ -129,7 +129,7 @@
   {
     "id": "F09",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Platzhalter konsistent schließen",
     "kind": "Inhalt",
     "action": "Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.",
@@ -145,7 +145,8 @@
       "hw-f07",
       "hw-g02"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude: Vorschlag in session/vorschlag-f09-platzhalter.md. Wartet auf Nicos Bestätigung; noch nichts in wien-1898.json übernommen."
   },
   {
     "id": "F10",
@@ -324,7 +325,7 @@
   {
     "id": "F20",
     "priority": "P1",
-    "status": "offen",
+    "status": "erledigt",
     "title": "Veraltete App-Aussagen in Abenteuertexten korrigieren",
     "kind": "Dokumentation",
     "action": "Überblick, S09 und Mittagsnotiz behaupten noch, Karte oder Ereignisfunktion fehlten. Nur technische Statussätze korrigieren; erzählerische Unsicherheiten nicht beseitigen.",
@@ -335,7 +336,8 @@
       "hw-s09",
       "notiz-ereignis-mittag"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude: overview.verlauf, overview.notizen, hw-s09 (notizen) und notiz-ereignis-mittag (App-Stand) beschreiben Karte und Ereignis Gretes Nachricht als vorhanden; Wortlaut für S09 und Mittagsnotiz aus dem übernommenen Material (mit-Ereignis) angeglichen. Nur Repository; Übernahme in die laufende App steht aus."
   },
   {
     "id": "F21",
@@ -356,7 +358,7 @@
   {
     "id": "F22",
     "priority": "P1",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Wichtige NSC als kurze Spielhilfen vorbereiten",
     "kind": "Inhalt",
     "action": "Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna Auftreten, Ziel, Grenze und zentrale Auskunft griffbereit halten.",
@@ -367,7 +369,8 @@
     ],
     "dependsOn": [
       "F11"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind."
   },
   {
     "id": "F23",
