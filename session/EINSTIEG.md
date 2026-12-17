@@ -47,7 +47,10 @@ Danach übernimmt Marianne, wenn gefragt: „Was ihr braucht, bezahlen wir. Ihr 
 | Wann genau ist es passiert? | Während ihrer Abwesenheit am Samstagabend. Genaue Uhrzeit ist **SL-offen**; die Eltern wissen sie nicht. |
 | Was sagt der Arzt? | Sie verweisen an Reiter. Seinen Befund gibt es nur bei ihm selbst (R01); die Eltern geben keine eigene medizinische Einschätzung. |
 | Behörden, Leiche, Tatwaffe? | Die Behörden waren am Sonntag da und haben Emil und den Gegenstand mitgenommen; für sie ist der Fall klar. Welcher Gegenstand es war, ist **SL-offen**. Keine Behörden- oder Leichenschau-Nebenhandlung nötig. |
-| Familienbesitz, Orte von früher? | G01 nur bei passender Frage oder nach dem Dorfnamen: das Haus von Mariannes Eltern in Lindenhain. |
+| Familienbesitz, Orte von früher? | G01 nur bei passender Frage oder nach dem Dorfnamen: das Haus von Mariannes Eltern in Lindenhain. In den Testrunden (#23) gab die SL G01 auf „Hatte sie einen Lieblingsort?“ und „Wohin könnte sie gehen?“, aber nicht auf „Wohin ist sie gegangen?“ (dort nur die Pfarre). Die Grenze ist schmal und bleibt SL-Ermessen. |
+| Johannas Zimmer? | Keine Hinweise ausgearbeitet. Ordentlich beschreiben, nichts Schriftliches mit Zielort. Ob Kleidung fehlt, können die Eltern nicht sicher sagen. Nichts Neues erfinden. |
+| Tür, Stube, Nachbarn? | Vorschlag aus den Testrunden: Tür nicht aufgebrochen, Stube aufgeräumt, keine Spuren. Nachbarn haben nichts Bestimmtes bemerkt. Keine Nebenhandlung nötig. |
+| Leiche ansehen, Namen der Beamten? | Die Leiche ist bei den Behörden. Namen haben sich die Eltern nicht gemerkt; die Wachstube bestätigt nur, der Fall sei klar. |
 | Haben Sie schon gesucht? | Sie haben bereits in der Pfarre St. Severin nach Johanna gefragt (Beschluss 17.12.2026). |
 | Kosten, Zimmer, Unterlagen | Auslagen werden übernommen; Emils und Johannas Zimmer dürfen durchsucht, relevante Unterlagen mitgenommen werden. |
 

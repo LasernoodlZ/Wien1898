@@ -20,6 +20,7 @@ Gruppen dürfen direkt nach Familienbesitz fragen und früh losfahren; das ist k
 - **Vor ihrem Eintreffen:** Das Haus ist unbewohnt und zeigt keine Spur von ihr. Tür und Zugang flexibel nach dem Vorgehen der Gruppe behandeln; kein neuer Zettel, Zeuge oder Schlüssel als Hinweis.
 - **Kein Ausschluss.** Ein leeres Haus ist keine Sichtung und beweist nicht, dass Johanna nicht kommt. Die SL behauptet weder das eine noch das andere.
 - **Warten oder Überschneiden.** Bleibt die Gruppe oder trifft sie unterwegs zeitgleich ein, kann Johanna später ankommen. Dann mit Abschnitt 1 beginnen; ihre Angst gilt auch hier.
+- **Bekannte Lücke (Testrunden #23, Entscheidung Nico offen):** Gruppen, die Gretes Beobachtung direkt hören und nicht zu den Eltern zurückkehren, kennen nur den Dorfnamen. Im Dorf ist keine Quelle für das Haus vorbereitet, der Kutscher (G02) ist zurückgestellt. Bis zur Entscheidung: Grete kann, wie in ihrer schriftlichen Nachricht, darum bitten, es auch der Familie auszurichten. Siehe session/testrunden/BEFUNDE.md, B01.
 - **Rückfahrt ist legitim.** Fährt die Gruppe zurück, laufen die übrigen Spuren weiter. Gretes Beobachtung (ab Mittag) kann eine zweite Fahrt begründen. Mehrere Fahrten und ein weiterer Abend sind mit dem offenen Zeitrahmen vereinbar.
 
 ## 1. Ankommen und Kontakt herstellen
@@ -72,6 +73,8 @@ Voraussetzungen aus dem tatsächlich erworbenen Wissen prüfen: Beide müssen lo
 Wenn eine Zustimmung fehlt, ist das Gespräch noch nicht abgeschlossen. Kein zwingender sozialer Erfolgswurf; Proben unterstützen, kein einzelner Wurf ersetzt Zustimmung. Ohne Schutz nicht dieselbe sichere Wirkung behaupten.
 
 Beim geschützten beiderseitigen Loslassen kehrt das Wesen ohne zusätzliches Portal heim.
+
+**Heimkehr braucht keinen Spruch (Testrunden #23):** Spielergruppen hielten den Wechselspruch für Teil der Heimkehr. Er gehört nur zum Einschließen in einen Anhänger. Fragt die Gruppe danach, die vorhandenen Texte S04b und H03 noch einmal vorlesen: Beide nennen weder Spruch noch Stimmen, nur beiderseitiges Loslassen und die bereitliegende Träne. Keine weitere Regel ergänzen.
 
 **So kann der Abschluss klingen (Vorschlag, keine neue Regel oder Messmethode):** Johanna braucht einen eigenen Moment des Loslassens, etwa: „Geh nach Hause. Ich halte dich nicht mehr fest.“ Die Spieler sollen erkennen, dass es vorbei ist, ohne dass ein Wurf es bestätigt.
 
