@@ -284,7 +284,7 @@ Nach späteren Beobachtungen fragen. Die Sichtung allein beweist weder ihren inn
 
 <a id="er-land"></a>
 
-## Eine junge Frau fuhr in das genannte Dorf
+## Eine junge Frau fuhr nach Lindenhain außerhalb der Stadt
 
 ID: `er-land` · übergeordnet: –
 
@@ -294,7 +294,7 @@ Grete beobachtete die Abfahrt einer jungen Frau nach Lindenhain. Ein später gef
 
 ### wozu
 
-[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu diesem Dorf fragen. Erst [[Die Familie besitzt im genannten Dorf ein vertrautes Haus]] konkretisiert den Rückzugsort.
+[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu Lindenhain fragen. Erst [[Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain]] konkretisiert den Rückzugsort.
 
 <a id="er-transfer"></a>
 
@@ -466,7 +466,7 @@ Das Gespräch im Finale soll Johanna und das Wesen zu einem freiwilligen Ende ih
 
 <a id="er-haus"></a>
 
-## Die Familie besitzt im genannten Dorf ein vertrautes Haus
+## Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain
 
 ID: `er-haus` · übergeordnet: –
 
@@ -476,5 +476,5 @@ Marianne kennt das geerbte Haus ihrer Eltern und hält es für einen plausiblen 
 
 ### wozu
 
-Nach einer Spur ins Dorf das ehemalige Haus der Großeltern prüfen. Der Besitz allein beweist weder Johannas Anwesenheit noch ihre Ankunftszeit. Dieser späte Verweis bleibt bewusst ohne automatische Ortsverknüpfung, damit die Ortsübersicht des Elternhauses ihn nicht schon als regulären Startweg ausweist. Nach Ermittlung manuell zum Finalort wechseln.
+Nach der Spur nach Lindenhain das ehemalige Haus der Großeltern prüfen. Der Besitz allein beweist weder Johannas Anwesenheit noch ihre Ankunftszeit. Dieser späte Verweis bleibt bewusst ohne automatische Ortsverknüpfung, damit die Ortsübersicht des Elternhauses ihn nicht schon als regulären Startweg ausweist. Nach Ermittlung manuell zum Finalort wechseln.
 

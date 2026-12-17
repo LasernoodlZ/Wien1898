@@ -1310,11 +1310,11 @@ Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beo
 
 **Gretes Beobachtung**
 
-„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain außerhalb der Stadt bringen könne. Dann ist sie eingestiegen.“
 
 **Nachricht, falls die Gruppe bereits weitergezogen ist**
 
-An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain außerhalb der Stadt gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
 
 Grete Hofer, St. Severin
 
@@ -1327,6 +1327,8 @@ Ist die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezog
 Der App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. In der App als Ereignis [[Gretes Nachricht]] umgesetzt.
 
 Beschluss Nico, 17.12.2026 (Issue #21): Zustellung abgesichert: Die Familie hat bereits in der Pfarre gefragt; Grete meldet an die Eltern. Kehrt die Gruppe nicht zurück, erreicht sie am Abend ein Bote der Eltern über tatsächlich besuchte Orte. Ersetzt die frühere Lücke ohne vorherigen Grete-Kontakt.
+
+Beschluss Nico, 17.12.2026 (Issue #24): Gretes Zielangabe lautet „nach Lindenhain außerhalb der Stadt“. Lindenhain ist Orts- und Richtungsangabe, kein Dorf als zusätzlicher Schauplatz. Die Gruppe führt sie mit dem Wissen der Eltern über das Familienhaus zusammen (G01). Keine Dorfbewohner, kein Gasthaus und keine Fußspur als neue Quelle.
 
 <a id="hw-h01"></a>
 
@@ -1568,6 +1570,8 @@ Kombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein 
 Mündliche Warnung am 17.12.2026 auf die vorbereitete Fassung aus session/HINWEISWEGE.md gebracht (Issue #13). Sachliche Unterweisung, kein Eingeständnis von Schuld oder Transfer.
 
 Beschluss Nico, 17.12.2026 (Issue #23): Herausgabe bei Annahme der Hilfe, unabhängig von der Ortsmitteilung. Keine neue Ritualvoraussetzung. Die Warnungen bleiben unverändert.
+
+Beschluss Nico, 17.12.2026 (Issue #24): Zur mündlichen Unterweisung gehört der Verweis auf Hellers Naturalienhandlung mit kurzer Beschreibung des Stücks (natürliche Glasröhre, außen rau, innen glasig). Kauf oder Leihe gegen Pfand und die Herkunftsnotiz H03 bei Heller bleiben unverändert.
 
 ### abschnitt
 
@@ -1936,7 +1940,7 @@ Beschluss Nico, 17.12.2026 (Issue #21): Fiktionaler Handouttext nach Nicos Vorsc
 
 <a id="hw-g01"></a>
 
-## G01 · Marianne kennt das Haus im genannten Dorf
+## G01 · Marianne verbindet Lindenhain mit dem Familienhaus
 
 ID: `hw-g01` · übergeordnet: –
 
@@ -1954,7 +1958,7 @@ er-haus
 
 ### bedingung
 
-Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Familienbesitz fragen.
+Gretes Zielangabe „Lindenhain“ nennen oder direkt sinnvoll nach Familienbesitz fragen.
 
 ### inhalt
 
@@ -1967,6 +1971,8 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 Kein früher routinemäßiger Hinweis. Ehrliche Antwort auf direkte Fragen bleibt möglich.
 
 Generalprobe 17.12.2026: Eine frühe Fahrt nach dieser Auskunft ist zulässig. Umgang mit leerem Haus und späterer Ankunft siehe ort-land und session/FINALE.md.
+
+Beschluss Nico, 17.12.2026 (Issue #24): G01 verbindet Gretes Zielangabe mit dem abgelegenen Familienhaus. Direkte sinnvolle Fragen nach Familienbesitz bleiben erlaubt. Gruppen ohne Kontakt zu den Eltern erreicht die Zielangabe über den vorhandenen Boten der Eltern (ereignis-grete-mittag); eine weitere Quelle gibt es nicht.
 
 <a id="hw-g02"></a>
 

@@ -11,8 +11,8 @@ Stand: 17.12.2026. Bestehende Quellen und vorbereitete Ausweichwege. **Neue Text
 | Freiwillige beiderseitige Heimkehr ist möglich | S04b; H03 (Herkunftsnotiz bei Heller) | Zwei erreichbare Fundorte, nicht automatisch zwei unabhängige Autoren. |
 | Fangritual und zwei Stimmen | S05, F03 oder F04 | Ein gestohlener Anhänger liefert die mündliche Unterweisung nicht automatisch. |
 | Fassung der Professorin ist ein Transfer | F05 | Nicht aus F02 oder einem Wegweiser automatisch ableiten. |
-| Johanna ist ins Umland gefahren | S09 ab Mittag (G02 zurückgestellt) | Dorf ist noch nicht das konkrete Haus und die Mitteilung keine Ankunftsbestätigung. |
-| Im Dorf liegt ein vertrautes Familienhaus | G01 | Marianne antwortet auf passende Fragen ehrlich; keine künstliche Sperre. |
+| Johanna ist nach Lindenhain außerhalb der Stadt gefahren | S09 ab Mittag (G02 zurückgestellt) | Der Ortsname ist noch nicht das konkrete Haus und die Mitteilung keine Ankunftsbestätigung. |
+| In Richtung Lindenhain liegt das abgelegene Familienhaus | G01 | Marianne antwortet auf passende Fragen ehrlich; keine künstliche Sperre. Keine Dorfquelle (Issue #24). |
 
 ## Vorbereitete Warnformulierungen
 
@@ -62,9 +62,13 @@ Damit gibt es einen zweiten **erreichbaren Fundort**. Es ist nicht automatisch e
 
 Damit ist die Zielortspur auch ohne vorherigen Grete-Kontakt abgesichert (F08).
 
-### Von Dorf zu Haus
+### Vom Ortsnamen zum Haus
 
-Nach Mitteilung des Dorfnamens kann G01 bei Marianne das Familienhaus zuordnen. Der Kutscher (G02) ist für diese Vorbereitung zurückgestellt (F21). Ohne solche Gespräche wird die Zielortmarkierung nicht als Spielerwissen behandelt. Falkenried erhält aus keinem dieser Schritte automatisch Kenntnis.
+Nach Mitteilung der Zielangabe „Lindenhain“ kann G01 bei Marianne das Familienhaus zuordnen. Der Kutscher (G02) ist für diese Vorbereitung zurückgestellt (F21). Ohne solche Gespräche wird die Zielortmarkierung nicht als Spielerwissen behandelt. Falkenried erhält aus keinem dieser Schritte automatisch Kenntnis. Dorfbewohner, Gasthaus oder Fußspuren sind keine Quelle (Beschluss Nico, 17.12.2026, Issue #24).
+
+### Glasröhre im Falkenried-Weg
+
+Falkenried verweist bei der Unterweisung (F03) auf Hellers Naturalienhandlung und beschreibt das Stück. Dort gelten H01 bis H03 wie gewohnt: Kauf oder Leihe gegen Pfand, Herkunftsnotiz ohne Kauf. Dass sie dort selbst einkauft, ist SL-Hintergrund und muss nicht offengelegt werden (Issue #24).
 
 ## Gedankliche Gegenproben
 

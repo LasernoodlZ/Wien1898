@@ -18,6 +18,7 @@ Zweite agentengestützte Generalprobe nach dem ersten Prüflauf aus Issue #22 ([
 | V1 | Stressvariante (aus T06) | Angriff auf die Gestalt | Abwehrstoß, SL klärt vor Unumkehrbarem, kein Tötungsversuch | [V1.md](V1.md) |
 | V2 | Stressvariante (Profil aus T03) | nimmt Falkenrieds Hilfe gutgläubig an | Herausgabe ohne genauen Ort, kein Auftritt, Johanna lehnt Einsperren ab | [V2.md](V2.md) |
 | N1, N2 | Nachtest nach Korrektur | frische Agenten | Elternfragen abgedeckt; Heimkehr ohne Spruch gewählt | [NACHTEST.md](NACHTEST.md) |
+| N3 bis N6 | Nachtest nach Beschlüssen #24 | frische Agenten | Hauszuordnung über Eltern und Boten, Heller-Verweis, Johannas Anfangsbericht | [NACHTEST-24.md](NACHTEST-24.md) |
 
 Befunde: [BEFUNDE.md](BEFUNDE.md). Schlussliste: [ABSCHLUSSBERICHT.md](ABSCHLUSSBERICHT.md).
 

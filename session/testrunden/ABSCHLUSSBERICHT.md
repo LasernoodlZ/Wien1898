@@ -22,6 +22,8 @@ Stand 17.12.2026, Claude. Sechs natürliche Läufe (T01 bis T06), eine Regressio
 - FINALE „Frühe Ankunft“: bekannte Lücke B01 mit Übergangslösung aus vorhandenem Material (Grete bittet, die Familie zu informieren).
 
 ### Benötigt Nicos Entscheidung
+
+*Stand vor Issue #24. Punkte 1 bis 5 sind inzwischen entschieden, siehe Nachtrag unten.*
 1. **B01 (hoch):** Wie findet eine Gruppe ohne G01 das Haus in Lindenhain? Vorschläge: Grete verweist auf die Familie, Dorfbewohnerin kennt das Haus, oder Kutscher (F21) wieder aufnehmen.
 2. **B05:** Warum haben die Eltern nicht selbst im Haus nachgesehen? Ein Satz genügt.
 3. **B08:** Was erzählt Johanna über den Beginn der Bindung, nennt sie die Untersuchung?
@@ -36,6 +38,15 @@ Stand 17.12.2026, Claude. Sechs natürliche Läufe (T01 bis T06), eine Regressio
 - Botenfall: Gretes Bote und der Abendbote der Eltern (hw-s09, ereignis-grete-mittag). Kein Lauf löste ihn aus, weil alle Gruppen Grete selbst trafen oder zu den Eltern zurückkehrten.
 - Kampf mit Werten und Schaden: nicht festgelegt, daher nicht ausgewürfelt.
 - Erneuter Sichtbarkeitsversuch nach Fehlschlag: erlaubt, aber in keinem Lauf gewählt.
+
+## Nachtrag Issue #24 (17.12.2026)
+
+Nico hat B01, B05, B08 und B09 entschieden und B11 (Kutscher zurückgestellt) bestätigt. Umgesetzt in den Abenteuerdaten und SL-Hilfen; Nachtests N3 bis N6 in [NACHTEST-24](NACHTEST-24.md).
+
+- **Bereit:** Gretes Zielangabe plus Rückfrage bei den Eltern (N3), Botenweg ohne Rückkehr (N4), Heller-Verweis im Falkenried-Weg (N5), Johannas Anfangsbericht ohne Geheimwissen (N6).
+- **Bleibt offen:** Wer die Eltern nie fragt, hat nur den Ortsnamen (bewusst, keine Dorfquelle). Kleinigkeiten B10, B15, B17, B18 (Heller kennt Falkenried „nicht direkt“).
+- **Nicht praktisch geprüft:** die zweite Ebene der Elternantwort (B05).
+- Reisezeiten geprüft: „etwa zwei Kutschenstunden“ (F09) passt zu Abfahrt mittags und Ankunft am frühen Nachmittag. Kein Widerspruch gefunden.
 
 ## Abdeckung der Pflichtfälle
 

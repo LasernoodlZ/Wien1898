@@ -20,7 +20,7 @@ Gruppen dürfen direkt nach Familienbesitz fragen und früh losfahren; das ist k
 - **Vor ihrem Eintreffen:** Das Haus ist unbewohnt und zeigt keine Spur von ihr. Tür und Zugang flexibel nach dem Vorgehen der Gruppe behandeln; kein neuer Zettel, Zeuge oder Schlüssel als Hinweis.
 - **Kein Ausschluss.** Ein leeres Haus ist keine Sichtung und beweist nicht, dass Johanna nicht kommt. Die SL behauptet weder das eine noch das andere.
 - **Warten oder Überschneiden.** Bleibt die Gruppe oder trifft sie unterwegs zeitgleich ein, kann Johanna später ankommen. Dann mit Abschnitt 1 beginnen; ihre Angst gilt auch hier.
-- **Bekannte Lücke (Testrunden #23, Entscheidung Nico offen):** Gruppen, die Gretes Beobachtung direkt hören und nicht zu den Eltern zurückkehren, kennen nur den Dorfnamen. Im Dorf ist keine Quelle für das Haus vorbereitet, der Kutscher (G02) ist zurückgestellt. Bis zur Entscheidung: Grete kann, wie in ihrer schriftlichen Nachricht, darum bitten, es auch der Familie auszurichten. Siehe session/testrunden/BEFUNDE.md, B01.
+- **Vom Ortsnamen zum Haus (Beschluss Nico, 17.12.2026, Issue #24):** Gretes Zielangabe lautet „nach Lindenhain außerhalb der Stadt“. Das Haus liegt abgelegen; Lindenhain ist kein Dorf mit eigener Ermittlungsstation. Die Gruppe verbindet die Angabe mit dem Wissen der Eltern (G01). Keine Dorfbewohner, kein Gasthaus, keine Fußspur als Quelle. Der Kutscher (G02) bleibt zurückgestellt. Wer Grete selbst hört und nicht zu den Eltern zurückkehrt, hat nur den Ortsnamen; Grete kann, wie in ihrer schriftlichen Nachricht, bitten, es auch der Familie auszurichten. Restlücke: siehe session/testrunden/BEFUNDE.md, B01.
 - **Rückfahrt ist legitim.** Fährt die Gruppe zurück, laufen die übrigen Spuren weiter. Gretes Beobachtung (ab Mittag) kann eine zweite Fahrt begründen. Mehrere Fahrten und ein weiterer Abend sind mit dem offenen Zeitrahmen vereinbar.
 
 ## 1. Ankommen und Kontakt herstellen
@@ -48,6 +48,7 @@ Sie weiß nur, was sie erlebt hat. Falkenrieds geheime Aufzeichnungen, Transfert
 | Frage | Leitlinie für die Antwort |
 |---|---|
 | „Hast du Emil getötet?“ | Den vorhandenen G03-Bericht ehrlich, persönlich und ohne Freispruch erzählen. |
+| „Wie kam es zu dir?“ | Beschluss Nico, 17.12.2026 (Issue #24): Sie nennt die Untersuchung bei Falkenried und beschreibt die zunächst tröstliche Nähe. Was dabei mit ihr geschah, versteht sie selbst nicht. Kein Datum, keine Technik, nichts über Transfer oder Falkenrieds Absichten. |
 | „Warum bist du geflohen?“ | Angst und Panik aus ihrem vorhandenen Motiv verwenden; keine zusätzliche Verfolgungsgeschichte erfinden. |
 | „Was ist bei dir?“ | Über Gefühle und die wahrgenommene Anwesenheit sprechen; keinen vollständigen Regelvortrag halten. |
 | „Willst du Hilfe?“ | Ihre Wünsche im Gespräch ermitteln. Bereitschaft zur Hilfe ist noch keine Zustimmung zu jeder vorgeschlagenen Methode. |

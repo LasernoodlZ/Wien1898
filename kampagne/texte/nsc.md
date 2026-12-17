@@ -44,6 +44,10 @@ Marianne: „Ich kann euch nicht sagen, was zwischen ihnen geschehen ist. Ich wa
 Bedingung: Nach den ersten Schritten nach dem Auffinden fragen.
 „Wir haben sofort nach Doktor Reiter schicken lassen. Er kam noch am Abend. Ich weiß kaum noch, was er uns alles gesagt hat. Er kennt unsere Kinder seit Jahren. Vielleicht kann er euch besser erklären, was geschehen ist.“
 
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #24): Warum die Eltern nicht selbst im Familienhaus suchten, siehe nsc-marianne (gilt für beide).
+
 <a id="nsc-marianne"></a>
 
 ## Marianne Leitner
@@ -80,13 +84,15 @@ Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Kein
 Bedingung: Nach dem Verhältnis der Geschwister und früheren Streitigkeiten fragen.
 „Natürlich haben sie sich auch einmal gestritten. Emil konnte hartnäckig sein, und Hanna wusste sich zu wehren. Aber sie haben einander vertraut. Wenn sie etwas bedrückte, war er meist der Erste, mit dem sie sprach.“
 
-[[G01 · Marianne kennt das Haus im genannten Dorf]]
-Bedingung: Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Familienbesitz fragen.
+[[G01 · Marianne verbindet Lindenhain mit dem Familienhaus]]
+Bedingung: Gretes Zielangabe „Lindenhain“ nennen oder direkt sinnvoll nach Familienbesitz fragen.
 „Dort steht das Haus meiner Eltern. Es gehört inzwischen uns. Hanna kennt es seit ihrer Kindheit. Wenn sie einen Ort gesucht hat, an dem sie sich verbergen und trotzdem zu Hause fühlen kann …“
 
 ### notizen
 
 Beschluss Nico, 17.12.2026 (Issue #21): Die Eltern haben bereits in der Pfarre St. Severin nach Johanna gefragt. Gretes Nachricht erreicht sie ab Mittag; kehrt die Gruppe nicht zurück, schicken sie am Abend einen Boten über die Orte, die die Gruppe tatsächlich besucht hat.
+
+Beschluss Nico, 17.12.2026 (Issue #24) (SL-Hintergrund, beide Eltern): Das selten genutzte Familienhaus kam ihnen bei ihren anderen Sorgen zunächst nicht in den Sinn. Zugleich wissen sie nicht, ob sie bereit sind, Johanna gegenüberzutreten; die mögliche Begegnung macht ihnen Angst. Erste Erklärung bei passender Frage, die zweite erst bei einfühlsamem Nachfragen. Kein Monolog, kein verheimlichter Aufenthaltsort, keine neue Sichtung oder Tatkenntnis.
 
 <a id="nsc-emil"></a>
 
@@ -201,6 +207,8 @@ Erschöpft. Hält deutlich Abstand, ist stark verängstigt und paranoid; achtet 
 ### notizen
 
 Beschluss Nico, 17.12.2026 (Issue #21): Bei Vertrauen kann sie sagen, dass sie die Bindung lösen möchte, aber Angst um sich und um das Wesen hat. Die sichere Durchführung kennt sie nicht. Freiwilliges beiderseitiges Loslassen ist durch Verständnis und Gespräch erreichbar, ohne zwingenden sozialen Erfolgswurf.
+
+Beschluss Nico, 17.12.2026 (Issue #24): Fragt man sie, wie das Wesen zu ihr kam, kann sie die Untersuchung bei Falkenried nennen und die zunächst tröstliche Nähe beschreiben. Sie versteht selbst nicht, was dabei mit ihr geschah. Kein Versuchsdatum, keine Technik, kein Wissen über Transfer oder Falkenrieds Absichten. Die Annahme der Zuwendung ohne Folgenkenntnis bleibt.
 
 <a id="nsc-moser"></a>
 
@@ -617,11 +625,11 @@ Grete Hofer, Grete
 Bedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.
 **Gretes Beobachtung**
 
-„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain bringen könne. Dann ist sie eingestiegen.“
+„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain außerhalb der Stadt bringen könne. Dann ist sie eingestiegen.“
 
 **Nachricht, falls die Gruppe bereits weitergezogen ist**
 
-An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
+An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain außerhalb der Stadt gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.
 
 Grete Hofer, St. Severin
 
@@ -672,6 +680,10 @@ Bedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fr
 [[H03 · Herkunftsnotiz zur Träne]]
 Bedingung: Glasröhre betrachten oder besprechen; kein Kauf nötig.
 Heller zeigt die alte Herkunftsnotiz aus einem Nachlass bereitwillig und hält ihren Inhalt für überlieferten Volksglauben. Kein Magiewissen.
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #24): Falkenried besorgt bei ihm regelmäßig Materialien (SL-Hintergrund). Hellers Wissen erweitert sich dadurch nicht: keine Kenntnis ihrer Forschung, der Versuche oder magischer Wirkungen. Offener Textpunkt: „kennt die Professorin nicht direkt“ (geheimnis, ort-heller). Ob er sie als Kundin kennt oder sie über andere einkaufen lässt, ist nicht festgelegt.
 
 <a id="nsc-kutscher"></a>
 
@@ -778,6 +790,8 @@ Beschluss vom 17.12.2026: Johannas konkreter Aufenthaltsort ist Falkenried nur b
 Beschluss Nico, 17.12.2026 (Issue #21): Empfang zunächst nur mit Verweis auf einen Termin in einigen Tagen; wer den Fall Emil/Johanna erwähnt, wird sofort empfangen. Sie beschönigt die Untersuchung und hält die Originalnotizen zurück (eigenes Vorgehen nötig). Nur auf gezielte Fragen nach ihrer Beziehung zu den Geschwistern oder der Untersuchung zeigt sie die vorbereitete geschwärzte Abschrift (F10) und lässt sie mitnehmen; Begründung: vertrauliche persönliche Angaben, sinngemäß ärztliche Verschwiegenheit (ihre Behauptung). Bei Nachhaken höflich, aber bestimmt; eine einzelne soziale Probe öffnet nichts weiter. Sie bietet ihr Verfahren als Hilfe für Johanna an und spricht dabei nicht von Fang, Gefangenschaft oder Transfer. Nimmt die Gruppe an, gibt sie die Anwendungsunterlagen mit (F03). Falkenried kannte Johanna vor der Untersuchung nur aus Emils Erzählungen.
 
 Beschluss Nico, 17.12.2026 (Issue #23): Nimmt die Gruppe ihre Hilfe an, gibt sie Verfahren, Anwendungsunterlagen und den Anhänger mit (F03). Sie fragt nach Johannas Aufenthaltsort (F02), macht die Herausgabe aber nicht von dessen Mitteilung abhängig. Unverändert: Ortskenntnis nur nach Mitteilung, kein Auftritt am Haus ohne sie, Obhutsangebot mit plausibler Anreise, keine freiwillige Erklärung von Fang oder Transfer, sachliche Warnungen bleiben.
+
+Beschluss Nico, 17.12.2026 (Issue #24): Für die Glasröhre verweist sie auf Hellers Naturalienhandlung und beschreibt das benötigte Stück. SL-Hintergrund: Sie besorgt dort regelmäßig Materialien und muss diese Lieferbeziehung nicht offenlegen. Keine eigene Schutzröhre, keine Gratisgabe.
 
 ### sprechweise
 

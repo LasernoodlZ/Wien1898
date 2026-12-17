@@ -13,7 +13,7 @@ Für alle gilt: Aufrichtiges Gespräch und sinnvolles Vorgehen öffnen die meist
 
 ### Marianne Leitner · 47, Mutter
 - **Will:** Ihre Tochter lebend zurück und verstehen, was geschah.
-- **Gibt preis:** L02 gutes Geschwisterverhältnis (Emil war Johannas erster Vertrauter). **G01** Haus ihrer Eltern im Dorf, sobald der Dorfname fällt oder direkt nach Familienbesitz gefragt wird.
+- **Gibt preis:** L02 gutes Geschwisterverhältnis (Emil war Johannas erster Vertrauter). **G01** abgelegenes Haus ihrer Eltern, sobald Gretes Zielangabe „Lindenhain“ fällt oder direkt nach Familienbesitz gefragt wird. **Warum nicht selbst gesucht?** Erst: nicht daran gedacht. Bei einfühlsamem Nachfragen: Angst, Johanna gegenüberzutreten (Issue #24).
 - **Grenze:** Nennt das Haus nicht ungefragt als Routinehinweis, antwortet aber ehrlich.
 
 ## Buchbinderei
@@ -74,7 +74,7 @@ Für alle gilt: Aufrichtiges Gespräch und sinnvolles Vorgehen öffnen die meist
 ### Ernst Heller · 61, Naturalienhändler
 - **Will:** Sachkundig beraten und verkaufen.
 - **Gibt preis:** H01 bestimmt die Zeichnung als Konjunktionsfulgurit. H02 bietet ein passendes Exemplar (die Träne) zum Kauf an (4 fl. 50 kr.); bei glaubwürdigem Anliegen als Leihgabe gegen Pfand. H03 zeigt beim Betrachten oder Besprechen der Glasröhre bereitwillig die beiliegende alte Herkunftsnotiz (Heimkehr durch beiderseitiges Loslassen); hält sie für Volksglauben. Kein Kauf nötig.
-- **Grenze:** Kennt weder die Wirkung noch die Professorin; kein Magiewissen. Nennt seinen Lieferanten nicht.
+- **Grenze:** Kennt weder die Wirkung noch die Professorin; kein Magiewissen. Nennt seinen Lieferanten nicht. SL-Hintergrund (Issue #24): Falkenried besorgt bei ihm regelmäßig Materialien; daraus folgt kein Wissen über ihre Forschung.
 
 ## Haus Falkenried
 
@@ -82,7 +82,7 @@ Für alle gilt: Aufrichtiges Gespräch und sinnvolles Vorgehen öffnen die meist
 - **Empfang:** Zunächst Verweis auf einen Termin in einigen Tagen. Wer den Fall Emil/Johanna erwähnt, wird sofort empfangen.
 - **Auftreten:** Höflich, kontrolliert, bestimmt; sehr interessiert daran, was die Gruppe weiß.
 - **Will:** Die Gruppe beobachten, Daten und Kontrolle gewinnen.
-- **Gibt preis:** F01 warnt davor, die Verbindung gewaltsam zu lösen. Beschönigte Darstellung der Untersuchung. **F10** nur auf gezielte Fragen nach den Geschwistern oder der Untersuchung: die vorbereitete geschwärzte Abschrift zum Mitnehmen („vertrauliche persönliche Angaben“, sinngemäß ärztliche Verschwiegenheit). F02 fragt nach Johannas Aufenthaltsort, **ohne die Herausgabe davon abhängig zu machen** (Beschluss 17.12.2026, Issue #23). F03: Nimmt die Gruppe ihre Hilfe an, gibt sie ihren Anhänger mit Anwendungsunterlagen und mündlicher Unterweisung mit, angeboten als **Verfahren, um Johanna zu helfen**; sie spricht nie von Fang, Gefangenschaft oder Transfer.
+- **Gibt preis:** F01 warnt davor, die Verbindung gewaltsam zu lösen. Beschönigte Darstellung der Untersuchung. **F10** nur auf gezielte Fragen nach den Geschwistern oder der Untersuchung: die vorbereitete geschwärzte Abschrift zum Mitnehmen („vertrauliche persönliche Angaben“, sinngemäß ärztliche Verschwiegenheit). F02 fragt nach Johannas Aufenthaltsort, **ohne die Herausgabe davon abhängig zu machen** (Beschluss 17.12.2026, Issue #23). F03: Nimmt die Gruppe ihre Hilfe an, gibt sie ihren Anhänger mit Anwendungsunterlagen und mündlicher Unterweisung mit, angeboten als **Verfahren, um Johanna zu helfen**; sie spricht nie von Fang, Gefangenschaft oder Transfer. Für die Glasröhre verweist sie auf **Hellers Naturalienhandlung** und beschreibt das Stück (Issue #24); dass sie dort selbst einkauft, muss sie nicht sagen.
 - **Grenze:** Gesteht weder Schuld noch Versuchszusammenhang. Bei Nachhaken höflich, aber bestimmt; eine einzelne soziale Probe öffnet nichts weiter. Die Originalnotizen (F06) hält sie zurück. Johanna kannte sie vorher nur aus Emils Erzählungen.
 - **SL-Wahrheit (F04, im Repository abgeglichen):** Sie hat die fortbestehende Bindung bemerkt, verschwiegen, als Erschöpfung verharmlost und die Geschwister zur Beobachtung entlassen. Im Gespräch gibt sie davon nichts zu. Versuchsdatum und Versuchstechnik bleiben offen.
 - **Ortskenntnis (F13):** Kennt Johannas tatsächlichen Aufenthaltsort nur, wenn die Gruppe ihn ihr mitteilt. Ohne Mitteilung kein Auftauchen am Großelternhaus. Eine Vermutung oder ein ungenauer Ortsname ist keine Kenntnis.
@@ -99,6 +99,7 @@ Für alle gilt: Aufrichtiges Gespräch und sinnvolles Vorgehen öffnen die meist
 - **Wo:** Morgens und vormittags um St. Severin, mittags Abfahrt, ab Nachmittag in der Stube im Großelternhaus.
 - **Auftreten:** Hält deutlich Abstand, stark verängstigt, paranoid, ratlos über ihren Zustand. Erschöpft, achtet auf Türen und Fenster, blickt immer wieder zu einer scheinbar leeren Stelle. Bekannte Gesichter schaffen kein sofortiges Vertrauen.
 - **Will:** Hilfe finden; hat Angst vor den Folgen von Emils Tod. Bei Vertrauen: möchte die Bindung lösen, hat aber Angst um sich und das Wesen; kennt die sichere Durchführung nicht.
+- **Wie es begann (auf Frage, Issue #24):** nennt die Untersuchung bei Falkenried und die zunächst tröstliche Nähe; versteht selbst nicht, was dabei mit ihr geschah. Kein Datum, keine Technik, nichts über Transfer.
 - **Gibt preis:** G03 erinnert sich an den Schlag, wollte ihn nicht töten. G04 vermittelt die Angst des Wesens. G05 Loslassen als Ausweg.
 - **Grenze:** Beide müssen freiwillig loslassen. Kein Kennwort, keine automatische Überreden-Siegbedingung.
 - **Achtung:** Wird das noch gebundene Wesen getötet, stirbt Johanna, auch mit bereitgelegter Träne.

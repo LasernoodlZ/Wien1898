@@ -9,16 +9,16 @@ Je Befund: 1. Beobachtung und Beleg, 2. Art, 3. Folge im Test, 4. minimaler Vors
 2. Logik- und Leitungslücke: Der Weg S09 → Lindenhain ist vorgesehen, führt aber ohne G01 ins Leere.
 3. Stillstand in allen drei Läufen. Gelöst nur über Testannahmen: Dorfwissen („altes Haus der Wiener Familie hinter der Wegkapelle“) beziehungsweise Fußspuren von der Wegkapelle.
 4. Vorschläge, einer genügt: (a) Grete bittet ausdrücklich, auch der Familie Bescheid zu geben, wie in ihrer schriftlichen Nachricht; die Eltern nennen dann das Haus. (b) Eine Dorfbewohnerin kennt das Haus der Wiener Familie. (c) Kutscher wieder aufnehmen.
-5. **Ja, Nico.** (b) und (c) wären neue Quellen. Bis dahin steht (a) als SL-Hinweis in FINALE „Frühe Ankunft“, weil er nur vorhandenes Material nutzt.
-6. Übergangshinweis umgesetzt; Entscheidung offen.
+5. **Beschluss Nico, 17.12.2026 (Issue #24):** Das Haus liegt abgelegen außerhalb Wiens; Grete sagt „nach Lindenhain außerhalb der Stadt“; die Gruppe führt das mit dem Elternwissen (G01) zusammen. Keine Dorfquelle, kein Gasthaus, keine Fußspur.
+6. Umgesetzt (hw-s09, nsc-grete, Ereignis, G01, ort-land, HINWEISWEGE, FINALE). Nachtest N3 und N4 bestanden ([NACHTEST-24](NACHTEST-24.md)). **Restlücke, bewusst offen:** Eine Gruppe, die die Eltern nie fragt, hat nur den Ortsnamen; N3 zeigt, dass sie dann in Lindenhain ohne Ziel steht.
 
 ### B05 · Warum sehen die Eltern nicht selbst im Haus nach?
 1. Sobald G01 fällt (T01, R1), liegt die Frage nahe, warum die Eltern das Haus nicht selbst geprüft haben. Quelle nennt nur ihre Nachfrage in der Pfarre St. Severin (Beschluss 17.12.2026).
 2. Plausibilitätslücke, keine Logiklücke.
 3. T01: SL legte als Testannahme fest, dass die Eltern seit Samstag nicht dort waren. Kein Agent fragte ausdrücklich nach; die Lücke ist eine SL-Beobachtung.
 4. Ein Satz für die Eltern, zum Beispiel: Das Haus steht seit Jahren leer, sie haben nicht daran gedacht.
-5. **Ja, Nico** (Motivation der Eltern).
-6. Offen.
+5. **Beschluss Nico, 17.12.2026 (Issue #24):** Erst: Das Haus kam ihnen nicht in den Sinn. Bei einfühlsamem Nachfragen: Angst, Johanna gegenüberzutreten. SL-Hintergrund, kein Monolog.
+6. Umgesetzt (nsc-marianne, nsc-leopold, EINSTIEG, NSC-Spickzettel). In den Nachtests nicht gefragt, daher nicht praktisch geprüft.
 
 ## Mittel
 
@@ -59,24 +59,24 @@ Je Befund: 1. Beobachtung und Beleg, 2. Art, 3. Folge im Test, 4. minimaler Vors
 2. Inhaltslücke.
 3. Testannahme: „Bei der Untersuchung kam es zu mir, ich habe es angenommen; die Professorin sagte nur, ich sei müde.“
 4. Ein bis zwei Sätze für Johannas Version festlegen.
-5. **Ja, Nico.**
-6. Offen.
+5. **Beschluss Nico, 17.12.2026 (Issue #24):** Auf Frage nennt sie die Untersuchung bei Falkenried und die zunächst tröstliche Nähe; sie versteht nicht, was geschah.
+6. Umgesetzt (nsc-johanna, FINALE Abschnitt 2, NSC-Spickzettel). Nachtest N6 bestanden.
 
 ### B09 · Woher kommt die Glasröhre im Falkenried-Weg?
 1. hw-f03 verlangt, die Glasröhre bereitzulegen; Falkenried nennt keine Bezugsquelle. ort-falkenried hat nur einen SL-Verweis auf Hellers Naturalienhandlung.
 2. Logiklücke im Falkenried-Weg.
 3. V2: Testannahme „Falkenried verweist auf einen Naturalienhändler“.
 4. Falkenried nennt Heller als Bezugsquelle, oder sie hat selbst eine Röhre.
-5. **Ja, Nico** (neue NSC-Kenntnis).
-6. Offen.
+5. **Beschluss Nico, 17.12.2026 (Issue #24):** Falkenried verweist auf Hellers Naturalienhandlung und beschreibt das Stück. SL-Hintergrund: Sie besorgt dort regelmäßig Materialien.
+6. Umgesetzt (hw-f03, nsc-prof, ort-falkenried, nsc-heller, SPIELLOGIK, HINWEISWEGE, Spickzettel). Nachtest N5 bestanden. Textpunkt siehe B18.
 
 ### B11 · Kutscher wird oft gesucht
 1. T02, T04 und T06 suchten den Kutscher (V1 übernimmt den Verlauf aus T06); hw-g02 ist zurückgestellt (F21).
 2. Erwartungslücke.
 3. SL musste ablehnen oder ausweichen.
 4. Entweder kurze Absage-Zeile im Spickzettel oder F21 wieder aufnehmen. Hängt mit B01 zusammen.
-5. **Ja, Nico.**
-6. Offen.
+5. Nein. Kutscher bleibt zurückgestellt (F21), bestätigt in Issue #24.
+6. Erledigt als Beschluss; keine Änderung.
 
 ### B15 · Abfahrtszeit der Eltern nicht festgelegt
 1. T01 und N1 fragten danach. Die SL nannte „gegen sieben“ (Testannahme).
@@ -95,6 +95,14 @@ Je Befund: 1. Beobachtung und Beleg, 2. Art, 3. Folge im Test, 4. minimaler Vors
 6. Offen.
 
 ## Niedrig
+
+### B18 · Heller „kennt die Professorin nicht direkt“
+1. nsc-heller (geheimnis) und ort-heller sagen, Heller kenne die Professorin nicht direkt. Beschluss #24: Sie besorgt bei ihm regelmäßig Materialien.
+2. Möglicher Textwiderspruch, keine Logiklücke.
+3. N5: Heller nannte auf die Frage keine Kundschaft; kein Problem im Spiel.
+4. Offen lassen oder klarstellen, ob er sie als Kundin kennt oder sie über andere einkaufen lässt.
+5. Kleine Entscheidung Nico; bis dahin verrät Heller nichts.
+6. Im Text von nsc-heller als offener Punkt vermerkt.
 
 ### B10 · Adressbuch als zusätzlicher Weg zu Falkenried
 1. T04 suchte Falkenrieds Adresse im Adressbuch der Wachstube.

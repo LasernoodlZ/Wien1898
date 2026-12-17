@@ -121,7 +121,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [F08 · Georgs eindeutige Loyalität](texte/hinweis.md#hw-f08) · `hw-f08`
 - [F09 · Karte zur Bibliothek](texte/hinweis.md#hw-f09) · `hw-f09`
 - [F10 · Die geschwärzte Abschrift](texte/hinweis.md#hw-f10) · `hw-f10`
-- [G01 · Marianne kennt das Haus im genannten Dorf](texte/hinweis.md#hw-g01) · `hw-g01`
+- [G01 · Marianne verbindet Lindenhain mit dem Familienhaus](texte/hinweis.md#hw-g01) · `hw-g01`
 - [G02 · Bestätigung durch den Kutscher](texte/hinweis.md#hw-g02) · `hw-g02`
 - [G03 · Johanna erinnert sich an den Schlag](texte/hinweis.md#hw-g03) · `hw-g03`
 - [G04 · Das Wesen will bleiben und überleben](texte/hinweis.md#hw-g04) · `hw-g04`
@@ -151,7 +151,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Ein Nachtgeflecht kann das Wesen binden](texte/erkenntnis.md#er-fang) · `er-fang`
 - [Heller kann das natürliche Material bestimmen](texte/erkenntnis.md#er-heller) · `er-heller`
 - [Eine mögliche Sichtung Johannas bei St. Severin](texte/erkenntnis.md#er-route) · `er-route`
-- [Eine junge Frau fuhr in das genannte Dorf](texte/erkenntnis.md#er-land) · `er-land`
+- [Eine junge Frau fuhr nach Lindenhain außerhalb der Stadt](texte/erkenntnis.md#er-land) · `er-land`
 - [Falkenrieds Fangexemplar dient einem Transfer](texte/erkenntnis.md#er-transfer) · `er-transfer`
 - [Reiter untersuchte Emil in der Todesnacht](texte/erkenntnis.md#er-arzt) · `er-arzt`
 - [Die Besuchskarte vermittelt Falkenrieds Adresse](texte/erkenntnis.md#er-kontakt) · `er-kontakt`
@@ -164,7 +164,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Ein passendes Konjunktionsfulgurit ist beschaffbar](texte/erkenntnis.md#er-material) · `er-material`
 - [Johanna berichtet von Emils Rettungsversuch und ihrem Schlag](texte/erkenntnis.md#er-tat) · `er-tat`
 - [Beide müssen dem Loslassen zustimmen](texte/erkenntnis.md#er-loslassen) · `er-loslassen`
-- [Die Familie besitzt im genannten Dorf ein vertrautes Haus](texte/erkenntnis.md#er-haus) · `er-haus`
+- [Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain](texte/erkenntnis.md#er-haus) · `er-haus`
 
 ## Gegenstände · 20
 

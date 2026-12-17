@@ -53,6 +53,8 @@ Spielerwissen, SL-Karte, Bekanntheit eines Ortes, Inventarfreigabe und eine weit
 
 **Herausgabe (Beschluss Nico, 17.12.2026, Issue #23):** Nimmt die Gruppe ihre Hilfe an, gibt Falkenried Verfahren, Anwendungsunterlagen und ihren Anhänger mit (F03). Sie fragt nach Johannas Aufenthaltsort (F02), macht die Herausgabe aber nicht von dessen Mitteilung abhängig. Die Frage ist keine Ritualvoraussetzung. Eine ehrliche Gruppe, die den Ort noch nicht kennt, erhält die Unterlagen ebenso.
 
+**Glasröhre (Beschluss Nico, 17.12.2026, Issue #24):** Bei der Unterweisung verweist sie auf Hellers Naturalienhandlung und beschreibt das Stück. Dass sie dort regelmäßig Materialien besorgt, ist SL-Hintergrund. Hellers Wissen über sie und ihre Forschung bleibt unverändert; keine eigene Schutzröhre, keine Gratisgabe.
+
 Ihr öffentliches Angebot: Johanna in ihre Obhut nehmen und ihr helfen. Ihr bestehendes internes Ziel bleibt Kontrolle, Beobachtung und Forschung. Das Angebot ist kein freiwilliges Geständnis ihres bisherigen Verschweigens oder der Transferfunktion. Eine Ablehnung löst nicht automatisch einen Kampf aus.
 
 ## Bewusst offen

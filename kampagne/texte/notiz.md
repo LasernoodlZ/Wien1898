@@ -78,11 +78,11 @@ ID: `notiz-ereignis-mittag` · übergeordnet: –
 
 **Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.
 
-**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“
+**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain außerhalb der Stadt abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“
 
 **Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.
 
-**Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.
+**Danach:** [[G01 · Marianne verbindet Lindenhain mit dem Familienhaus]] kann die Zielangabe „Lindenhain“ mit dem geerbten Haus verbinden.
 
 **App-Stand (16.12.2026):** Umgesetzt als Ereignis [[Gretes Nachricht]]. Es erscheint in „Sitzung leiten“ als Erinnerung, sobald die SL mittags einstellt oder die Mittagsphase überspringt. Zustände: fällig, zurückgestellt, mitgeteilt, entfällt; dauerhaft im Spielstand, Zurückstellen der Tageszeit erzeugt keine Wiederholung. S09 wird erst bei „Den Figuren mitgeteilt“ als erzählt markiert.
 

@@ -30,7 +30,7 @@ nsc-grete
 
 ### erinnerung
 
-Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?
+Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain außerhalb der Stadt abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?
 
 ### weitergabe
 
@@ -44,7 +44,7 @@ Kein allwissender Bote: Er findet die Gruppe nur über Orte, an denen sie wirkli
 
 ### folgen
 
-[[G01 · Marianne kennt das Haus im genannten Dorf]] kann nach Mitteilung des Dorfnamens das Haus konkretisieren. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.
+[[G01 · Marianne verbindet Lindenhain mit dem Familienhaus]] verbindet die Zielangabe „Lindenhain“ mit dem Familienhaus. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.
 
 ### notizen
 
