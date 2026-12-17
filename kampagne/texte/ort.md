@@ -244,6 +244,8 @@ Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise
 
 Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
 
+Frühe Ankunft (Generalprobe 17.12.2026, Issue #22): Nach der tatsächlich gesetzten Weltzeit prüfen, ob Johanna schon hier ist; nicht jede frühe Ankunft automatisch leer machen. Vor ihrer Ankunft ist das Haus unbewohnt und zeigt keine Spur von ihr. Tür und Zugang flexibel behandeln, ohne neue Hinweisquelle. Ein leeres Haus ist keine Sichtung und schließt den Ort nicht aus. Wartet die Gruppe oder überschneidet sich die Anreise, kann Johanna später eintreffen. Szenenhilfe: session/FINALE.md, Abschnitt „Frühe Ankunft“.
+
 ### tageszeiten
 
 morgens: Johanna ist noch nicht hier.

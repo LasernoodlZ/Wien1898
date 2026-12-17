@@ -411,6 +411,8 @@ Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise
 
 Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
 
+Frühe Ankunft (Generalprobe 17.12.2026, Issue #22): Nach der tatsächlich gesetzten Weltzeit prüfen, ob Johanna schon hier ist; nicht jede frühe Ankunft automatisch leer machen. Vor ihrer Ankunft ist das Haus unbewohnt und zeigt keine Spur von ihr. Tür und Zugang flexibel behandeln, ohne neue Hinweisquelle. Ein leeres Haus ist keine Sichtung und schließt den Ort nicht aus. Wartet die Gruppe oder überschneidet sich die Anreise, kann Johanna später eintreffen. Szenenhilfe: session/FINALE.md, Abschnitt „Frühe Ankunft“.
+
 # Szene: Stube im Großelternhaus
 ID: raum-land-stube
 Schauplatz: Ehemaliges Haus der Großeltern
@@ -668,7 +670,7 @@ Bedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen
 „Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“
 
 [[G04 · Das Wesen will bleiben und überleben]]
-Bedingung: Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.
+Bedingung: Johanna als Vermittlerin ansprechen. Sichtbarkeit nach der Szenenregel der Stube (je Figur 70 %).
 Johanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“
 
 [[G05 · Loslassen statt Vernichtung]]
@@ -907,15 +909,15 @@ Gesellschaftlicher Einfluss durch einen ausgesuchten privaten Gästekreis: inter
 
 ## Weiß
 [[A02 · Rabenau über Emils Ehrgeiz]]
-Bedingung: Persönliches Gespräch, besonders abends; Diskretion glaubhaft machen.
+Bedingung: Aufrichtiges, diskretes Gespräch über Emil, besonders abends. Soziale Proben unterstützen; kein Pflichtwurf.
 „Er wollte zeigen, dass er hierhergehörte. Ein junger Mann mit einem eigenen Geschäft, guten Ideen und zu wenig Geduld. Beim Spiel hat er sich ausgerechnet, ein guter Abend könne die schlechten ausgleichen. Das tut er selten.“
 
 [[A04 · Das Angebot der Professorin]]
-Bedingung: Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.
-„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“
+Bedingung: Aufrichtiges, diskretes Gespräch; nach Emils Begegnung mit von Falkenried fragen. Soziale Proben unterstützen; kein Pflichtwurf.
+„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er freute sich, damit seine Spielschulden begleichen zu können.“
 
 [[A05 · Die Besuchskarte]]
-Bedingung: Falkenried kommt zur Sprache und es besteht Vertrauen.
+Bedingung: Rabenau nach der Professorin fragen, sobald Vertrauen besteht: Er nennt die Adresse oder zeigt die Karte. Alternativ Korrespondenz einsehen; keine Pflichtsuche.
 Rabenau nennt ihre Adresse (Wien XIII., Gloriettegasse 21) bzw. zeigt ihre Besuchskarte. Keine Pflichtsuche in seinen Privatunterlagen.
 
 ## Geheimnis
@@ -1471,6 +1473,8 @@ Bedingung: Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Fa
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Kein früher routinemäßiger Hinweis. Ehrliche Antwort auf direkte Fragen bleibt möglich.
+
+Generalprobe 17.12.2026: Eine frühe Fahrt nach dieser Auskunft ist zulässig. Umgang mit leerem Haus und späterer Ankunft siehe ort-land und session/FINALE.md.
 
 # Hinweis: G02 · Bestätigung durch den Kutscher
 ID: hw-g02
@@ -2815,6 +2819,8 @@ D · Montag, 17. Oktober 1898, morgens: Eltern rufen die befreundete Gruppe. Dre
 D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Lindenhain. Wissen erst danach verfügbar.
 
 D früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.
+
+Frühe Ankunft der Gruppe: Haus vor Johannas Eintreffen leer, ohne Sichtung und ohne Ausschluss des Ortes; Überschneidung unterwegs oder späteres Eintreffen möglich (session/FINALE.md).
 
 D abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.
 

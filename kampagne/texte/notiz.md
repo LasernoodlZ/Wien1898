@@ -44,6 +44,8 @@ D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Linden
 
 D früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.
 
+Frühe Ankunft der Gruppe: Haus vor Johannas Eintreffen leer, ohne Sichtung und ohne Ausschluss des Ortes; Überschneidung unterwegs oder späteres Eintreffen möglich (session/FINALE.md).
+
 D abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.
 
 Realzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen.

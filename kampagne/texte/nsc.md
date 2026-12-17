@@ -181,7 +181,7 @@ Bedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen
 „Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“
 
 [[G04 · Das Wesen will bleiben und überleben]]
-Bedingung: Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.
+Bedingung: Johanna als Vermittlerin ansprechen. Sichtbarkeit nach der Szenenregel der Stube (je Figur 70 %).
 Johanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“
 
 [[G05 · Loslassen statt Vernichtung]]
@@ -474,15 +474,15 @@ abends: [[Salon Rabenau]]
 ### weiss
 
 [[A02 · Rabenau über Emils Ehrgeiz]]
-Bedingung: Persönliches Gespräch, besonders abends; Diskretion glaubhaft machen.
+Bedingung: Aufrichtiges, diskretes Gespräch über Emil, besonders abends. Soziale Proben unterstützen; kein Pflichtwurf.
 „Er wollte zeigen, dass er hierhergehörte. Ein junger Mann mit einem eigenen Geschäft, guten Ideen und zu wenig Geduld. Beim Spiel hat er sich ausgerechnet, ein guter Abend könne die schlechten ausgleichen. Das tut er selten.“
 
 [[A04 · Das Angebot der Professorin]]
-Bedingung: Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.
-„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“
+Bedingung: Aufrichtiges, diskretes Gespräch; nach Emils Begegnung mit von Falkenried fragen. Soziale Proben unterstützen; kein Pflichtwurf.
+„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er freute sich, damit seine Spielschulden begleichen zu können.“
 
 [[A05 · Die Besuchskarte]]
-Bedingung: Falkenried kommt zur Sprache und es besteht Vertrauen.
+Bedingung: Rabenau nach der Professorin fragen, sobald Vertrauen besteht: Er nennt die Adresse oder zeigt die Karte. Alternativ Korrespondenz einsehen; keine Pflichtsuche.
 Rabenau nennt ihre Adresse (Wien XIII., Gloriettegasse 21) bzw. zeigt ihre Besuchskarte. Keine Pflichtsuche in seinen Privatunterlagen.
 
 ### notizen

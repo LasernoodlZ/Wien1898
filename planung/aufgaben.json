@@ -393,7 +393,7 @@
   {
     "id": "F23",
     "priority": "P1",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Generalprobe der Ermittlungswege",
     "kind": "Prüfung",
     "action": "Buchbinderei zuerst, Blumenhandlung zuerst, Kirche früh/verpasst, Falkenried gemieden und Finale ohne vollständige Beweise gedanklich beziehungsweise auf Testkopie durchgehen.",
@@ -409,7 +409,7 @@
       "F08",
       "F12"
     ],
-    "evidence": "17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert."
+    "evidence": "17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert. 17.12.2026 (Issue #22): Agentengestützte Generalprobe auf Stand 8eb8929, gesichert in session/GENERALPROBE-2026-12-17.md. Getestet: drei Verläufe (kooperativ, misstrauisch, frühes Landhaus) bis zur geschützten Heimkehr und Teiltest Rabenau/Falkenried bis zum Zugangskonflikt. Nicht getestet: Buchbinderei zuerst, Kirche verpasst, Gefangennahme/Tötung mit Kampf, Botenfall, menschliches Tempo, App. Befunde 2–6 umgesetzt."
   },
   {
     "id": "F24",

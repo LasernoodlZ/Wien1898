@@ -43,6 +43,10 @@ Danach übernimmt Marianne, wenn gefragt: „Was ihr braucht, bezahlen wir. Ihr 
 | Und dann? | L03: sofort nach Doktor Reiter geschickt; er kam noch am Abend und kennt die Kinder seit Jahren. → Spur **Reiter** |
 | Wie standen die Geschwister zueinander? | L02: gutes Verhältnis, auch mal Streit; Emil war Hannas erster Vertrauter. |
 | Wo arbeiten die beiden? | Emil in seiner eigenen Buchbinderei, wo Franz Moser arbeitet → Spur **Buchbinderei**. Hanna in der Blumenhandlung Kern → Spur **Blumenhandlung**. |
+| Wann habt ihr sie zuletzt gesehen? | Am Samstagabend, als sie zu den Bekannten aufbrachen; Emil und Johanna blieben zu Hause (L01). Danach keine gesicherte Sichtung. |
+| Wann genau ist es passiert? | Während ihrer Abwesenheit am Samstagabend. Genaue Uhrzeit ist **SL-offen**; die Eltern wissen sie nicht. |
+| Was sagt der Arzt? | Sie verweisen an Reiter. Seinen Befund gibt es nur bei ihm selbst (R01); die Eltern geben keine eigene medizinische Einschätzung. |
+| Behörden, Leiche, Tatwaffe? | Die Behörden waren am Sonntag da und haben Emil und den Gegenstand mitgenommen; für sie ist der Fall klar. Welcher Gegenstand es war, ist **SL-offen**. Keine Behörden- oder Leichenschau-Nebenhandlung nötig. |
 | Familienbesitz, Orte von früher? | G01 nur bei passender Frage oder nach dem Dorfnamen: das Haus von Mariannes Eltern in Lindenhain. |
 | Haben Sie schon gesucht? | Sie haben bereits in der Pfarre St. Severin nach Johanna gefragt (Beschluss 17.12.2026). |
 | Kosten, Zimmer, Unterlagen | Auslagen werden übernommen; Emils und Johannas Zimmer dürfen durchsucht, relevante Unterlagen mitgenommen werden. |

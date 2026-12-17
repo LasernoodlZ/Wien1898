@@ -12,6 +12,16 @@ Stand: 17.12.2026. Szenenhilfe auf Grundlage vorhandener Inhalte und der bestät
 
 Das Haus ist ein bevorzugter Begegnungsort, kein unsichtbares Pflichtziel. Findet die Gruppe Johanna früher, können die Gesprächsphasen an einen passenden tatsächlich erreichten Ort übertragen werden. Eine Begegnung ist nicht automatisch ein sofortiges Finale.
 
+## Frühe Ankunft (Generalprobe 17.12.2026)
+
+Gruppen dürfen direkt nach Familienbesitz fragen und früh losfahren; das ist keine Abkürzung, die verhindert werden muss.
+
+- **Tatsächliche Weltzeit prüfen.** Johanna bricht nach dem Arbeitsentwurf gegen Mittag auf und erreicht das Haus am frühen Nachmittag (etwa zwei Kutschenstunden). Nicht jede frühe Ankunft automatisch leer machen.
+- **Vor ihrem Eintreffen:** Das Haus ist unbewohnt und zeigt keine Spur von ihr. Tür und Zugang flexibel nach dem Vorgehen der Gruppe behandeln; kein neuer Zettel, Zeuge oder Schlüssel als Hinweis.
+- **Kein Ausschluss.** Ein leeres Haus ist keine Sichtung und beweist nicht, dass Johanna nicht kommt. Die SL behauptet weder das eine noch das andere.
+- **Warten oder Überschneiden.** Bleibt die Gruppe oder trifft sie unterwegs zeitgleich ein, kann Johanna später ankommen. Dann mit Abschnitt 1 beginnen; ihre Angst gilt auch hier.
+- **Rückfahrt ist legitim.** Fährt die Gruppe zurück, laufen die übrigen Spuren weiter. Gretes Beobachtung (ab Mittag) kann eine zweite Fahrt begründen. Mehrere Fahrten und ein weiterer Abend sind mit dem offenen Zeitrahmen vereinbar.
+
 ## 1. Ankommen und Kontakt herstellen
 
 Die vorhandene Ankunftsbeschreibung verwenden. Sie sagt ausdrücklich nicht, ob jemand im Inneren ist. Reaktion auf Klopfen, Rufen und Betreten an das Vorgehen der Gruppe anpassen. Kein zusätzlicher Zettel, Zeuge oder versteckter Schlüssel wird als bereits vorhandener Hinweis behauptet.
@@ -61,7 +71,13 @@ Voraussetzungen aus dem tatsächlich erworbenen Wissen prüfen: Beide müssen lo
 
 Wenn eine Zustimmung fehlt, ist das Gespräch noch nicht abgeschlossen. Kein zwingender sozialer Erfolgswurf; Proben unterstützen, kein einzelner Wurf ersetzt Zustimmung. Ohne Schutz nicht dieselbe sichere Wirkung behaupten.
 
-Beim geschützten beiderseitigen Loslassen kehrt das Wesen ohne zusätzliches Portal heim. Johanna bleibt unversehrt. Emil bleibt tot; die Rettung nimmt Johannas Trauer und den Ermittlungsbedarf nicht rückwirkend weg.
+Beim geschützten beiderseitigen Loslassen kehrt das Wesen ohne zusätzliches Portal heim.
+
+**So kann der Abschluss klingen (Vorschlag, keine neue Regel oder Messmethode):** Johanna braucht einen eigenen Moment des Loslassens, etwa: „Geh nach Hause. Ich halte dich nicht mehr fest.“ Die Spieler sollen erkennen, dass es vorbei ist, ohne dass ein Wurf es bestätigt.
+
+> Die Gestalt neben Johanna wird ruhiger. Die leuchtenden Blüten in ihrer Brust schließen sich, eine nach der anderen, wie Blumen am Abend. Für einen Atemzug neigt sie sich zu Johanna hinab. Dann ist die Stelle neben ihr leer, und diesmal bleibt sie es. Johanna atmet tief ein, als hätte sie es tagelang nicht gekonnt. Sie sieht zu der Stelle hin, dann zu euch. „Es ist fort“, sagt sie leise. „Es ist heimgegangen.“
+
+Wer das Wesen gesehen hat, sieht es gehen; die anderen sehen Johannas Gesicht. Johanna kann bestätigen, dass sie seine Anwesenheit nicht mehr spürt. Ihre Erschöpfung verschwindet nicht in derselben Minute; sie bleibt eine trauernde Schwester. Johanna bleibt unversehrt. Emil bleibt tot; die Rettung nimmt Johannas Trauer und den Ermittlungsbedarf nicht rückwirkend weg.
 
 ### B. Gefangennahme
 
@@ -78,6 +94,10 @@ Ein Angriff ist nicht bereits die Tötung. Bei angekündigter Tötungsabsicht pr
 **Keine neue Todesregel nach dem Wurf offenbaren:** Die zugänglichen Warnungen müssen vorher verständlich sein. F06 behandelt die Quellentexte. Fehlt der Gruppe dieses Wissen, macht die Szene es nicht rückwirkend zu einem gefundenen Hinweis.
 
 Wird das noch an Johanna gebundene Wesen tatsächlich getötet, stirbt Johanna im vollständigen Energierückfluss. **Auch eine richtig platzierte Träne verhindert das nicht.** Für den Radius oder zusätzliche Tote ist keine neue Regel beschlossen; keine zusätzliche Flächenschadensmechanik erfinden.
+
+### Fairness ohne Warnwissen (Generalprobe 17.12.2026)
+
+Kommt eine Gruppe ohne Schutz- oder Trennungswissen ins Finale, darf Johannas Wunsch, die Bindung zu lösen, keine automatische ungeschützte Trennung auslösen. Vor einer unumkehrbaren Handlung kurz klären, was die Figuren konkret tun und welches Risiko sie tatsächlich kennen. Bereits zugängliche Quellen (Auer, Heller, Unterlagen) bleiben erreichbar; Gespräch, Aufschub und weitere Nachforschung sind erlaubt. Keine rückwirkend erfundene Warnung und keine neue magische Diagnose Johannas. Das ist eine Leitlinie für die SL, keine neue Schutzregel.
 
 ### D. Erst einmal gehen, verhandeln oder Hilfe suchen
 
