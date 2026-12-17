@@ -66,7 +66,7 @@ raum-buch-schreib
 
 ### beschreibung
 
-Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt.
+Private, datierte Notizen vom 9. bis 14. Oktober 1898. Spieltag ist Montag, 17. Oktober 1898; die Todesnacht Samstag, 15. Oktober.
 
 ### spielername
 

@@ -6,7 +6,7 @@ Zielsession: Freitag, 18.12.2026. Quelle: lokale Abenteuerdatei rev 98, aktualis
 
 | Bereich | Stand |
 |---|---|
-| Rahmen | Wien 1898; menschlicher Ermittlungsfall mit schrittweise mythologischem Übernatürlichen; drei bis fünf Stunden als bisheriger Plan |
+| Rahmen | Wien 1898, spielintern ab Montag, 17. Oktober 1898 (realer Sitzungstermin Freitag, 18.12.2026); menschlicher Ermittlungsfall mit schrittweise mythologischem Übernatürlichen; drei bis fünf Stunden als bisheriger Plan |
 | Aufhänger | Familie Leitner bittet befreundete Figuren, Johanna zu finden und Emils Tod unvoreingenommen zu untersuchen |
 | Struktur | Drei Startspuren: Buchbinderei, Blumenhandlung, Arzt; spätere Verbindungen zu Rabenau, Kirche, Heller und Falkenried |
 | Umfang | 9 Orte, 23 Räume/Bereiche, 20 NSC, 49 Hinweise, 34 Erkenntnisse, 18 Gegenstände, 4 Notizen, 1 Ereignis, 1 Karte |

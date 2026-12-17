@@ -6,8 +6,8 @@ Stand 17.12.2026, Claude (Issue #15). Spielerfelder (`spielername`, `spielertext
 |---|---|---|---|---|
 | obj-kal-emil | Emils Arbeitskalender | Notiz (hw-l04a) | Inhalt L04a ohne Anführungszeichen | Entwurf, F11 offen |
 | obj-berta | Brief an Emil | Brief (hw-l04b) | Inhalt L04b wörtlich | Entwurf, F11 offen |
-| obj-heft | Emils Notizheft | Einträge (hw-b03) | **leer** | Blockiert: Kalenderdaten fehlen |
-| obj-kal-hanna | Johannas Taschenkalender | Kalendereinträge (hw-k04) | **leer** | Blockiert: Kalenderdaten fehlen |
+| obj-heft | Emils Notizheft | Einträge (hw-b03) | Inhalt B03 mit Kalenderdaten (9.–14. Oktober 1898) | Entwurf, F11 offen |
+| obj-kal-hanna | Johannas Taschenkalender | Kalendereinträge (hw-k04) | Inhalt K04 mit Kalenderdaten (2.–15. Oktober 1898) | Entwurf, F11 offen |
 | obj-alt | Alte Abhandlung aus St. Severin | Vom Gast, der bei den Schlafenden bleibt (hw-s02) | Inhalt S02 wörtlich | Entwurf, F11 offen |
 | | | Von der Träne (hw-s03) | Inhalt S03 inkl. Warnung aus #13 | Entwurf, F11 offen |
 | | | Warnung (hw-s04a) | Inhalt S04a inkl. Tränengrenze | Entwurf, F11 offen |
@@ -16,9 +16,11 @@ Stand 17.12.2026, Claude (Issue #15). Spielerfelder (`spielername`, `spielertext
 | obj-herkunft | Alte Herkunftsnotiz | Notiz (hw-h03) | Beschluss F07 (Issue #17) | Text beschlossen |
 | obj-einladung | (bestand bereits) | Vorderseite, Rückseite | unverändert | unverändert |
 
-## Warum Heft und Taschenkalender leer bleiben
+## Datierung (Issue #19)
 
-B03 und K04 sind mit relativen Zeichen (D−15 bis D−2) datiert. Laut Notiz sind das SL-Arbeitshilfen, die vor dem Handout durch Kalenderdaten ersetzt werden sollen. Konkrete Daten sind eine inhaltliche Entscheidung (AGENTS.md: keine Termine erfinden). Sobald Nico einen Spieltag (oder Wochentage) festlegt, lassen sich beide Texte mechanisch umrechnen und als Spielertext eintragen.
+Seit dem Beschluss vom 17.12.2026 (Spieltag Montag, 17. Oktober 1898) sind B03 und K04 mechanisch umgerechnet und haben Spielertexte. Die relativen D-Zeichen stehen nur noch in internen Notizen. **Hinweis zur Durchsicht:** 2. Oktober (K04, „Vormittags im Geschäft“) und 9. Oktober (B03, „Im Laden sei viel zu tun gewesen“) fallen auf einen Sonntag. Bei B03 kann das zu Johannas Ausflüchten passen; bei K04 ggf. in der F11-Durchsicht entscheiden. Nichts daran geändert.
+
+Einziger verbleibender Blocker für F19: die redaktionelle Durchsicht F11.
 
 ## Prüfung
 

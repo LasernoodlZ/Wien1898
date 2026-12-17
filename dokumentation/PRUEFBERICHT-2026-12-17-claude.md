@@ -26,7 +26,7 @@
 - **F08** Zustelllücke der Grete-Nachricht ohne späteren Kontakt zu Grete oder Eltern. Unverändert offen.
 - **F11** Redaktionelle Durchsicht der späteren Schauplätze. Alle übernommenen Texte tragen weiter „Entwurf zur gemeinsamen Durchsicht“.
 - **F17** Versuchsakte: Entwurf in [entwuerfe/F17-versuchsakte.md](../session/entwuerfe/F17-versuchsakte.md), wartet auf Durchsicht.
-- **F19** Heft (B03) und Taschenkalender (K04) haben noch keinen Spielertext, weil Kalenderdaten fehlen (Entscheidung Nico).
+- **F19** Seit Issue #19 datiert und mit Spielertext; nur F11-Durchsicht offen. Sonntage 2. und 9. Oktober zur Durchsicht vermerkt.
 - **F18, F21** Bibliothekswegweiser und Kutscher bleiben bei Nico/Codex.
 - **F15, F16, F23** Gerätetest, Startzustand und Generalprobe bleiben offen.
 - Versuchsdatum und Versuchstechnik bleiben offen.
@@ -95,3 +95,7 @@ Für den Abend ohne App lesbar: [SPIELLOGIK.md](../session/SPIELLOGIK.md) (verbi
 | notiz-ereignis-mittag | geändert | text |
 | ereignis-grete-mittag | geändert | erinnerung |
 | overview | geändert | verlauf, notizen |
+
+## Nachtrag Issue #19 · Datierung
+
+Spielintern Montag, 17. Oktober 1898 (getrennt vom realen Termin 18.12.2026). Geändert: hw-b03, hw-k04 (Kalenderdaten, Spielertext), hw-r02 (Patientenvermerk 10. Oktober), hw-b04 (Einladung 29. September 1898, inhalt und spielertext), obj-heft, notiz-zeit, overview.aufhaenger, overview.ton (Herbststimmung als Szenengestaltung). Wochentage geprüft: 17.10. Montag, 15.10. Samstag, 16.10. Sonntag, 29.09. Donnerstag. Keine sichtbaren D-Zeichen in Inhalts- oder Spielerfeldern. Reihenfolge Einladung (29.9.) → Taschenkalender ab 2.10. → Reiter 10.10. → Pfarrtermine 11.–13.10. → Tod 15.10. → Zwischentag 16.10. → Spielbeginn 17.10. stimmig. Live-App und Spielerfreigaben unverändert.

@@ -2,7 +2,7 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-17T02:19:32.809Z",
+  "updated": "2026-12-17T11:14:20.309Z",
   "rev": 100,
   "entries": [
     {
@@ -1197,14 +1197,14 @@
       "order": 76,
       "f": {
         "fundort": "raum-buch-schreib",
-        "beschreibung": "Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt.",
+        "beschreibung": "Private, datierte Notizen vom 9. bis 14. Oktober 1898. Spieltag ist Montag, 17. Oktober 1898; die Todesnacht Samstag, 15. Oktober.",
         "spielername": "Emils Notizheft",
         "spielertext": "Ein kleines Heft mit privaten Notizen in Emils Handschrift.",
         "notizen": "Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T02:19:32.809Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "obj-einladung",
@@ -1593,13 +1593,14 @@
         "fundort": "obj-heft",
         "erkenntnis": "er-beobachtung",
         "bedingung": "Moser durch einen glaubwürdigen Familienauftrag oder ein überzeugendes Anliegen zur Einsicht bewegen.",
-        "inhalt": "**D−8**\nHanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.\n\n**D−6**\nNach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.\n\n**D−4**\nHeute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.\n\n**D−3**\nSie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nRelative Datumszeichen vor dem Handout durch Kalenderdaten ersetzen. Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.\n\nAbschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).",
-        "abschnitt": "Einträge"
+        "inhalt": "**9. Oktober 1898**\nHanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.\n\n**11. Oktober 1898**\nNach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.\n\n**13. Oktober 1898**\nHeute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.\n\n**14. Oktober 1898**\nSie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nKalenderdaten eingesetzt (vormals relative Zeichen D−8 bis D−3). Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.\n\nSpielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.",
+        "abschnitt": "Einträge",
+        "spielertext": "**9. Oktober 1898**\nHanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.\n\n**11. Oktober 1898**\nNach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.\n\n**13. Oktober 1898**\nHeute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.\n\n**14. Oktober 1898**\nSie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T02:19:32.809Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "hw-b04",
@@ -1612,14 +1613,14 @@
         "fundort": "obj-einladung",
         "erkenntnis": "er-rabenau",
         "bedingung": "Die privaten Unterlagen im Schreibzimmer einsehen.",
-        "inhalt": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatum liegt zurück. Keine zusätzliche Mahnung und kein unmittelbar bevorstehender Termin, der die Gruppe sofort nach Rabenau drängt.",
+        "inhalt": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag, den 29. September 1898, wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatum liegt zurück. Keine zusätzliche Mahnung und kein unmittelbar bevorstehender Termin, der die Gruppe sofort nach Rabenau drängt.\n\nDatiert auf Donnerstag, 29. September 1898, halb acht Uhr abends (Beschluss Issue #19). Vergangener Termin, liegt vor dem Forschungsangebot und den ersten Veränderungen.",
         "abschnitt": "Vorderseite",
-        "spielertext": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9"
+        "spielertext": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag, den 29. September 1898, wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9"
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:44:00.462Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "hw-b05",
@@ -1724,13 +1725,14 @@
         "fundort": "obj-kal-hanna",
         "erkenntnis": "er-kirche",
         "bedingung": "Mit Berta oder Kern die begründete Suche besprechen und Zugang zu Hannas persönlichem Fach erhalten.",
-        "inhalt": "**D−15:** Vormittags im Geschäft. Nachmittags übernimmt Berta.\n**D−13:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.\n**D−11:** Entwürfe für kleinen eigenen Stand weiterrechnen.\n**D−9:** Lieferung annehmen. Rosa hilft beim Austragen.\n**D−7:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.\n**D−6:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.\n**D−5:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.\n**D−4:** Konrad Auer – abgesagt.\n**D−3:** Im Geschäft. Bestellung vorbereiten.\n**D−2:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.\n\nAbschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).",
-        "abschnitt": "Kalendereinträge"
+        "inhalt": "**2. Oktober 1898:** Vormittags im Geschäft. Nachmittags übernimmt Berta.\n**4. Oktober 1898:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.\n**6. Oktober 1898:** Entwürfe für kleinen eigenen Stand weiterrechnen.\n**8. Oktober 1898:** Lieferung annehmen. Rosa hilft beim Austragen.\n**10. Oktober 1898:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.\n**11. Oktober 1898:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.\n**12. Oktober 1898:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.\n**13. Oktober 1898:** Konrad Auer – abgesagt.\n**14. Oktober 1898:** Im Geschäft. Bestellung vorbereiten.\n**15. Oktober 1898:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.\n\nSpielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.",
+        "abschnitt": "Kalendereinträge",
+        "spielertext": "**2. Oktober 1898:** Vormittags im Geschäft. Nachmittags übernimmt Berta.\n**4. Oktober 1898:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.\n**6. Oktober 1898:** Entwürfe für kleinen eigenen Stand weiterrechnen.\n**8. Oktober 1898:** Lieferung annehmen. Rosa hilft beim Austragen.\n**10. Oktober 1898:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.\n**11. Oktober 1898:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.\n**12. Oktober 1898:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.\n**13. Oktober 1898:** Konrad Auer – abgesagt.\n**14. Oktober 1898:** Im Geschäft. Bestellung vorbereiten.\n**15. Oktober 1898:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T02:19:32.809Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "hw-k05",
@@ -1779,12 +1781,12 @@
         "fundort": "obj-akte",
         "erkenntnis": "er-veraenderung",
         "bedingung": "Reiter entscheidet nach überzeugender Begründung, was er berichten oder zeigen kann. Keine frei zugängliche Akte.",
-        "inhalt": "**Patientenvermerk – Johanna Leitner, D−7**\n\nZunehmende Ermüdung und nachlassender Antrieb. Vertraute Tätigkeiten werden als anstrengender empfunden. Im Gespräch aufmerksam und geordnet. Äußert selbst Sorge über die Veränderung ihres Befindens. Ursache bislang ungeklärt.\n\n**Mögliche mündliche Ergänzung:** „Sie wusste, dass sich etwas verändert hatte, und konnte es beschreiben. Sie kam nicht, weil andere sie geschickt hatten. Sie wollte selbst eine Erklärung.“",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge."
+        "inhalt": "**Patientenvermerk – Johanna Leitner, 10. Oktober 1898**\n\nZunehmende Ermüdung und nachlassender Antrieb. Vertraute Tätigkeiten werden als anstrengender empfunden. Im Gespräch aufmerksam und geordnet. Äußert selbst Sorge über die Veränderung ihres Befindens. Ursache bislang ungeklärt.\n\n**Mögliche mündliche Ergänzung:** „Sie wusste, dass sich etwas verändert hatte, und konnte es beschreiben. Sie kam nicht, weil andere sie geschickt hatten. Sie wollte selbst eine Erklärung.“",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge. Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "hw-a01",
@@ -2394,11 +2396,11 @@
       "parent": null,
       "order": 142,
       "f": {
-        "text": "D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Lindenhain. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nD abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
+        "text": "Spielinterner Beginn: Montagmorgen, 17. Oktober 1898, Wien (Beschluss 17.12.2026, Issue #19). Nicht mit dem realen Sitzungstermin Freitag, 18.12.2026 verwechseln. Rabenau-Abendgesellschaft laut Einladung: Donnerstag, 29. September 1898, halb acht Uhr. Kein Versuchsdatum festgelegt.\n\nD−2 · Samstag, 15. Oktober 1898, abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1 · Sonntag, 16. Oktober 1898: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD · Montag, 17. Oktober 1898, morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Lindenhain. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nD abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "notiz-wesen",
@@ -2759,9 +2761,9 @@
   "overview": {
     "regelwerk": "How to be a Hero (favorisiert; Vorbereitung regelneutral)",
     "gruppe": "3–5 Personen; derzeit 5. Anfänger, erste Sitzung 3–5 Stunden.",
-    "ton": "Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik.",
+    "ton": "Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik. Herbststimmung als Szenengestaltung: kühler, feuchter Oktobermorgen, gefallenes Laub auf dem Pflaster, gedämpftes Licht, Regenflecken auf Mänteln. Keine Behauptung über das historische Wetter und ohne Auswirkung auf Mechaniken.",
     "zeitabschnitte": "morgens, vormittags, mittags, nachmittags, abends, nachts",
-    "aufhaenger": "Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben; ein voller Zwischentag liegt hinter der Familie.",
+    "aufhaenger": "Montagmorgen, 17. Oktober 1898: Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben (Samstag, 15. Oktober); ein voller Zwischentag liegt hinter der Familie.",
     "wahrheit": "Emil beobachtete seine veränderte Schwester, erkannte in der Konfrontation den Schleierträger und wollte die Bindung kappen. Unter dessen Einfluss schlug Johanna mit übermenschlicher Kraft zu und tötete ihn. Sie floh aus Panik. Das neutrale Wesen will überleben. Emil hatte aufgrund seiner Spielverluste ein bezahltes Forschungsangebot von Prof. Dr. von Falkenried für beide angenommen. Sie wählte die Geschwister wegen ihrer engen Beziehung. Johanna nahm die Zuwendung freiwillig an, ohne die Folgen zu kennen. Falkenried bemerkte die fortbestehende Bindung, verschwieg sie, verharmloste die Folgen als Erschöpfung und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchungen. Versuchsdatum, Anordnung und technische Einzelheiten bleiben offen.",
     "verlauf": "Start im Elternhaus → drei offene Spuren: Buchbinderei, Blumenhandlung, Reiter. Buchbinderei ermöglicht später Rabenau; Blumenhandlung öffnet St. Severin. Kirche führt unabhängig zu Heller und Falkenried und enthält altes Fangexemplar und Warnungen. Johanna fährt erst mittags ins Umland; späterer Reisehinweis und Eltern verknüpfen das Dorf mit dem Großelternhaus. Finale dort nach Ermittlungsfortschritt; Reihenfolge flexibel.\n\nAb der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. In der App als Ereignis [[Gretes Nachricht]] umgesetzt: Es erinnert die SL ab Mittag, übermittelt den Figuren aber kein Wissen automatisch.",
     "enden": "1. Freiwillige beidseitige geschützte Trennung: Wesen kehrt durch Loslassen selbst heim, Johanna bleibt unversehrt. Tragik um Emil bleibt.\n2. Gefangennahme: altes Nachtgeflecht = mobiles Gefängnis; Falkenrieds modifiziertes Exemplar = Transfer in ihre Infrastruktur. Mit Träne sicher, ohne sie dauerhafter Seelenschaden: Johanna lebt lange, tief deprimiert und verändert bei erhaltenem Lebenswillen.\n3. Tötung des gebundenen Wesens: vollständiger Energierückfluss, Johanna stirbt in einer Lichtexplosion. Die Träne schützt ausdrücklich nicht vor dieser Tötungsfolge.\nAndere Lösungswege und Zwischenenden entscheidet Nico situativ.",

@@ -274,29 +274,43 @@ Moser durch einen glaubwürdigen Familienauftrag oder ein überzeugendes Anliege
 
 ### inhalt
 
-**D−8**
+**9. Oktober 1898**
 Hanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.
 
-**D−6**
+**11. Oktober 1898**
 Nach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.
 
-**D−4**
+**13. Oktober 1898**
 Heute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.
 
-**D−3**
+**14. Oktober 1898**
 Sie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.
 
 ### notizen
 
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
 
-Relative Datumszeichen vor dem Handout durch Kalenderdaten ersetzen. Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.
+Kalenderdaten eingesetzt (vormals relative Zeichen D−8 bis D−3). Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.
 
-Abschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).
+Spielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.
 
 ### abschnitt
 
 Einträge
+
+### spielertext
+
+**9. Oktober 1898**
+Hanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.
+
+**11. Oktober 1898**
+Nach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.
+
+**13. Oktober 1898**
+Heute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.
+
+**14. Oktober 1898**
+Sie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.
 
 <a id="hw-b04"></a>
 
@@ -324,7 +338,7 @@ Die privaten Unterlagen im Schreibzimmer einsehen.
 
 Lieber Herr Leitner,
 
-ich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
+ich würde mich freuen, Sie am Donnerstag, den 29. September 1898, wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
 
 Mit verbindlichen Grüßen
 Theodor Rabenau
@@ -336,6 +350,8 @@ Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Ha
 
 Datum liegt zurück. Keine zusätzliche Mahnung und kein unmittelbar bevorstehender Termin, der die Gruppe sofort nach Rabenau drängt.
 
+Datiert auf Donnerstag, 29. September 1898, halb acht Uhr abends (Beschluss Issue #19). Vergangener Termin, liegt vor dem Forschungsangebot und den ersten Veränderungen.
+
 ### abschnitt
 
 Vorderseite
@@ -344,7 +360,7 @@ Vorderseite
 
 Lieber Herr Leitner,
 
-ich würde mich freuen, Sie am Donnerstag wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
+ich würde mich freuen, Sie am Donnerstag, den 29. September 1898, wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.
 
 Mit verbindlichen Grüßen
 Theodor Rabenau
@@ -536,16 +552,16 @@ Mit Berta oder Kern die begründete Suche besprechen und Zugang zu Hannas persö
 
 ### inhalt
 
-**D−15:** Vormittags im Geschäft. Nachmittags übernimmt Berta.
-**D−13:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.
-**D−11:** Entwürfe für kleinen eigenen Stand weiterrechnen.
-**D−9:** Lieferung annehmen. Rosa hilft beim Austragen.
-**D−7:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.
-**D−6:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.
-**D−5:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.
-**D−4:** Konrad Auer – abgesagt.
-**D−3:** Im Geschäft. Bestellung vorbereiten.
-**D−2:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.
+**2. Oktober 1898:** Vormittags im Geschäft. Nachmittags übernimmt Berta.
+**4. Oktober 1898:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.
+**6. Oktober 1898:** Entwürfe für kleinen eigenen Stand weiterrechnen.
+**8. Oktober 1898:** Lieferung annehmen. Rosa hilft beim Austragen.
+**10. Oktober 1898:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.
+**11. Oktober 1898:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.
+**12. Oktober 1898:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.
+**13. Oktober 1898:** Konrad Auer – abgesagt.
+**14. Oktober 1898:** Im Geschäft. Bestellung vorbereiten.
+**15. Oktober 1898:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.
 
 ### notizen
 
@@ -553,11 +569,24 @@ Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Ha
 
 Datumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.
 
-Abschnittstitel am 17.12.2026 vorbereitet (Issue #15). Spielertext bewusst noch leer: Relative Datumszeichen (D−…) sind SL-Arbeitshilfe; Kalenderdaten fehlen noch (Entscheidung Nico).
+Spielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.
 
 ### abschnitt
 
 Kalendereinträge
+
+### spielertext
+
+**2. Oktober 1898:** Vormittags im Geschäft. Nachmittags übernimmt Berta.
+**4. Oktober 1898:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.
+**6. Oktober 1898:** Entwürfe für kleinen eigenen Stand weiterrechnen.
+**8. Oktober 1898:** Lieferung annehmen. Rosa hilft beim Austragen.
+**10. Oktober 1898:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.
+**11. Oktober 1898:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.
+**12. Oktober 1898:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.
+**13. Oktober 1898:** Konrad Auer – abgesagt.
+**14. Oktober 1898:** Im Geschäft. Bestellung vorbereiten.
+**15. Oktober 1898:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.
 
 <a id="hw-k05"></a>
 
@@ -643,7 +672,7 @@ Reiter entscheidet nach überzeugender Begründung, was er berichten oder zeigen
 
 ### inhalt
 
-**Patientenvermerk – Johanna Leitner, D−7**
+**Patientenvermerk – Johanna Leitner, 10. Oktober 1898**
 
 Zunehmende Ermüdung und nachlassender Antrieb. Vertraute Tätigkeiten werden als anstrengender empfunden. Im Gespräch aufmerksam und geordnet. Äußert selbst Sorge über die Veränderung ihres Befindens. Ursache bislang ungeklärt.
 
@@ -651,7 +680,7 @@ Zunehmende Ermüdung und nachlassender Antrieb. Vertraute Tätigkeiten werden al
 
 ### notizen
 
-Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge. Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.
 
 <a id="hw-a01"></a>
 

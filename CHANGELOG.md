@@ -1,5 +1,10 @@
 # Änderungen
 
+## 17.12.2026 · Spieltag 17. Oktober 1898 (Issue #19)
+
+- B03 und K04 mit Kalenderdaten (2.–15. Oktober 1898) und fertigen Spielertexten; R02 auf 10. Oktober datiert; Einladung B04 auf Donnerstag, 29. September 1898.
+- Zeitstrahl, Aufhänger und Ton mit Datumsankern bzw. Herbststimmung; ENTSCHEIDUNGEN, PROJEKTSTAND, F19-Übersicht und Prüfbericht nachgetragen. Kein Versuchsdatum. Nur Repository.
+
 ## 17.12.2026 · Prüfbericht und Übernahmepaket (Issue #16)
 
 - dokumentation/PRUEFBERICHT-2026-12-17-claude.md: Prüfungen, offene Inhalte, Übernahmeanleitung, Änderungsliste nach ID. Kein App-Eingriff, kein Gerätetest.
