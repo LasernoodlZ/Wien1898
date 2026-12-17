@@ -14,13 +14,13 @@ Stand 17.12.2026. Kategorien: **vorhanden** = in aktuellen Daten; **dokumentiert
 - Gretes Nachricht ist ein zweiter Übermittlungsweg desselben Hinweises, keine zusätzliche unabhängige Quelle. App-Erinnerung übermittelt kein Wissen automatisch.
 - Manuelle Kartenpositionen; Sichtbarkeit an Bekanntheit gekoppelt. Inventar und Handout-Abschnitte separat.
 
-## K01 · Falkenrieds Kenntnisstand: dokumentiert, aber nicht konsistent in App
+## K01 · Falkenrieds Kenntnisstand: in Repository abgeglichen, App-Übernahme offen
 
 **Quelle A:** app/docs/auftraege/wien-fall-2026-12-16.md nennt Nicos Entscheidung vom 16.12.2026: Bindung bemerkt, verschwiegen, als Erschöpfung verharmlost, zur Beobachtung entlassen, weitere Untersuchung. Die Dokumentation behauptet entsprechende Änderungen an F06, Gegenstand, NSC, Redaktion und Überblick.
 
-**Quelle B:** kampagne/wien-1898.json rev 98 enthält weiterhin den alten offenen Kenntnisstand in F06, nsc-prof und Übersicht.
+**Quelle B bei Bestandsaufnahme:** kampagne/wien-1898.json rev 98 enthielt den alten offenen Kenntnisstand in F06, nsc-prof und Übersicht.
 
-**Folge:** Kein pauschales „alles offen“ und kein ungeprüftes „bereits übernommen“. F04 gleicht Beschluss und Inhalte ab; F17 formuliert das Handout. Datum, Versuchsanordnung und technische Einzelheiten sind auch laut Änderungsnotiz offen.
+**Abgleich am 17.12.:** Der bereits dokumentierte Beschluss wurde gezielt in der Repository-Inhaltsquelle wiederhergestellt: F06 als interne Auswertung, Gegenstand, beide NSC, Redaktion und Überblick. Es wurde keine neue Versuchstechnik festgelegt. F17 bleibt für den endgültigen Handout-Wortlaut offen. Die laufende App wurde nicht geändert; die historische Behauptung einer früheren App-Übernahme wird nicht bestätigt.
 
 ## K02 · Veraltete Technikstatussätze im Abenteuer
 
@@ -32,11 +32,9 @@ Stand 17.12.2026. Kategorien: **vorhanden** = in aktuellen Daten; **dokumentiert
 |---|---|
 | Gruppe, Sprache, Terminrahmen, abgeschlossen oder Auftakt | F01 |
 | Charaktere und Regeln | F02, F03 |
-| Schutzwirkung bei vollständiger Todesentladung | F05 |
 | Zweiter zugänglicher Heimkehrtext | F07 |
 | Zustellung ohne vorherigen Kontakt / unbekannter Gruppenort | F08 |
 | Dorf, Reisezeit, Adressen, Datum, Geld | F09 |
-| Eingreifen der Professorin und Wissensweg | F13 |
 | Weitere individuelle Bestätigung der importierten Entwürfe | F11 |
 
 ## Später offen
@@ -46,3 +44,17 @@ Exakte kosmische Ursache, Falkenrieds familiäre Schutzform, langfristige Versch
 ## Beschlüsse ab jetzt protokollieren
 
 Je Beschluss: Datum · Thema · Entscheidung im Wortlaut oder präziser Zusammenfassung · Ursprung · betroffene IDs · Übernahme in Repository · Übernahme in App · Prüfung. Eine Entscheidung und ihre technische Übernahme sind zwei getrennte Zustände.
+
+## Beschlüsse vom 17.12.2026 · Träne und Obhut
+
+**Ursprung:** Nicos ausdrückliche Bestätigung in diesem Chat.
+
+1. Die Träne schützt Johanna nicht, wenn das noch an sie gebundene Wesen getötet wird. Johannas Tod durch Energierückfluss gilt auch bei korrekt bereitgelegter Träne. Keine zusätzliche Verbrauchs- oder Kapazitätsregel.
+2. Falkenried kennt den Aufenthaltsort nur nach Mitteilung durch die Gruppe. Ohne diese Mitteilung kennt sie den Ort nicht. Es wird kein alternativer Informationsweg erfunden.
+3. Nach Mitteilung kann Falkenried anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Anreise und konkrete Reaktionen sind situationsabhängig; keine automatische Entführung oder Pflichtkampfszene.
+
+**Repository:** Regeln in obj-traene, Grenze in hw-s04a, Ortswissen in nsc-prof, ort-land und notiz-zeit sowie Tötungsfolge im Überblick ergänzt. Lesefassungen aktualisiert.
+
+**App:** Noch nicht übernommen.
+
+**Leitungshilfen:** [SPIELLOGIK](../session/SPIELLOGIK.md), [FINALE](../session/FINALE.md), [HINWEISWEGE](../session/HINWEISWEGE.md). Wortlautvorschläge und zusätzliche Fundplatzierung bleiben als solche gekennzeichnet.

@@ -144,6 +144,8 @@ Hilfe finden; Angst vor den Folgen von Emils Tod.
 
 Tötete Emil unter Einfluss der bestehenden Bindung. Noch weitgehend klar, aber verändert. Hoher fiktionaler Lebenswillenvorrat; keine rasche natürliche Erschöpfungsfrist.
 
+Laut dokumentiertem Beschluss vom 16.12.2026 nahm sie die Zuwendung freiwillig an, ohne die Folgen zu kennen. Falkenried sprach ihr gegenüber nur von Erschöpfung und verschwieg die fortbestehende Bindung.
+
 ### status
 
 verschwunden
@@ -699,7 +701,7 @@ Die Gruppe beobachten, Daten und Kontrolle gewinnen.
 
 ### geheimnis
 
-Clara ist ihr privater Vorname. Forschung aus Fürsorge begonnen, später gegenseitige parasitäre Symbiose mit einem anderen Schleierträger. Kenntnis des Fortbestands von Johannas Bindung beim Versuch noch offen.
+Clara ist ihr privater Vorname. Forschung aus Fürsorge begonnen, später gegenseitige parasitäre Symbiose mit einem anderen Schleierträger. Sie bemerkte die fortbestehende Bindung bei Johanna, verschwieg sie, verharmloste die Folgen als Erschöpfung und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchung. Sie gesteht das im Gespräch nicht freiwillig ein. Versuchsdatum, Anordnung und technische Einzelheiten bleiben offen.
 
 ### status
 
@@ -726,6 +728,12 @@ Bedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworte
 [[F02 · Ihr Preis ist Johannas Aufenthaltsort]]
 Bedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.
 „Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“
+
+### notizen
+
+
+
+Beschluss vom 17.12.2026: Johannas konkreter Aufenthaltsort ist Falkenried nur bekannt, wenn die Gruppe ihn ihr mitgeteilt hat. Ohne Mitteilung kennt sie ihn nicht und erscheint nicht automatisch am Großelternhaus. Nach Mitteilung kann sie anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Plausible Anreise beachten. Weder App-Karte noch Spielerfreigabe noch Gretes Nachricht an die Gruppe sind eine Mitteilung an sie.
 
 <a id="nsc-ida"></a>
 

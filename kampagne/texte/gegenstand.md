@@ -227,6 +227,8 @@ Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wi
 
 Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.
 
+Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt.
+
 <a id="obj-nacht-bib"></a>
 
 ## Nachtgeflecht aus der Bibliothek
@@ -357,7 +359,7 @@ raum-falkenried-labor
 
 ### beschreibung
 
-Noch nicht abschließend formulierter Entwurf. Ob Falkenried die fortbestehende Bindung bewusst zuließ, ist offen.
+Private Aufzeichnungen zum Geschwisterversuch. Inhaltlicher Kenntnisstand nach dem dokumentierten Beschluss vom 16.12.2026 geklärt: Falkenried bemerkte die fortbestehende Bindung, verschwieg sie und entließ die Geschwister zur Beobachtung. Belege siehe [[F06 · Versuchsunterlagen zu den Geschwistern]]. Datum, Versuchsanordnung, technische Einzelheiten und endgültiger Handout-Wortlaut bleiben offen.
 
 <a id="obj-brief-clara"></a>
 

@@ -2,8 +2,8 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-16T23:26:30.753Z",
-  "rev": 98,
+  "updated": "2026-12-17T00:46:31.883Z",
+  "rev": 99,
   "entries": [
     {
       "id": "ort-leitner",
@@ -430,12 +430,12 @@
         "kurz": "Johannas später Rückzugsort und bevorzugter Finalschauplatz.",
         "beschreibung": "Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.\n\nJohanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorfname und Fahrzeit bleiben offen.",
         "notizen": "Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.\n\nAnkunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.",
-        "tageszeiten": "morgens: Johanna ist noch nicht hier.\nmittags: Arbeitsentwurf: Sie bricht nach ihren gescheiterten Kontaktversuchen mit einer Kutsche auf.\nnachmittags: Arbeitsentwurf: Johanna erreicht das Haus.\nabends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Verlauf und Eingreifen der Professorin noch offen.",
+        "tageszeiten": "morgens: Johanna ist noch nicht hier.\nmittags: Arbeitsentwurf: Sie bricht nach ihren gescheiterten Kontaktversuchen mit einer Kutsche auf.\nnachmittags: Arbeitsentwurf: Johanna erreicht das Haus.\nabends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Falkenried kann nur eingreifen, wenn die Gruppe ihr Johannas tatsächlichen Aufenthaltsort mitgeteilt hat; dann ist ihr Angebot möglich, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Ohne Mitteilung kennt sie den Ort nicht.",
         "vorlesen": "Etwas abseits des Dorfes steht ein kleines Haus mit verputzten Wänden und hölzernen Fensterläden. Ein niedriger Zaun umgibt den Garten; hinter dem Haus wachsen alte Obstbäume. Der schmale Weg endet an einer schlichten Haustür. Von hier aus könnt ihr nicht erkennen, ob jemand im Inneren ist."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T12:31:02.050Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "raum-land-stube",
@@ -518,7 +518,7 @@
         "ort": "raum-land-stube",
         "rolle": "20, Blumenverkäuferin; vermisste Schwester",
         "will": "Hilfe finden; Angst vor den Folgen von Emils Tod.",
-        "geheimnis": "Tötete Emil unter Einfluss der bestehenden Bindung. Noch weitgehend klar, aber verändert. Hoher fiktionaler Lebenswillenvorrat; keine rasche natürliche Erschöpfungsfrist.",
+        "geheimnis": "Tötete Emil unter Einfluss der bestehenden Bindung. Noch weitgehend klar, aber verändert. Hoher fiktionaler Lebenswillenvorrat; keine rasche natürliche Erschöpfungsfrist.\n\nLaut dokumentiertem Beschluss vom 16.12.2026 nahm sie die Zuwendung freiwillig an, ohne die Folgen zu kennen. Falkenried sprach ihr gegenüber nur von Erschöpfung und verschwieg die fortbestehende Bindung.",
         "status": "verschwunden",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
@@ -526,9 +526,9 @@
         "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
         "weiss": "[[G03 · Johanna erinnert sich an den Schlag]]\nBedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen.\n„Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“\n\n[[G04 · Das Wesen will bleiben und überleben]]\nBedingung: Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.\nJohanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“\n\n[[G05 · Loslassen statt Vernichtung]]\nBedingung: Über Johanna Verständnis, Sicherheit und eine freiwillige Alternative vermitteln.\nMögliche Annäherung im Gespräch, kein festes Kennwort: „Du musst nicht sterben. Aber du kannst nicht bei ihr bleiben, ohne ihr weiter zu nehmen. Wir wollen, dass ihr beide leben könnt.“\n\nJohanna muss selbst loslassen wollen. Über sie muss auch das Wesen eine Rückkehr als Überleben verstehen und freiwillig zustimmen."
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "nsc-moser",
@@ -774,16 +774,17 @@
         "ort": "raum-falkenried-empfang",
         "rolle": "Forscherin, erste übergreifende Antagonistin",
         "will": "Die Gruppe beobachten, Daten und Kontrolle gewinnen.",
-        "geheimnis": "Clara ist ihr privater Vorname. Forschung aus Fürsorge begonnen, später gegenseitige parasitäre Symbiose mit einem anderen Schleierträger. Kenntnis des Fortbestands von Johannas Bindung beim Versuch noch offen.",
+        "geheimnis": "Clara ist ihr privater Vorname. Forschung aus Fürsorge begonnen, später gegenseitige parasitäre Symbiose mit einem anderen Schleierträger. Sie bemerkte die fortbestehende Bindung bei Johanna, verschwieg sie, verharmloste die Folgen als Erschöpfung und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchung. Sie gesteht das im Gespräch nicht freiwillig ein. Versuchsdatum, Anordnung und technische Einzelheiten bleiben offen.",
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
         "aliase": "Clara, Clara von Falkenried",
-        "weiss": "[[F01 · Die vorsichtige Expertin]]\nBedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworten.\n„Ich wäre vorsichtig, aus diesen Berichten bereits eine Erklärung abzuleiten. Doch es gibt ältere Beschreibungen von Erscheinungen, die nur einzelne Menschen wahrnehmen. Wenn Ihre Beobachtungen zutreffen, wäre es unklug, die Verbindung gewaltsam zu lösen.“\n\n[[F02 · Ihr Preis ist Johannas Aufenthaltsort]]\nBedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.\n„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“"
+        "weiss": "[[F01 · Die vorsichtige Expertin]]\nBedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworten.\n„Ich wäre vorsichtig, aus diesen Berichten bereits eine Erklärung abzuleiten. Doch es gibt ältere Beschreibungen von Erscheinungen, die nur einzelne Menschen wahrnehmen. Wenn Ihre Beobachtungen zutreffen, wäre es unklug, die Verbindung gewaltsam zu lösen.“\n\n[[F02 · Ihr Preis ist Johannas Aufenthaltsort]]\nBedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.\n„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“",
+        "notizen": "\n\nBeschluss vom 17.12.2026: Johannas konkreter Aufenthaltsort ist Falkenried nur bekannt, wenn die Gruppe ihn ihr mitgeteilt hat. Ohne Mitteilung kennt sie ihn nicht und erscheint nicht automatisch am Großelternhaus. Nach Mitteilung kann sie anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Plausible Anreise beachten. Weder App-Karte noch Spielerfreigabe noch Gretes Nachricht an die Gruppe sind eine Mitteilung an sie."
       },
-      "v": 3,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "nsc-ida",
@@ -1323,11 +1324,11 @@
       "f": {
         "fundort": "raum-heller",
         "beschreibung": "Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.",
-        "regeln": "Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt."
+        "regeln": "Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.\n\nBeschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "obj-nacht-bib",
@@ -1383,11 +1384,11 @@
       "order": 89,
       "f": {
         "fundort": "raum-falkenried-labor",
-        "beschreibung": "Noch nicht abschließend formulierter Entwurf. Ob Falkenried die fortbestehende Bindung bewusst zuließ, ist offen."
+        "beschreibung": "Private Aufzeichnungen zum Geschwisterversuch. Inhaltlicher Kenntnisstand nach dem dokumentierten Beschluss vom 16.12.2026 geklärt: Falkenried bemerkte die fortbestehende Bindung, verschwieg sie und entließ die Geschwister zur Beobachtung. Belege siehe [[F06 · Versuchsunterlagen zu den Geschwistern]]. Datum, Versuchsanordnung, technische Einzelheiten und endgültiger Handout-Wortlaut bleiben offen."
       },
-      "v": 3,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "obj-brief-clara",
@@ -1901,11 +1902,11 @@
         "erkenntnis": "er-tod",
         "bedingung": "Die Warnung in der alten Abhandlung lesen.",
         "inhalt": "Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt."
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBeschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze muss in der endgültigen Spielerfassung ausdrücklich erkennbar sein; Formulierungsvorschläge stehen in session/HINWEISWEGE.md des Repositorys."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "hw-s04b",
@@ -2152,12 +2153,12 @@
         "fundort": "obj-versuch",
         "erkenntnis": "er-angebot",
         "bedingung": "Die einschlägigen privaten Forschungsaufzeichnungen entdecken.",
-        "inhalt": "**Ausformulierter Teil – Vorschlag**\n\nLeitner, Emil und Johanna. Auffallend enge und beständige Geschwisterbeziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen.\n\n**Noch offen:** genaue Versuchsanordnung, Verlauf und ob die fortbestehende Bindung bemerkt oder bewusst zugelassen wurde.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nKein fertiges Handout über Falkenrieds damaligen Kenntnisstand. Die frühere mögliche Formulierung einer bewusst fortgesetzten Bindung wird bis zur Entscheidung nicht als Tatsache importiert."
+        "inhalt": "**Ausformulierter Teil – Vorschlag**\n\nLeitner, Emil und Johanna. Auffallend enge und beständige Geschwisterbeziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen.\n\n**SL-Auswertung der privaten Unterlagen – inhaltlich entschieden, noch kein fertiger Handout-Wortlaut**\n\n- Johanna nahm die Zuwendung freiwillig an, ohne ihre Folgen zu kennen.\n- Falkenried bemerkte die fortbestehende Bindung.\n- Sie verschwieg diesen Befund gegenüber den Geschwistern.\n- Sie stellte die Folgen als Erschöpfung dar.\n- Sie entließ die Geschwister zur Beobachtung und wollte weitere Untersuchungen vornehmen.\n\n**Weiterhin offen:** Versuchsdatum, genaue Anordnung und technische Einzelheiten.\n\nDie private Aktenquelle muss tatsächlich entdeckt werden; kein freiwilliges Geständnis im Gespräch.",
+        "notizen": "Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert."
       },
-      "v": 3,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "hw-f07",
@@ -2310,11 +2311,11 @@
       "parent": null,
       "order": 141,
       "f": {
-        "text": "Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der App einzeln besprechen. Übernahme ist keine pauschale Kanonbestätigung.\n\nSchauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.\n\nSchauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06 Kenntnis des Fortbestands der Bindung offen. F09 Karte noch nicht textfertig.\n\nL05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.\n\nJohanna und ihr Wesen sind vor dem Nachmittag NICHT im Großelternhaus. Ihre Standardzuordnung bezeichnet den Finalort; Zeitplan lesen. G02 ist ein optionaler Ermittlungsansatz außerhalb des Hauses, kein dort wartender Kutscher.\n\nNicht jeder Hinweis ist unabhängig: z.B. B04/B05 dieselbe Einladung und mehrere S-Hinweise dieselbe Überlieferung. Warnungen des Drei-Hinweise-Checks dürfen bestehen bleiben, bis das Netz gemeinsam vervollständigt ist.\n\nLogikprüfung: Zu weit reichende Erkenntnisverknüpfungen getrennt. Fangwissen verrät keinen geheimen Transfer mehr; Karte ist nur ein Wegweiser; Etikett erklärt keine Magie. Vorhandene Ortsverbindungen als App-Verweise ergänzt. Keine zusätzlichen unabhängigen Spuren erfunden. Kritische Engpässe siehe Logikpruefung.md."
+        "text": "Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der App einzeln besprechen. Übernahme ist keine pauschale Kanonbestätigung.\n\nSchauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.\n\nSchauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. F09 Karte noch nicht textfertig.\n\nL05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.\n\nJohanna und ihr Wesen sind vor dem Nachmittag NICHT im Großelternhaus. Ihre Standardzuordnung bezeichnet den Finalort; Zeitplan lesen. G02 ist ein optionaler Ermittlungsansatz außerhalb des Hauses, kein dort wartender Kutscher.\n\nNicht jeder Hinweis ist unabhängig: z.B. B04/B05 dieselbe Einladung und mehrere S-Hinweise dieselbe Überlieferung. Warnungen des Drei-Hinweise-Checks dürfen bestehen bleiben, bis das Netz gemeinsam vervollständigt ist.\n\nLogikprüfung: Zu weit reichende Erkenntnisverknüpfungen getrennt. Fangwissen verrät keinen geheimen Transfer mehr; Karte ist nur ein Wegweiser; Etikett erklärt keine Magie. Vorhandene Ortsverbindungen als App-Verweise ergänzt. Keine zusätzlichen unabhängigen Spuren erfunden. Kritische Engpässe siehe Logikpruefung.md."
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "notiz-zeit",
@@ -2323,11 +2324,11 @@
       "parent": null,
       "order": 142,
       "f": {
-        "text": "D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortschaft]. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nD abends: bevorzugtes Finale dort. Falkenrieds etwaiges späteres Eingreifen noch konkretisieren; sie kennt Johannas Aufenthaltsort nicht automatisch.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
+        "text": "D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortschaft]. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nD abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:46:31.883Z"
     },
     {
       "id": "notiz-wesen",
@@ -2691,9 +2692,9 @@
     "ton": "Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik.",
     "zeitabschnitte": "morgens, vormittags, mittags, nachmittags, abends, nachts",
     "aufhaenger": "Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben; ein voller Zwischentag liegt hinter der Familie.",
-    "wahrheit": "Emil beobachtete seine veränderte Schwester, erkannte in der Konfrontation den Schleierträger und wollte die Bindung kappen. Unter dessen Einfluss schlug Johanna mit übermenschlicher Kraft zu und tötete ihn. Sie floh aus Panik. Das neutrale Wesen will überleben. Emil hatte aufgrund seiner Spielverluste ein bezahltes Forschungsangebot von Prof. Dr. von Falkenried für beide angenommen. Sie wählte die Geschwister wegen ihrer engen Beziehung. Konkreter Versuch und damaliger Kenntnisstand noch offen.",
+    "wahrheit": "Emil beobachtete seine veränderte Schwester, erkannte in der Konfrontation den Schleierträger und wollte die Bindung kappen. Unter dessen Einfluss schlug Johanna mit übermenschlicher Kraft zu und tötete ihn. Sie floh aus Panik. Das neutrale Wesen will überleben. Emil hatte aufgrund seiner Spielverluste ein bezahltes Forschungsangebot von Prof. Dr. von Falkenried für beide angenommen. Sie wählte die Geschwister wegen ihrer engen Beziehung. Johanna nahm die Zuwendung freiwillig an, ohne die Folgen zu kennen. Falkenried bemerkte die fortbestehende Bindung, verschwieg sie, verharmloste die Folgen als Erschöpfung und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchungen. Versuchsdatum, Anordnung und technische Einzelheiten bleiben offen.",
     "verlauf": "Start im Elternhaus → drei offene Spuren: Buchbinderei, Blumenhandlung, Reiter. Buchbinderei ermöglicht später Rabenau; Blumenhandlung öffnet St. Severin. Kirche führt unabhängig zu Heller und Falkenried und enthält altes Fangexemplar und Warnungen. Johanna fährt erst mittags ins Umland; späterer Reisehinweis und Eltern verknüpfen das Dorf mit dem Großelternhaus. Finale dort nach Ermittlungsfortschritt; Reihenfolge flexibel.\n\nAb der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. Aufpoppen in der App noch umzusetzen; bis dahin manuell anhand dieser Notiz.",
-    "enden": "1. Freiwillige beidseitige geschützte Trennung: Wesen kehrt durch Loslassen selbst heim, Johanna bleibt unversehrt. Tragik um Emil bleibt.\n2. Gefangennahme: altes Nachtgeflecht = mobiles Gefängnis; Falkenrieds modifiziertes Exemplar = Transfer in ihre Infrastruktur. Mit Träne sicher, ohne sie dauerhafter Seelenschaden: Johanna lebt lange, tief deprimiert und verändert bei erhaltenem Lebenswillen.\n3. Tötung des gebundenen Wesens: vollständiger Energierückfluss, Johanna stirbt in einer Lichtexplosion.\nAndere Lösungswege und Zwischenenden entscheidet Nico situativ.",
+    "enden": "1. Freiwillige beidseitige geschützte Trennung: Wesen kehrt durch Loslassen selbst heim, Johanna bleibt unversehrt. Tragik um Emil bleibt.\n2. Gefangennahme: altes Nachtgeflecht = mobiles Gefängnis; Falkenrieds modifiziertes Exemplar = Transfer in ihre Infrastruktur. Mit Träne sicher, ohne sie dauerhafter Seelenschaden: Johanna lebt lange, tief deprimiert und verändert bei erhaltenem Lebenswillen.\n3. Tötung des gebundenen Wesens: vollständiger Energierückfluss, Johanna stirbt in einer Lichtexplosion. Die Träne schützt ausdrücklich nicht vor dieser Tötungsfolge.\nAndere Lösungswege und Zwischenenden entscheidet Nico situativ.",
     "notizen": "Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf; keine Karte oder automatischen Ereignisse. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet."
   },
   "metaV": 2,

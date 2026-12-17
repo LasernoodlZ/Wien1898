@@ -14,6 +14,8 @@ Ziel ist eine gut vorbereitete Sitzung am **Freitag, 18. Dezember 2026**. Erfass
 
 Die Aufgaben liegen zusätzlich als [neun GitHub-Arbeitspakete](planung/GITHUB-ISSUES.md) vor. [Alle Issues öffnen](https://github.com/LasernoodlZ/Wien1898/issues).
 
+**Aktuelle Ergänzung vom 17.12.:** [Verbindliche Spiellogik](session/SPIELLOGIK.md), [Finale leiten](session/FINALE.md) und [Hinweiswege und Textvorschläge](session/HINWEISWEGE.md). Die Beschlüsse zu Träne und Falkenrieds Ortskenntnis sind festgehalten; neue Warnfassungen und der zweite Heimkehrfund sind noch als Vorschläge gekennzeichnet. [Abstimmung mit Claude](session/UEBERGABE-AN-CLAUDE.md).
+
 ## Inhalt
 
 | Bereich | Datei / Ordner | Zweck |

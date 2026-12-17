@@ -42,7 +42,7 @@ How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Pro
 
 ## F04 · Falkenrieds Versuch zwischen Quellen abgleichen
 
-- [ ] **P0 · Inhalt · offen**
+- [x] **P0 · Inhalt · erledigt**
 
 Die dokumentierte Entscheidung vom 16.12. mit den aktuellen Daten abgleichen: bemerkt, verschwiegen, als Erschöpfung verharmlost und zur Beobachtung entlassen. Daten enthalten weiterhin den älteren offenen Stand. Dokumentierten Beschluss bestätigen und konsistent übertragen; Datum und Versuchstechnik nicht erfinden.
 
@@ -52,9 +52,11 @@ Die dokumentierte Entscheidung vom 16.12. mit den aktuellen Daten abgleichen: be
 
 **Bezug:** `hw-f06`, `obj-versuch`, `nsc-prof`, `nsc-johanna`, `notiz-redaktion`, `overview.wahrheit`
 
+**Nachweis:** 17.12.2026 · Dokumentierten Beschluss vom 16.12. mit F06, Gegenstand, NSC, Redaktion und Überblick abgeglichen. In Repository korrigiert; Live-App unverändert. F17 für Wortlaut weiter offen.
+
 ## F05 · Weltregeln und Schutzwirkung verbindlich festhalten
 
-- [ ] **P0 · Inhalt · offen**
+- [x] **P0 · Inhalt · erledigt**
 
 Bindung, Annahme, Sichtbarkeit, Energieentzug, Kommunikation, Trennung, Gefangennahme und Tötung zusammenfassen. Besonders die Grenze der Träne gegenüber der Todesentladung klären.
 
@@ -64,9 +66,11 @@ Bindung, Annahme, Sichtbarkeit, Energieentzug, Kommunikation, Trennung, Gefangen
 
 **Bezug:** `notiz-wesen`, `overview.enden`, `hw-s03`, `hw-s04a`, `hw-s04b`, `hw-f03`
 
+**Nachweis:** 17.12.2026 · session/SPIELLOGIK.md fasst vorhandene Regeln und bestätigte Grenze der Träne zusammen. Nicht geregelte Sonderfälle ausdrücklich offen, keine neue Zahlenmechanik.
+
 ## F06 · Warnungen vor unumkehrbaren Folgen angleichen
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden und Johannas Tod bei Tötung informieren lassen; vorhandene Warntexte nach F05 überarbeiten.
 
@@ -76,9 +80,11 @@ Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden un
 
 **Bezug:** `hw-s03`, `hw-s04a`, `hw-f03`, `hw-f04`, `hw-s05`
 
+**Nachweis:** 17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen.
+
 ## F07 · Zweiten Zugang zum Heimkehrwissen ausarbeiten
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.
 
@@ -88,9 +94,11 @@ S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten p
 
 **Bezug:** `hw-s04b`, `hw-g05`, `er-heimkehr`
 
+**Nachweis:** 17.12.2026 · Zweiter Bibliothekszugang samt Spielertext und vorgeschlagener ID in session/HINWEISWEGE.md vorbereitet. Neue Platzierung noch nicht bestätigt/importiert.
+
 ## F08 · Gretes Nachricht am Tisch zustellbar machen
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.
 
@@ -99,6 +107,8 @@ Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachri
 **Abhängigkeiten:** keine
 
 **Bezug:** `hw-s09`, `ereignis-grete-mittag`, `notiz-ereignis-mittag`, `hw-g01`
+
+**Nachweis:** 17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung.
 
 ## F09 · Platzhalter konsistent schließen
 
@@ -138,7 +148,7 @@ Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falken
 
 ## F12 · Finalbegegnung und drei Ausgänge vorbereiten
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 Johannas Reaktion, Vermittlung zum Wesen, sichtbare Eskalationssignale und Umgang mit alternativen Ideen vorbereiten. Beide müssen freiwillig loslassen; kein festes Kennwort und keine automatische Überreden-Siegbedingung.
 
@@ -148,17 +158,21 @@ Johannas Reaktion, Vermittlung zum Wesen, sichtbare Eskalationssignale und Umgan
 
 **Bezug:** `ort-land`, `nsc-johanna`, `hw-g03`, `hw-g04`, `hw-g05`, `overview.enden`
 
+**Nachweis:** 17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang.
+
 ## F13 · Falkenrieds Eingreifen begrenzen
 
-- [ ] **P0 · Inhalt · offen**
+- [x] **P0 · Inhalt · erledigt**
 
-Festlegen, ob und unter welchen Auslösern sie am Freitag selbst handelt. Aufenthalt Johannas nur durch tatsächliche Informationswege erfahren lassen.
+Bestätigten Auslöser beachten: Falkenried kennt Johannas tatsächlichen Aufenthaltsort nur nach Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne Mitteilung kein Auftritt am Haus.
 
 **Fertig, wenn:** Auslöser, Wissensstand und Ziel ihrer Reaktion sind dokumentiert; kein automatisches Wissen.
 
-**Abhängigkeiten:** F04, F12
+**Abhängigkeiten:** F04, F05
 
 **Bezug:** `nsc-prof`, `notiz-zeit`, `hw-f02`, `hw-f03`
+
+**Nachweis:** 17.12.2026 · Nico bestätigt: Ortswissen nur nach Gruppenmitteilung, dann Obhuts-/Hilfsangebot. In Regeln, Finale und Repository-Inhalt verankert; kein erfundener Alternativwissensweg.
 
 ## F14 · Zeitbudget und Zwischenabschluss vorbereiten
 

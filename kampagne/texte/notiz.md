@@ -14,7 +14,7 @@ Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der Ap
 
 Schauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.
 
-Schauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06 Kenntnis des Fortbestands der Bindung offen. F09 Karte noch nicht textfertig.
+Schauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. F09 Karte noch nicht textfertig.
 
 L05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.
 
@@ -42,7 +42,7 @@ D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortsc
 
 D früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.
 
-D abends: bevorzugtes Finale dort. Falkenrieds etwaiges späteres Eingreifen noch konkretisieren; sie kennt Johannas Aufenthaltsort nicht automatisch.
+D abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.
 
 Realzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen.
 

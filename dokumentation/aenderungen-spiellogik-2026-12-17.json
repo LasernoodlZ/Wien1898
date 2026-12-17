@@ -1,0 +1,73 @@
+{
+  "date": "2026-12-17",
+  "sourceRevision": 98,
+  "repositoryRevision": 99,
+  "changedEntries": [
+    {
+      "id": "ort-land",
+      "fields": [
+        "tageszeiten"
+      ]
+    },
+    {
+      "id": "nsc-johanna",
+      "fields": [
+        "geheimnis"
+      ]
+    },
+    {
+      "id": "nsc-prof",
+      "fields": [
+        "geheimnis",
+        "notizen"
+      ]
+    },
+    {
+      "id": "obj-traene",
+      "fields": [
+        "regeln"
+      ]
+    },
+    {
+      "id": "obj-versuch",
+      "fields": [
+        "beschreibung"
+      ]
+    },
+    {
+      "id": "hw-s04a",
+      "fields": [
+        "notizen"
+      ]
+    },
+    {
+      "id": "hw-f06",
+      "fields": [
+        "inhalt",
+        "notizen"
+      ]
+    },
+    {
+      "id": "notiz-redaktion",
+      "fields": [
+        "text"
+      ]
+    },
+    {
+      "id": "notiz-zeit",
+      "fields": [
+        "text"
+      ]
+    }
+  ],
+  "changedOverview": [
+    "enden",
+    "wahrheit"
+  ],
+  "source": "Nicos Beschlüsse vom 17.12.2026 sowie bereits dokumentierter Beschluss vom 16.12.2026",
+  "liveAppChanged": false,
+  "proposalsOnly": [
+    "Warntextfassungen",
+    "zweiter Heimkehrfund"
+  ]
+}

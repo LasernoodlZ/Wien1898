@@ -45,3 +45,12 @@ Bei der Bestandsaufnahme: Tageszeit morgens; Haus Leitner bekannt und besucht; v
 ## Quellenhierarchie
 
 Aktuelle Daten zeigen, was die App tatsächlich enthält. Historische Änderungsnotizen zeigen, was laut Dokumentation beschlossen oder übertragen worden sein soll. Bei Abweichung ist die Abweichung festzuhalten. Die aktuelle Kopie wird nicht allein durch eine Zusammenfassung stillschweigend inhaltlich umgeschrieben.
+
+## Nachtrag · Spiellogik und Finale, 17.12.2026
+
+- F04: dokumentierter Beschluss zum Verschweigen in der Repository-Kopie abgeglichen; F17 bleibt ein noch nicht fertiges Handout.
+- F05/F13: Träne schützt nicht bei Tötung; Falkenried kennt den Ort nur durch die Gruppe und kann dann Hilfe/Obhut anbieten.
+- [Regelblatt](../session/SPIELLOGIK.md), [Finalszene](../session/FINALE.md) und [Hinweiswege](../session/HINWEISWEGE.md) ausgearbeitet.
+- Warnformulierungen und zweite Heimkehrquelle sind vorbereitete Vorschläge. F06/F07 bleiben bis zur Abstimmung/Übernahme in Arbeit.
+- F08 bleibt für den Fall ohne erneuten Grete-/Elternkontakt offen. F12 bleibt von Warntexten/Zweitquelle abhängig.
+- Aufgaben von Claude (Satzkorrekturen, Platzhaltervorschläge, NSC-Spickzettel) nicht bearbeitet. Laufende App nicht geändert.

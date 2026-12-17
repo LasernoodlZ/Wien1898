@@ -249,7 +249,7 @@ Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Archite
 morgens: Johanna ist noch nicht hier.
 mittags: Arbeitsentwurf: Sie bricht nach ihren gescheiterten Kontaktversuchen mit einer Kutsche auf.
 nachmittags: Arbeitsentwurf: Johanna erreicht das Haus.
-abends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Verlauf und Eingreifen der Professorin noch offen.
+abends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Falkenried kann nur eingreifen, wenn die Gruppe ihr Johannas tatsächlichen Aufenthaltsort mitgeteilt hat; dann ist ihr Angebot möglich, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Ohne Mitteilung kennt sie den Ort nicht.
 
 ### vorlesen
 

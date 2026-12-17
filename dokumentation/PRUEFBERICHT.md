@@ -28,3 +28,11 @@
 App-Testlauf mit `node --test "test/*.test.js"` in der übernommenen App-Kopie erneut ausgeführt: **78 Tests bestanden, 0 fehlgeschlagen**. Die Tests verwenden isolierte temporäre Datenordner. `node scripts/render.cjs` und `node scripts/check.cjs` abgeschlossen, keine Fehler. Historische Browserprüfungen stehen unter app/docs/auftraege/ui-ueberarbeitung/STATUS.md. Sie sind keine aktuelle Vor-Ort-Abnahme.
 
 Ein echter Electron-/iPad-Durchlauf, Gruppen-Spieltest und Test der inzwischen beschlossenen zukünftigen Texte sind weiterhin offen (F15, F23).
+
+## Nachtrag · bestätigte Spiellogik
+
+Neun bestehende Einträge und zwei Überblicksfelder wurden gezielt bearbeitet; der Änderungsnachweis steht in aenderungen-spiellogik-2026-12-17.json. Stabile IDs, Hinweisquellen, Erkenntniszuordnungen und Kartenpositionen sind unverändert. Kein neuer Hinweis wurde angelegt. Die 159 Einträge und 8 Medien bleiben vollständig.
+
+Nach den Änderungen erneut render/check ausgeführt: keine kritischen Importfehler, keine notwendigen Korrekturen und keine strukturellen Probleme. Weiterhin 32 optionale Quellenempfehlungen und 18 Felder mit Platzhaltern, die Claude gesondert behandelt. Die App-Implementierung wurde nicht geändert; der frühere 78/78-Testlauf bleibt der letzte App-Testlauf.
+
+Die beiden neuen Beschlüsse sind in Repository-Inhalt und Regelblatt verankert. Warnwortlaut, zusätzlicher Bibliotheksfund und die Zustelllücke ohne erneuten Grete-/Elternkontakt sind ausdrücklich nicht als bereits abgeschlossen markiert. Kein neuer Gruppen- oder Gerätetest wurde behauptet.

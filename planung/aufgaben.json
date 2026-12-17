@@ -41,7 +41,7 @@
   {
     "id": "F04",
     "priority": "P0",
-    "status": "offen",
+    "status": "erledigt",
     "title": "Falkenrieds Versuch zwischen Quellen abgleichen",
     "kind": "Inhalt",
     "action": "Die dokumentierte Entscheidung vom 16.12. mit den aktuellen Daten abgleichen: bemerkt, verschwiegen, als Erschöpfung verharmlost und zur Beobachtung entlassen. Daten enthalten weiterhin den älteren offenen Stand. Dokumentierten Beschluss bestätigen und konsistent übertragen; Datum und Versuchstechnik nicht erfinden.",
@@ -54,12 +54,13 @@
       "notiz-redaktion",
       "overview.wahrheit"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026 · Dokumentierten Beschluss vom 16.12. mit F06, Gegenstand, NSC, Redaktion und Überblick abgeglichen. In Repository korrigiert; Live-App unverändert. F17 für Wortlaut weiter offen."
   },
   {
     "id": "F05",
     "priority": "P0",
-    "status": "offen",
+    "status": "erledigt",
     "title": "Weltregeln und Schutzwirkung verbindlich festhalten",
     "kind": "Inhalt",
     "action": "Bindung, Annahme, Sichtbarkeit, Energieentzug, Kommunikation, Trennung, Gefangennahme und Tötung zusammenfassen. Besonders die Grenze der Träne gegenüber der Todesentladung klären.",
@@ -72,12 +73,13 @@
       "hw-s04b",
       "hw-f03"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026 · session/SPIELLOGIK.md fasst vorhandene Regeln und bestätigte Grenze der Träne zusammen. Nicht geregelte Sonderfälle ausdrücklich offen, keine neue Zahlenmechanik."
   },
   {
     "id": "F06",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Warnungen vor unumkehrbaren Folgen angleichen",
     "kind": "Inhalt",
     "action": "Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden und Johannas Tod bei Tötung informieren lassen; vorhandene Warntexte nach F05 überarbeiten.",
@@ -91,12 +93,13 @@
     ],
     "dependsOn": [
       "F05"
-    ]
+    ],
+    "evidence": "17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen."
   },
   {
     "id": "F07",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Zweiten Zugang zum Heimkehrwissen ausarbeiten",
     "kind": "Inhalt",
     "action": "S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.",
@@ -108,12 +111,13 @@
     ],
     "dependsOn": [
       "F05"
-    ]
+    ],
+    "evidence": "17.12.2026 · Zweiter Bibliothekszugang samt Spielertext und vorgeschlagener ID in session/HINWEISWEGE.md vorbereitet. Neue Platzierung noch nicht bestätigt/importiert."
   },
   {
     "id": "F08",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Gretes Nachricht am Tisch zustellbar machen",
     "kind": "Inhalt",
     "action": "Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.",
@@ -124,7 +128,8 @@
       "notiz-ereignis-mittag",
       "hw-g01"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung."
   },
   {
     "id": "F09",
@@ -189,7 +194,7 @@
   {
     "id": "F12",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Finalbegegnung und drei Ausgänge vorbereiten",
     "kind": "Inhalt",
     "action": "Johannas Reaktion, Vermittlung zum Wesen, sichtbare Eskalationssignale und Umgang mit alternativen Ideen vorbereiten. Beide müssen freiwillig loslassen; kein festes Kennwort und keine automatische Überreden-Siegbedingung.",
@@ -206,15 +211,16 @@
       "F05",
       "F06",
       "F07"
-    ]
+    ],
+    "evidence": "17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang."
   },
   {
     "id": "F13",
     "priority": "P0",
-    "status": "offen",
+    "status": "erledigt",
     "title": "Falkenrieds Eingreifen begrenzen",
     "kind": "Inhalt",
-    "action": "Festlegen, ob und unter welchen Auslösern sie am Freitag selbst handelt. Aufenthalt Johannas nur durch tatsächliche Informationswege erfahren lassen.",
+    "action": "Bestätigten Auslöser beachten: Falkenried kennt Johannas tatsächlichen Aufenthaltsort nur nach Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne Mitteilung kein Auftritt am Haus.",
     "acceptance": "Auslöser, Wissensstand und Ziel ihrer Reaktion sind dokumentiert; kein automatisches Wissen.",
     "references": [
       "nsc-prof",
@@ -224,8 +230,9 @@
     ],
     "dependsOn": [
       "F04",
-      "F12"
-    ]
+      "F05"
+    ],
+    "evidence": "17.12.2026 · Nico bestätigt: Ortswissen nur nach Gruppenmitteilung, dann Obhuts-/Hilfsangebot. In Regeln, Finale und Repository-Inhalt verankert; kein erfundener Alternativwissensweg."
   },
   {
     "id": "F14",

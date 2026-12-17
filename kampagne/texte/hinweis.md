@@ -909,6 +909,8 @@ Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück.
 
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
+Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze muss in der endgültigen Spielerfassung ausdrücklich erkennbar sein; Formulierungsvorschläge stehen in session/HINWEISWEGE.md des Repositorys.
+
 <a id="hw-s04b"></a>
 
 ## S04b · Freiwillige Heimkehr
@@ -1470,13 +1472,21 @@ Die einschlägigen privaten Forschungsaufzeichnungen entdecken.
 
 Leitner, Emil und Johanna. Auffallend enge und beständige Geschwisterbeziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen.
 
-**Noch offen:** genaue Versuchsanordnung, Verlauf und ob die fortbestehende Bindung bemerkt oder bewusst zugelassen wurde.
+**SL-Auswertung der privaten Unterlagen – inhaltlich entschieden, noch kein fertiger Handout-Wortlaut**
+
+- Johanna nahm die Zuwendung freiwillig an, ohne ihre Folgen zu kennen.
+- Falkenried bemerkte die fortbestehende Bindung.
+- Sie verschwieg diesen Befund gegenüber den Geschwistern.
+- Sie stellte die Folgen als Erschöpfung dar.
+- Sie entließ die Geschwister zur Beobachtung und wollte weitere Untersuchungen vornehmen.
+
+**Weiterhin offen:** Versuchsdatum, genaue Anordnung und technische Einzelheiten.
+
+Die private Aktenquelle muss tatsächlich entdeckt werden; kein freiwilliges Geständnis im Gespräch.
 
 ### notizen
 
-Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
-
-Kein fertiges Handout über Falkenrieds damaligen Kenntnisstand. Die frühere mögliche Formulierung einer bewusst fortgesetzten Bindung wird bis zur Entscheidung nicht als Tatsache importiert.
+Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert.
 
 <a id="hw-f07"></a>
 
