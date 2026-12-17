@@ -84,6 +84,10 @@ Bedingung: Nach dem Verhältnis der Geschwister und früheren Streitigkeiten fra
 Bedingung: Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Familienbesitz fragen.
 „Dort steht das Haus meiner Eltern. Es gehört inzwischen uns. Hanna kennt es seit ihrer Kindheit. Wenn sie einen Ort gesucht hat, an dem sie sich verbergen und trotzdem zu Hause fühlen kann …“
 
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Die Eltern haben bereits in der Pfarre St. Severin nach Johanna gefragt. Gretes Nachricht erreicht sie ab Mittag; kehrt die Gruppe nicht zurück, schicken sie am Abend einen Boten über die Orte, die die Gruppe tatsächlich besucht hat.
+
 <a id="nsc-emil"></a>
 
 ## Emil Leitner
@@ -185,6 +189,18 @@ Bedingung: Über Johanna Verständnis, Sicherheit und eine freiwillige Alternati
 Mögliche Annäherung im Gespräch, kein festes Kennwort: „Du musst nicht sterben. Aber du kannst nicht bei ihr bleiben, ohne ihr weiter zu nehmen. Wir wollen, dass ihr beide leben könnt.“
 
 Johanna muss selbst loslassen wollen. Über sie muss auch das Wesen eine Rückkehr als Überleben verstehen und freiwillig zustimmen.
+
+### sprechweise
+
+Misstrauisch; ratlos über ihren eigenen Zustand.
+
+### erscheinung
+
+Erschöpft. Hält deutlich Abstand, ist stark verängstigt und paranoid; achtet ständig auf Türen und Fenster und blickt wiederholt zu einer scheinbar leeren Stelle, wo sie das Wesen sieht. Bekannte Gesichter schaffen kein sofortiges Vertrauen.
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Bei Vertrauen kann sie sagen, dass sie die Bindung lösen möchte, aber Angst um sich und um das Wesen hat. Die sichere Durchführung kennt sie nicht. Freiwilliges beiderseitiges Loslassen ist durch Verständnis und Gespräch erreichbar, ohne zwingenden sozialen Erfolgswurf.
 
 <a id="nsc-moser"></a>
 
@@ -430,11 +446,11 @@ Kaufmann und Gastgeber
 
 ### will
 
-Helfen, ohne den privaten Kreis öffentlich bloßzustellen.
+Gesellschaftlicher Einfluss durch einen ausgesuchten privaten Gästekreis: interessante Kontakte und Ansehen zählen, keine breite Mitgliederwerbung. Diskretion und Ruf sind ihm wichtig. Er möchte helfen, ohne den Kreis bloßzustellen.
 
 ### geheimnis
 
-Weiß von Spielverlusten und Begegnung mit der Professorin, nicht von der gesamten übernatürlichen Versuchswahrheit.
+Emil war ein geschätzter Gast, kein enger Freund. Johanna war nie bei der Abendgesellschaft. Rabenau weiß von Emils Spielverlusten und vom bezahlten Forschungsangebot der Professorin: Emil erzählte ihm erst später davon und freute sich, so seine Spielschulden begleichen zu können. Versuchseinzelheiten und die übernatürliche Wahrheit kennt er nicht.
 
 ### status
 
@@ -464,6 +480,14 @@ Bedingung: Persönliches Gespräch, besonders abends; Diskretion glaubhaft mache
 [[A04 · Das Angebot der Professorin]]
 Bedingung: Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.
 „Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“
+
+[[A05 · Die Besuchskarte]]
+Bedingung: Falkenried kommt zur Sprache und es besteht Vertrauen.
+Rabenau nennt ihre Adresse (Wien XIII., Gloriettegasse 21) bzw. zeigt ihre Besuchskarte. Keine Pflichtsuche in seinen Privatunterlagen.
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Aufrichtiges, diskretes Gespräch genügt für Schulden (A02/A03) und Angebot (A04); soziale Proben unterstützen nur. Keine Teilnahme oder Beobachtung Johannas in seinem Haus erfinden.
 
 <a id="nsc-eder"></a>
 
@@ -549,6 +573,10 @@ Bedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.
 Bedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.
 „Heute Morgen stand eine junge Frau eine Weile abseits. Ein Mantel, den ich an Johanna nicht kannte. Ich war gerade im Gespräch und dachte erst später, sie könnte es gewesen sein. Als ich wieder hinsah, war sie fort.“
 
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Ein aufrichtiges Gespräch über die vermisste Johanna genügt, damit er bei den alten Unterlagen hilft. Soziale Proben unterstützen; kein Pflichtwurf. Die Familie hat bereits in der Pfarre nach Johanna gefragt.
+
 <a id="nsc-grete"></a>
 
 ## Margarete Hofer
@@ -597,6 +625,10 @@ An die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mitta
 
 Grete Hofer, St. Severin
 
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Die Familie hat bereits in der Pfarre nach Johanna gefragt; Grete meldet ihre Beobachtung ab Mittag an die Eltern.
+
 <a id="nsc-heller"></a>
 
 ## Ernst Heller
@@ -613,7 +645,7 @@ raum-heller
 
 ### will
 
-Sachkundig beraten und verkaufen.
+Sachkundig beraten und verkaufen. Bietet das Stück zunächst zum Kauf an; bei glaubwürdigem Anliegen ist eine Leihgabe gegen Pfand möglich.
 
 ### geheimnis
 
@@ -653,7 +685,7 @@ raum-kirchvorplatz
 
 ### rolle
 
-Optionaler Zeuge; Name und Auffindbarkeit offen
+Zurückgestellt (F21, Beschluss 17.12.2026): keine Quelle und keine Szene für diese Vorbereitung
 
 ### will
 
@@ -684,6 +716,10 @@ abends: Aufenthaltsort offen.
 [[G02 · Bestätigung durch den Kutscher]]
 Bedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
 „Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Optionaler Kutscherzugang zurückgestellt. Nicht als notwendige Quelle darstellen, keine Kutscher-Szene ausarbeiten. Gretes Reisebeobachtung (S09) und die Fahrt selbst bleiben bestehen.
 
 <a id="nsc-prof"></a>
 
@@ -738,6 +774,12 @@ Bedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.
 
 
 Beschluss vom 17.12.2026: Johannas konkreter Aufenthaltsort ist Falkenried nur bekannt, wenn die Gruppe ihn ihr mitgeteilt hat. Ohne Mitteilung kennt sie ihn nicht und erscheint nicht automatisch am Großelternhaus. Nach Mitteilung kann sie anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Plausible Anreise beachten. Weder App-Karte noch Spielerfreigabe noch Gretes Nachricht an die Gruppe sind eine Mitteilung an sie.
+
+Beschluss Nico, 17.12.2026 (Issue #21): Empfang zunächst nur mit Verweis auf einen Termin in einigen Tagen; wer den Fall Emil/Johanna erwähnt, wird sofort empfangen. Sie beschönigt die Untersuchung und hält die Originalnotizen zurück (eigenes Vorgehen nötig). Nur auf gezielte Fragen nach ihrer Beziehung zu den Geschwistern oder der Untersuchung zeigt sie die vorbereitete geschwärzte Abschrift (F10) und lässt sie mitnehmen; Begründung: vertrauliche persönliche Angaben, sinngemäß ärztliche Verschwiegenheit (ihre Behauptung). Bei Nachhaken höflich, aber bestimmt; eine einzelne soziale Probe öffnet nichts weiter. Sie bietet ihr Verfahren als Hilfe für Johanna an und spricht dabei nicht von Fang, Gefangenschaft oder Transfer. Nimmt die Gruppe an, gibt sie die Anwendungsunterlagen mit (F03). Falkenried kannte Johanna vor der Untersuchung nur aus Emils Erzählungen.
+
+### sprechweise
+
+Höflich, kontrolliert, bestimmt; sehr interessiert daran, was die Gruppe weiß.
 
 <a id="nsc-ida"></a>
 
@@ -837,7 +879,7 @@ Neutrales Individuum einer fremden Spezies
 
 ### geheimnis
 
-Keine böse Gesamtabsicht. Bindung als höchster Wert; greift bei absichtlicher äußerer Trennung an, sofern keine Absicherung dies während des Rituals verhindert.
+Keine böse Gesamtabsicht. Bindung als höchster Wert. Körperlich anwesend und kann auch Menschen verletzen, die es nicht sehen. Bedrohung oder Aggression entsteht erst durch den Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen; bloße Anwesenheit, Fragen oder Johannas Angst lösen keinen Angriff aus. Während eines abgesicherten Rituals kann es nicht angreifen.
 
 ### status
 

@@ -34,11 +34,13 @@ Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain ab
 
 ### weitergabe
 
+**Grundsatz (Beschluss 17.12.2026):** Die Familie Leitner hat bereits in der Pfarre nach Johanna gefragt. Grete meldet ihre Beobachtung deshalb in jedem Fall an die Eltern.
+
 **Gruppe ist in St. Severin:** Grete spricht sie direkt an.
 
-**Gruppe ist nach einer vorherigen Suche weitergezogen:** Grete schickt einen Boten an die Familie Leitner. Die Eltern leiten die Nachricht nur an einen bekannten oder vereinbarten Aufenthaltsort weiter oder bewahren sie bis zu einem plausiblen Kontakt auf.
+**Gruppe ist anderswo:** Grete schickt einen Boten an die Familie Leitner. Kehrt die Gruppe nicht zu den Leitners zurück, erreicht sie am Abend zum passenden Zeitpunkt ein Bote der Eltern, der sie über tatsächlich besuchte Orte plausibel gefunden hat (etwa durch Nachfragen dort).
 
-Kein allwissender Bote, kein automatisch eintretendes Figurenwissen. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.
+Kein allwissender Bote: Er findet die Gruppe nur über Orte, an denen sie wirklich war.
 
 ### folgen
 

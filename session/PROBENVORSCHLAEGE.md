@@ -9,6 +9,7 @@ Stand 17.12.2026, Claude (Issue #20). **Alles hier sind unverbindliche Vorschlä
 - Ein gewöhnlicher Fehlschlag blockiert den Fall nicht. Die Information kommt dann mit Verzögerung, Umweg oder einem kleinen Preis.
 - Deutlich misslungenes Vorgehen (beleidigend, gewaltsam, offensichtlich unehrlich) kann den unmittelbaren Zugang erschweren oder verhindern. Die Folge soll am Tisch nachvollziehbar sein. Dann greift die alternative Spur.
 - **Nicht beschlossen:** feste Schwellen, pauschale Patzerfolgen, neue Würfelmechanik. Hier wird nichts davon festgelegt.
+- Aufrichtiges Gespräch und sinnvolles Vorgehen eröffnen die meisten Informationen; soziale Proben unterstützen, sind aber keine Pflicht vor ehrlich angebotenen Kerninformationen (Beschluss 17.12.2026, Issue #21).
 - Eine Probe erzeugt nie ein Geständnis oder Geheimwissen, das die Figur laut Abenteuer nicht hat (siehe [nsc-spickzettel.md](nsc-spickzettel.md)).
 
 ## Je Szene
@@ -35,30 +36,34 @@ Spalten: Vorgehen · Zugang ohne Probe · optionale Probe (Talent + Beispiel-Fä
 
 ### Haus Rabenau (A01–A05)
 - **Bei Eder vorsprechen (A01).** Ohne Probe mit glaubwürdigem Anlass. Optional Soziales + Etikette. Fehlschlag: Termin erst abends.
-- **Rabenau zur Diskretion bewegen (A02, A04).** Ohne Probe, wenn Diskretion glaubhaft ist. Optional Soziales + Überzeugen. Erfolg: Er spricht offener über Emils Verluste. Fehlschlag: Er bleibt höflich-vage; A04 bei einem späteren Gespräch, etwa abends im Salon. Deutlich misslungen: Er beendet das Gespräch; die Kirchenspur führt unabhängig zu Falkenried (S06).
-- **Selbst an seine Papiere gelangen (A03, A05).** Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Eder ertappt die Gruppe; Rabenau wird misstrauisch. A05 auch über S06 erreichbar.
+- **Gespräch mit Rabenau (A02, A04, A05).** Ein aufrichtiges, diskretes Gespräch genügt für Schulden, Forschungsangebot und, sobald Falkenried zur Sprache kommt und Vertrauen besteht, ihre Adresse. Optional Soziales + Überzeugen oder Etikette: Er spricht offener und ausführlicher. Deutlich misslungen (Bloßstellung, Drohung): Er beendet das Gespräch; die Kirchenspur führt unabhängig zu Falkenried (S06). Johanna war nie bei seinen Abenden.
+- **Heimlich an seine Papiere (A03).** Handeln + Schleichen oder Fingerfertigkeit. Nicht nötig für die Adresse.
 
 ### St. Severin (S01–S09)
-- **Konrad und Grete um Überlieferungen bitten.** Ohne Probe bei berechtigter Sorge. Optional Wissen + Geschichte oder Theologie. Erfolg: Grete findet die Abhandlung schneller und zeigt auch die jüngere Schrift S06. Fehlschlag: längere Suche in der Registratur.
+- **Konrad und Grete um Überlieferungen bitten.** Ein aufrichtiges Gespräch über die vermisste Johanna genügt. Optional Wissen + Geschichte oder Theologie. Erfolg: Grete findet die Abhandlung schneller und zeigt auch die jüngere Schrift S06. Fehlschlag: längere Suche in der Registratur.
 - **Alte Abhandlung verstehen (S02–S04b).** Ohne Probe lesbar. Optional Wissen + Altdeutsch/alte Schriften. Erfolg: zügiges Lesen. Fehlschlag: Grete liest mit; Zeitverlust.
 - **Altes Nachtgeflecht im Bestand (S05).** Ohne Probe bei plausibler Begründung. Fehlschlag: Grete muss Konrad fragen.
 
 ### Hellers Naturalienhandlung (H01–H03)
 - **Fundstück bestimmen.** Ohne Probe (H01). Optional Wissen + Naturkunde/Geologie. Erfolg: Die Figur erkennt das Material schon an der Zeichnung.
-- **Preis verhandeln (H02).** Optional Soziales + Handeln/Feilschen. Erfolg: günstiger. Fehlschlag: voller Preis. Kauf ist für H03 nicht nötig.
+- **Kaufen oder leihen (H02).** Kauf zum Etikettpreis; bei glaubwürdigem Anliegen Leihgabe gegen Pfand. Optional Soziales + Feilschen für einen günstigeren Preis oder ein kleineres Pfand. Kauf ist für H03 nicht nötig.
 
-### Haus Falkenried (F01–F09)
-- **Gespräch mit der Professorin (F01, F02).** Ohne Probe mit nachvollziehbaren Beobachtungen. Optional Soziales + Menschenkenntnis. Erfolg: Die Figur merkt, dass sie mehr weiß, als sie sagt. **Kein Geständnis.**
-- **Bibliothek erkunden (F04, F09).** Ohne Probe bei erlaubtem Zugang. Unerlaubt: Handeln + Schleichen. Optional Wissen + Wahrnehmung für Kontext zur Karte F09.
-- **Forschungsanbau und Privatpapiere (F05, F06, F07).** Nur bei tatsächlichem Zugang. Handeln + Schleichen oder Schlösser/Fingerfertigkeit. Fehlschlag: Georg oder Ida bemerken etwas; Zugang vorerst verwehrt. Die Kern-Erkenntnisse über die Professorin bleiben über A04 und S06 erreichbar.
+### Haus Falkenried (F01–F10)
+- **Empfang.** Ohne Anlass nur ein Termin in einigen Tagen. Wer den Fall Emil/Johanna erwähnt, wird sofort empfangen (keine Probe).
+- **Gespräch mit der Professorin (F01, F02).** Ohne Probe mit nachvollziehbaren Beobachtungen. Sie beschönigt. Optional Soziales + Menschenkenntnis: Die Figur merkt, dass sie mehr weiß. **Kein Geständnis**; Nachhaken bleibt höflich-bestimmt abgewiesen, eine einzelne soziale Probe öffnet nichts weiter.
+- **Geschwärzte Abschrift (F10).** Ohne Probe auf gezielte Fragen nach ihrer Beziehung zu den Geschwistern oder der Untersuchung; sie lässt sie mitnehmen.
+- **Bibliothek (F04).** Ohne Probe bei erlaubtem Zugang. Unerlaubt: Handeln + Schleichen.
+- **Forschungsanbau, Originalnotizen, Privatpapiere (F05, F06, F07, F09).** Nur durch eigenes Vorgehen. Handeln + Schleichen oder Schlösser/Fingerfertigkeit. Die Karteikarte F09 liegt bei den Forschungsunterlagen; optional Wissen + Wahrnehmung für Kontext. Fehlschlag: Georg oder Ida bemerken etwas; Zugang vorerst verwehrt. Die Kern-Erkenntnisse über die Professorin bleiben über A04, S06 und F10 erreichbar.
 
 ### Großelternhaus Lindenhain (G01–G05)
-- **Johanna erreichen und ihre Angst ernst nehmen.** Ohne Probe bei ruhigem, ehrlichem Vorgehen. Optional Soziales + Einfühlungsvermögen. Erfolg: Johanna spricht früher über den Abend (G03). Fehlschlag: Sie zieht sich zurück und braucht einen zweiten Anlauf. Deutlich misslungen (Bedrohung, Gewalt): Johanna wird abweisend; weiterer Verlauf nach [FINALE.md](FINALE.md).
-- **Heimkehr vermitteln (G05).** Keine einzelne Probe ersetzt das Gespräch. Beide müssen freiwillig loslassen (Beschluss F05).
+- **Sichtbarkeit des Wesens (vereinbarte Szenenregel, keine allgemeine HTBAH-Regel).** Je Figur einzeln, Grundchance 70 %. Nach Erfolg bleibt es für diese Figur sichtbar; erneute Versuche erlaubt. Passende Fähigkeit darf berücksichtigt werden, Bonus/Verrechnung nicht beschlossen.
+- **Johanna erreichen.** Sie hält Abstand und ist misstrauisch, auch gegenüber bekannten Gesichtern. Ohne Probe bei ruhigem, ehrlichem Vorgehen. Optional Soziales + Einfühlungsvermögen: Sie spricht früher über den Abend (G03) und über ihren Wunsch, die Bindung zu lösen. Fehlschlag: Sie braucht einen zweiten Anlauf. Deutlich misslungen (Bedrohung, Gewalt): Johanna wird abweisend; weiterer Verlauf nach [FINALE.md](FINALE.md).
+- **Heimkehr vermitteln (G05).** Durch Verständnis und Gespräch erreichbar, ohne zwingenden Erfolgswurf. Kein einzelner Wurf ersetzt die Zustimmung beider.
+- **Angriff des Wesens.** Erst beim Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen.
 - **Ritual sprechen.** Siehe [SPIELLOGIK.md](SPIELLOGIK.md); Dauer und Unterbrechungen bleiben SL-Entscheidung.
 
-### Kutscher (G02, optional)
-- **Kutscher finden.** Optional Soziales + Gassenwissen am Vorplatz. Kein Flaschenhals; Name und Auffindbarkeit offen (F21).
+### Kutscher (G02)
+- Zurückgestellt (F21, Beschluss 17.12.2026). Keine Szene.
 
 ## Anzeige in der App
 

@@ -121,7 +121,7 @@
   {
     "id": "F08",
     "priority": "P0",
-    "status": "in_arbeit",
+    "status": "erledigt",
     "title": "Gretes Nachricht am Tisch zustellbar machen",
     "kind": "Inhalt",
     "action": "Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.",
@@ -133,7 +133,7 @@
       "hw-g01"
     ],
     "dependsOn": [],
-    "evidence": "17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung."
+    "evidence": "17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung. 17.12.2026, Claude (Issue #21, Beschluss Nico): Familie hat bereits in der Pfarre gefragt, Grete meldet an die Eltern; kehrt die Gruppe nicht zurück, abends Bote über tatsächlich besuchte Orte. In ereignis-grete-mittag.weitergabe, hw-s09, HINWEISWEGE und Spickzettel. Erinnerung bleibt von Weitergabe getrennt."
   },
   {
     "id": "F09",
@@ -180,7 +180,7 @@
   {
     "id": "F11",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Spätere Schauplätze redaktionell durchgehen",
     "kind": "Inhalt",
     "action": "Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falkenried und Großelternhaus. Zugang zu privaten Unterlagen und Artefakten klären.",
@@ -195,7 +195,8 @@
     "dependsOn": [
       "F04",
       "F05"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #21): Rabenau, St. Severin, Heller, Falkenried und Großelternhaus nach Nicos Abschlussbeschlüssen angepasst (Zugang, Wissensgrenzen, Abschrift, Szenenregel). Einzeltexte tragen weiter den Vermerk „Entwurf zur gemeinsamen Durchsicht“; die Wort-für-Wort-Bestätigung durch Nico steht aus."
   },
   {
     "id": "F12",
@@ -218,7 +219,7 @@
       "F06",
       "F07"
     ],
-    "evidence": "17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang."
+    "evidence": "17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang. 17.12.2026, Claude (Issue #21): FINALE.md und SPIELLOGIK.md um Johannas Verhalten, Sichtbarkeitsregel, Aggressionsauslöser, Loslassen ohne Pflichtwurf und optionalen Ausklang ergänzt. Offen: Generalprobe (F23)."
   },
   {
     "id": "F13",
@@ -299,12 +300,12 @@
     "dependsOn": [
       "F04"
     ],
-    "evidence": "17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06."
+    "evidence": "17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06. 17.12.2026, Claude (Issue #21): Abgrenzung ergänzt; Entwurf gilt nur für das zurückgehaltene Original. Freiwillig herausgegebene geschwärzte Abschrift ist als obj-abschrift/hw-f10 umgesetzt."
   },
   {
     "id": "F18",
     "priority": "P1",
-    "status": "offen",
+    "status": "erledigt",
     "title": "F09 Bibliothekswegweiser fertigstellen",
     "kind": "Inhalt",
     "action": "Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis erschließt zunächst nur den Bestand, nicht automatisch das Ritualwissen.",
@@ -313,7 +314,8 @@
       "hw-f09",
       "obj-bibkarte"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude (Issue #21, Beschluss Nico): obj-bibkarte als gewöhnliche Bestandskarte bei Falkenrieds Forschungsunterlagen (raum-falkenried-labor), hw-f09 mit Wortlaut und Spielerfeldern; führt nur zum Bestand, nicht zum Ritual- oder Transferwissen."
   },
   {
     "id": "F19",
@@ -335,7 +337,7 @@
       "F09",
       "F11"
     ],
-    "evidence": "17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11."
+    "evidence": "17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11. 17.12.2026, Claude (Issue #21): obj-abschrift, obj-nacht-prof und obj-bibkarte mit Spielerfeldern ergänzt; Positivlisten-Simulation ohne Geheimtextlecks (11 Fundstücke). Blocker weiterhin nur F11."
   },
   {
     "id": "F20",
@@ -357,7 +359,7 @@
   {
     "id": "F21",
     "priority": "P1",
-    "status": "offen",
+    "status": "zurueckgestellt",
     "title": "Optionalen Kutscherzugang konkretisieren",
     "kind": "Inhalt",
     "action": "Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar und wo setzte er Johanna ab? Sonst ausdrücklich optional lassen.",
@@ -368,7 +370,8 @@
     ],
     "dependsOn": [
       "F09"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #21, Beschluss Nico): Kutscherzugang für diese Vorbereitung zurückgestellt; keine Szene ausgearbeitet. nsc-kutscher und hw-g02 bleiben als IDs erhalten und sind als zurückgestellt markiert. Reisebeobachtung S09 bleibt."
   },
   {
     "id": "F22",
@@ -385,7 +388,7 @@
     "dependsOn": [
       "F11"
     ],
-    "evidence": "17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind. 17.12.2026, Claude (Issue #12): Spickzettel auf rev 100 aktualisiert: F04-Konflikthinweis und „F13 offen“ durch abgeglichenen Stand ersetzt (Verschweigen als SL-Wahrheit, Ortskenntnis nur durch die Gruppe, Obhutsangebot, Tränengrenze bei Johanna). Teilabschluss; bleibt in_arbeit bis zur F11-Prüfung."
+    "evidence": "17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind. 17.12.2026, Claude (Issue #12): Spickzettel auf rev 100 aktualisiert: F04-Konflikthinweis und „F13 offen“ durch abgeglichenen Stand ersetzt (Verschweigen als SL-Wahrheit, Ortskenntnis nur durch die Gruppe, Obhutsangebot, Tränengrenze bei Johanna). Teilabschluss; bleibt in_arbeit bis zur F11-Prüfung. 17.12.2026, Claude (Issue #21): Spickzettel um Rabenau, Heller, Konrad, Grete, Falkenried, Johanna und Wesen nach Abschlussbeschlüssen ergänzt. Bleibt in_arbeit bis F11."
   },
   {
     "id": "F23",

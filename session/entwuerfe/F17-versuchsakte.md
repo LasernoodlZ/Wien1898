@@ -2,6 +2,8 @@
 
 > **Redaktioneller Entwurf zur Durchsicht durch Nico/Codex.** Nicht freigegeben und nicht in die App übernommen. Erstellt von Claude am 17.12.2026 (Issue #14). Gehört zu Hinweis **hw-f06** am Gegenstand **obj-versuch** (Fundort raum-falkenried-labor), Hauptzuordnung **er-angebot** unverändert. Die SL-Auswertung in hw-f06 bleibt bis zur Übernahme bestehen.
 
+> **Abgrenzung (Beschluss 17.12.2026, Issue #21):** Dieser Entwurf betrifft nur das **zurückgehaltene Original** (obj-versuch), das die Gruppe nur durch eigenes Vorgehen findet. Was die Professorin freiwillig herausgibt, ist die geschwärzte Abschrift (obj-abschrift, hw-f10); dafür wäre dieser Text ausdrücklich zu aufschlussreich.
+
 ## Handouttext
 
 > **Leitner, Emil und Johanna**

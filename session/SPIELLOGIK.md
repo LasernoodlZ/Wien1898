@@ -19,13 +19,15 @@ Die Träne ist keine allgemeine Unverwundbarkeit. Für die Tötung eines bereits
 - Tatsächlicher Bindungsversuch mit Angst/Ablehnung kann nach bestehender Weltbeschreibung zu Überladung und scheinbarem Herzversagen führen. Nicht jede erschrockene Reaktion auf ein bereits gebundenes Wesen löst das aus.
 - Eine bestehende Bindung entzieht Lebensenergie und kann körperliche Kraft verstärken.
 - Johanna ist verändert, aber noch weitgehend klar. Es gibt keine festgelegte kurze natürliche Todesfrist. Keine erfundene Countdown-Uhr einsetzen.
-- Aufmerksamkeit macht Johannas Wesen sichtbar; Sichtbarkeit darf nach bestehender SL-Entscheidung anhalten. Nicht jede Person hat automatisch Falkenrieds besondere Sicht.
+- **Sichtbarkeit (vereinbarte Szenenregel, Nico 17.12.2026; keine allgemeine How-to-be-a-Hero-Regel):** je Figur einzeln würfeln, Grundchance 70 %. Nach Erfolg bleibt das Wesen für diese Figur sichtbar. Erneute Versuche sind erlaubt. Eine passende Fähigkeit darf berücksichtigt werden; ein fester Bonus oder eine Verrechnung ist nicht beschlossen. Die Aufmerksamkeit des Wesens spielt eine Rolle, gezieltes Ansprechen oder Suchen kann es aber nicht bewusst vollständig abblocken. Nicht jede Person hat automatisch Falkenrieds besondere Sicht.
+- Das Wesen ist körperlich anwesend und kann auch Menschen verletzen, die es nicht sehen.
+- **Aggression** entsteht erst durch den Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen. Bloße Anwesenheit, Fragen oder Johannas Angst lösen keinen Angriff aus.
 
 ## Verständigung
 
 Johanna vermittelt Gefühle und Absichten des Wesens. Das Wesen spricht nicht gewöhnlich hörbar und erklärt keine kosmischen Regeln, die es nicht nachweislich kennt. G04 zeigt Überlebenswunsch und Angst. G05 ist Anwendung vorher erworbenen Wissens, kein zweiter Beweis dafür, dass Heimkehr möglich ist.
 
-Freiwillige Heimkehr braucht zwei Zustimmungen: Johanna muss loslassen wollen, das Wesen ebenfalls. Eine Zustimmung ist nicht aus der anderen abzuleiten. Kein festes Kennwort und keine einzelne erfolgreiche Überredenprobe ersetzen das Gespräch.
+Freiwillige Heimkehr ist durch Verständnis und Gespräch erreichbar, ohne zwingenden sozialen Erfolgswurf; Proben unterstützen nur. Sie braucht zwei Zustimmungen: Johanna muss loslassen wollen, das Wesen ebenfalls. Eine Zustimmung ist nicht aus der anderen abzuleiten. Kein festes Kennwort und keine einzelne erfolgreiche Überredenprobe ersetzen das Gespräch.
 
 ## Träne und Fangritual
 

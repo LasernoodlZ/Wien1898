@@ -104,7 +104,7 @@ S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten p
 
 ## F08 · Gretes Nachricht am Tisch zustellbar machen
 
-- [ ] **P0 · Inhalt · in_arbeit**
+- [x] **P0 · Inhalt · erledigt**
 
 Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.
 
@@ -114,7 +114,7 @@ Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachri
 
 **Bezug:** `hw-s09`, `ereignis-grete-mittag`, `notiz-ereignis-mittag`, `hw-g01`
 
-**Nachweis:** 17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung.
+**Nachweis:** 17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung. 17.12.2026, Claude (Issue #21, Beschluss Nico): Familie hat bereits in der Pfarre gefragt, Grete meldet an die Eltern; kehrt die Gruppe nicht zurück, abends Bote über tatsächlich besuchte Orte. In ereignis-grete-mittag.weitergabe, hw-s09, HINWEISWEGE und Spickzettel. Erinnerung bleibt von Weitergabe getrennt.
 
 ## F09 · Platzhalter konsistent schließen
 
@@ -146,7 +146,7 @@ Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturie
 
 ## F11 · Spätere Schauplätze redaktionell durchgehen
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falkenried und Großelternhaus. Zugang zu privaten Unterlagen und Artefakten klären.
 
@@ -155,6 +155,8 @@ Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falken
 **Abhängigkeiten:** F04, F05
 
 **Bezug:** `ort-rabenau`, `ort-kirche`, `ort-heller`, `ort-falkenried`, `ort-land`
+
+**Nachweis:** 17.12.2026, Claude (Issue #21): Rabenau, St. Severin, Heller, Falkenried und Großelternhaus nach Nicos Abschlussbeschlüssen angepasst (Zugang, Wissensgrenzen, Abschrift, Szenenregel). Einzeltexte tragen weiter den Vermerk „Entwurf zur gemeinsamen Durchsicht“; die Wort-für-Wort-Bestätigung durch Nico steht aus.
 
 ## F12 · Finalbegegnung und drei Ausgänge vorbereiten
 
@@ -168,7 +170,7 @@ Johannas Reaktion, Vermittlung zum Wesen, sichtbare Eskalationssignale und Umgan
 
 **Bezug:** `ort-land`, `nsc-johanna`, `hw-g03`, `hw-g04`, `hw-g05`, `overview.enden`
 
-**Nachweis:** 17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang.
+**Nachweis:** 17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang. 17.12.2026, Claude (Issue #21): FINALE.md und SPIELLOGIK.md um Johannas Verhalten, Sichtbarkeitsregel, Aggressionsauslöser, Loslassen ohne Pflichtwurf und optionalen Ausklang ergänzt. Offen: Generalprobe (F23).
 
 ## F13 · Falkenrieds Eingreifen begrenzen
 
@@ -234,11 +236,11 @@ Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erst
 
 **Bezug:** `hw-f06`, `obj-versuch`
 
-**Nachweis:** 17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06.
+**Nachweis:** 17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06. 17.12.2026, Claude (Issue #21): Abgrenzung ergänzt; Entwurf gilt nur für das zurückgehaltene Original. Freiwillig herausgegebene geschwärzte Abschrift ist als obj-abschrift/hw-f10 umgesetzt.
 
 ## F18 · F09 Bibliothekswegweiser fertigstellen
 
-- [ ] **P1 · Inhalt · offen**
+- [x] **P1 · Inhalt · erledigt**
 
 Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis erschließt zunächst nur den Bestand, nicht automatisch das Ritualwissen.
 
@@ -247,6 +249,8 @@ Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis e
 **Abhängigkeiten:** keine
 
 **Bezug:** `hw-f09`, `obj-bibkarte`
+
+**Nachweis:** 17.12.2026, Claude (Issue #21, Beschluss Nico): obj-bibkarte als gewöhnliche Bestandskarte bei Falkenrieds Forschungsunterlagen (raum-falkenried-labor), hw-f09 mit Wortlaut und Spielerfeldern; führt nur zum Bestand, nicht zum Ritual- oder Transferwissen.
 
 ## F19 · Wichtige Fundstücke für Spieler vorbereiten
 
@@ -260,7 +264,7 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 
 **Bezug:** `obj-kal-emil`, `obj-berta`, `obj-heft`, `obj-kal-hanna`, `obj-alt`, `obj-nacht-kirche`
 
-**Nachweis:** 17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11.
+**Nachweis:** 17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11. 17.12.2026, Claude (Issue #21): obj-abschrift, obj-nacht-prof und obj-bibkarte mit Spielerfeldern ergänzt; Positivlisten-Simulation ohne Geheimtextlecks (11 Fundstücke). Blocker weiterhin nur F11.
 
 ## F20 · Veraltete App-Aussagen in Abenteuertexten korrigieren
 
@@ -278,7 +282,7 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 
 ## F21 · Optionalen Kutscherzugang konkretisieren
 
-- [ ] **P1 · Inhalt · offen**
+- [ ] **P1 · Inhalt · zurueckgestellt**
 
 Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar und wo setzte er Johanna ab? Sonst ausdrücklich optional lassen.
 
@@ -287,6 +291,8 @@ Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar
 **Abhängigkeiten:** F09
 
 **Bezug:** `hw-g02`, `nsc-kutscher`
+
+**Nachweis:** 17.12.2026, Claude (Issue #21, Beschluss Nico): Kutscherzugang für diese Vorbereitung zurückgestellt; keine Szene ausgearbeitet. nsc-kutscher und hw-g02 bleiben als IDs erhalten und sind als zurückgestellt markiert. Reisebeobachtung S09 bleibt.
 
 ## F22 · Wichtige NSC als kurze Spielhilfen vorbereiten
 
@@ -300,7 +306,7 @@ Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna
 
 **Bezug:** `nsc-prof`, `nsc-johanna`
 
-**Nachweis:** 17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind. 17.12.2026, Claude (Issue #12): Spickzettel auf rev 100 aktualisiert: F04-Konflikthinweis und „F13 offen“ durch abgeglichenen Stand ersetzt (Verschweigen als SL-Wahrheit, Ortskenntnis nur durch die Gruppe, Obhutsangebot, Tränengrenze bei Johanna). Teilabschluss; bleibt in_arbeit bis zur F11-Prüfung.
+**Nachweis:** 17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind. 17.12.2026, Claude (Issue #12): Spickzettel auf rev 100 aktualisiert: F04-Konflikthinweis und „F13 offen“ durch abgeglichenen Stand ersetzt (Verschweigen als SL-Wahrheit, Ortskenntnis nur durch die Gruppe, Obhutsangebot, Tränengrenze bei Johanna). Teilabschluss; bleibt in_arbeit bis zur F11-Prüfung. 17.12.2026, Claude (Issue #21): Spickzettel um Rabenau, Heller, Konrad, Grete, Falkenried, Johanna und Wesen nach Abschlussbeschlüssen ergänzt. Bleibt in_arbeit bis F11.
 
 ## F23 · Generalprobe der Ermittlungswege
 

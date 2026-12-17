@@ -71,7 +71,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Georg Weiss](texte/nsc.md#nsc-georg) · `nsc-georg`
 - [Johannas Schleierträger](texte/nsc.md#nsc-wesen) · `nsc-wesen`
 
-## Hinweise · 50
+## Hinweise · 51
 
 [Alle Hinweise lesen](texte/hinweis.md)
 
@@ -120,6 +120,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [F07 · Clara und der öffentliche Titel](texte/hinweis.md#hw-f07) · `hw-f07`
 - [F08 · Georgs eindeutige Loyalität](texte/hinweis.md#hw-f08) · `hw-f08`
 - [F09 · Karte zur Bibliothek](texte/hinweis.md#hw-f09) · `hw-f09`
+- [F10 · Die geschwärzte Abschrift](texte/hinweis.md#hw-f10) · `hw-f10`
 - [G01 · Marianne kennt das Haus im genannten Dorf](texte/hinweis.md#hw-g01) · `hw-g01`
 - [G02 · Bestätigung durch den Kutscher](texte/hinweis.md#hw-g02) · `hw-g02`
 - [G03 · Johanna erinnert sich an den Schlag](texte/hinweis.md#hw-g03) · `hw-g03`
@@ -165,7 +166,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Beide müssen dem Loslassen zustimmen](texte/erkenntnis.md#er-loslassen) · `er-loslassen`
 - [Die Familie besitzt im genannten Dorf ein vertrautes Haus](texte/erkenntnis.md#er-haus) · `er-haus`
 
-## Gegenstände · 19
+## Gegenstände · 20
 
 [Alle Gegenstände lesen](texte/gegenstand.md)
 
@@ -186,6 +187,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Falkenrieds Transfer-Nachtgeflecht](texte/gegenstand.md#obj-nacht-prof) · `obj-nacht-prof`
 - [Aufzeichnung zum verbundenen Fangexemplar](texte/gegenstand.md#obj-transfer) · `obj-transfer`
 - [Aufzeichnungen zum Geschwisterversuch](texte/gegenstand.md#obj-versuch) · `obj-versuch`
+- [Geschwärzte Abschrift des Untersuchungsberichts](texte/gegenstand.md#obj-abschrift) · `obj-abschrift`
 - [Privater Brief an Clara](texte/gegenstand.md#obj-brief-clara) · `obj-brief-clara`
 - [Karte zur Bibliotheksablage](texte/gegenstand.md#obj-bibkarte) · `obj-bibkarte`
 

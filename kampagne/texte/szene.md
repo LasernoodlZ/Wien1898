@@ -150,13 +150,13 @@ ID: `raum-rabenau-salon` · übergeordnet: ort-rabenau
 
 ### beschreibung
 
-Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen.
+Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen. Emil war geschätzter Gast; Johanna war nie bei der Abendgesellschaft.
 
 ### proben
 
-Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+Vorschläge (unverbindlich), Details in session/PROBENVORSCHLAEGE.md. Aufrichtiges, diskretes Gespräch öffnet Schulden, Angebot und Falkenrieds Adresse ohne Probe.
 
-Optional Soziales + Überzeugen oder Etikette: Erfolg = offener über Emils Verluste. Deutlich misslungen: Gespräch endet; Kirchenspur führt unabhängig zu Falkenried.
+Optional Soziales + Überzeugen oder Etikette: Rabenau spricht offener und ausführlicher. Deutlich misslungen (Bloßstellung, Drohung): Gespräch endet; die Kirchenspur führt unabhängig zu Falkenried (S06).
 
 <a id="raum-rabenau-papiere"></a>
 
@@ -218,7 +218,7 @@ ID: `raum-kirchvorplatz` · übergeordnet: ort-kirche
 
 ### beschreibung
 
-Umfeld des späteren Abfahrtsbeobachtens. Ein Kutscher ist ein optionaler weiterer Ermittlungsansatz, keine immer anwesende Auskunftsperson.
+Umfeld des späteren Abfahrtsbeobachtens. Der Kutscher als Zeuge ist zurückgestellt (F21); keine Kutscher-Szene vorbereitet.
 
 <a id="raum-heller"></a>
 
@@ -246,11 +246,13 @@ ID: `raum-falkenried-empfang` · übergeordnet: ort-falkenried
 
 Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch.
 
+Empfang (Beschluss 17.12.2026): Ohne Anlass verweist das Haus auf einen Termin in einigen Tagen. Wird der Fall Emil/Johanna erwähnt, empfängt sie die Gruppe sofort.
+
 ### proben
 
-Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+Vorschläge (unverbindlich), Details in session/PROBENVORSCHLAEGE.md. Geschwärzte Abschrift (F10) ohne Probe auf gezielte Fragen.
 
-Optional Soziales + Menschenkenntnis: Die Figur merkt, dass sie mehr weiß. Kein Geständnis.
+Optional Soziales + Menschenkenntnis: Die Figur merkt, dass sie beschönigt und mehr weiß. Nachhaken bleibt höflich-bestimmt abgewiesen; keine Offenlegung durch eine einzelne Probe. Kein Geständnis.
 
 <a id="raum-falkenried-bib"></a>
 
@@ -302,11 +304,11 @@ ID: `raum-land-stube` · übergeordnet: ort-land
 
 ### beschreibung
 
-Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf.
+Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf. Angriffe des Wesens erst beim Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen. Optionaler Ausklang bei den Leitners siehe session/FINALE.md.
 
 ### proben
 
-Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+**Vereinbarte Szenenregel (Nico, 17.12.2026), keine allgemeine How-to-be-a-Hero-Regel:** Ob eine Figur das Wesen sieht, wird je Figur einzeln gewürfelt, Grundchance 70 %. Nach Erfolg bleibt es für diese Figur sichtbar. Erneute Versuche sind erlaubt. Eine passende Fähigkeit darf berücksichtigt werden; ein fester Bonus oder eine Verrechnung ist nicht beschlossen. Die Aufmerksamkeit des Wesens spielt für die Wahrnehmung eine Rolle, es kann gezieltes Ansprechen oder Suchen aber nicht bewusst vollständig abblocken.
 
-Optional Soziales + Einfühlungsvermögen: Johanna spricht früher über den Abend. Keine Probe ersetzt das beiderseitige freiwillige Loslassen.
+Vorschläge (unverbindlich): Optional Soziales + Einfühlungsvermögen, damit Johanna früher über den Abend spricht. Keine Probe ersetzt das beiderseitige freiwillige Loslassen. Details in session/PROBENVORSCHLAEGE.md.
 

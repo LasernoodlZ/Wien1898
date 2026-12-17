@@ -11,7 +11,7 @@ Stand: 17.12.2026. Bestehende Quellen und vorbereitete Ausweichwege. **Neue Text
 | Freiwillige beiderseitige Heimkehr ist möglich | S04b; H03 (Herkunftsnotiz bei Heller) | Zwei erreichbare Fundorte, nicht automatisch zwei unabhängige Autoren. |
 | Fangritual und zwei Stimmen | S05, F03 oder F04 | Ein gestohlener Anhänger liefert die mündliche Unterweisung nicht automatisch. |
 | Fassung der Professorin ist ein Transfer | F05 | Nicht aus F02 oder einem Wegweiser automatisch ableiten. |
-| Johanna ist ins Umland gefahren | S09 ab Mittag, optional G02 | Dorf ist noch nicht das konkrete Haus und die Mitteilung keine Ankunftsbestätigung. |
+| Johanna ist ins Umland gefahren | S09 ab Mittag (G02 zurückgestellt) | Dorf ist noch nicht das konkrete Haus und die Mitteilung keine Ankunftsbestätigung. |
 | Im Dorf liegt ein vertrautes Familienhaus | G01 | Marianne antwortet auf passende Fragen ehrlich; keine künstliche Sperre. |
 
 ## Vorbereitete Warnformulierungen
@@ -54,27 +54,17 @@ Damit gibt es einen zweiten **erreichbaren Fundort**. Es ist nicht automatisch e
 
 ## Gretes Mittagsnachricht tatsächlich zustellen
 
-Grete ist eine Zeugin mit begrenztem Wissen, kein Ereignis mit automatischer Reichweite. Vor Mittag keine Beobachtung ausspielen. Das App-Ereignis erinnert die SL, nicht die Figuren.
+**Beschluss 17.12.2026 (Issue #21):** Die Familie Leitner hat bereits in der Pfarre nach Johanna gefragt. Grete meldet ihre Beobachtung ab Mittag deshalb in jedem Fall an die Eltern. Das App-Ereignis erinnert die SL, nicht die Figuren. Vor Mittag keine Beobachtung ausspielen.
 
-### Wenn die Gruppe bei Grete ist
+- **Gruppe ist bei Grete:** S09 direkt erzählen. „Ich kann nicht sicher sagen, ob es Johanna war“ bewahrt die Grenze der Beobachtung.
+- **Gruppe kehrt zu den Leitners zurück:** Die Eltern geben Gretes Nachricht weiter.
+- **Gruppe kehrt nicht zurück:** Am Abend erreicht sie zum passenden Zeitpunkt ein Bote der Eltern. Er findet sie plausibel über Orte, die sie tatsächlich besucht hat (etwa durch Nachfragen dort), nicht über den App-Schauplatz.
 
-Direkt nach der Beobachtung S09 erzählen. Ihr „Ich kann nicht sicher sagen, ob es Johanna war“ bewahrt die Grenze der Beobachtung. Erst nach Mitteilung als erzählt markieren.
-
-### Wenn die Gruppe vorher nach Johanna gefragt hat und weitergezogen ist
-
-Grete lässt die vorhandene Nachricht an die Familie Leitner bringen. Weiterleitung nur an einen wirklich bekannten oder verabredeten Aufenthaltsort. **Vorbereitungsvorschlag für den Einstieg:** Die Eltern bieten an, Nachrichten aufzubewahren; eine Rückkehr oder ein weiterer Kontakt kann vereinbart werden. Keine Zusage der Figuren voraussetzen.
-
-Ist die Gruppe nicht erreichbar, bleibt die Nachricht bei den Eltern, bis ein plausibler Kontakt entsteht. Kein Bote findet sie allein aufgrund des aktuellen App-Schauplatzes. Die SL kann bei einem tatsächlich stattfindenden Kontakt an das vereinbarte Nachfragen erinnern.
-
-### Wenn die Gruppe Grete vorher nicht getroffen hat
-
-Sie hat keinen Anlass, gerade diesen unbekannten Figuren eine Nachricht hinterherzusenden. Ihre Beobachtung bleibt ab Mittag bei ihr erfragbar. Die Spur nach St. Severin aus der Blumenhandlung bleibt offen. Einen Grund für einen späteren Kirchenbesuch aus bereits vorhandenen Fragen entwickeln, keinen neuen Pflichtzeugen erfinden.
-
-Geht die Gruppe keiner dieser Spuren nach, ist eine automatische Zustellung nicht vorbereitet. Das ist eine ehrliche Grenze des aktuellen Netzes; ein zusätzlicher unabhängiger Abfahrtszeuge ist nicht stillschweigend eingeführt. F08 ist für diesen Fall noch nicht vollständig abgesichert.
+Damit ist die Zielortspur auch ohne vorherigen Grete-Kontakt abgesichert (F08).
 
 ### Von Dorf zu Haus
 
-Nach Mitteilung des Dorfnamens kann G01 bei Marianne das Familienhaus zuordnen. G02 ist optionale Bestätigung nach tatsächlichem Auffinden des Kutschers. Ohne solche Gespräche wird die Zielortmarkierung nicht als Spielerwissen behandelt. Falkenried erhält aus keinem dieser Schritte automatisch Kenntnis.
+Nach Mitteilung des Dorfnamens kann G01 bei Marianne das Familienhaus zuordnen. Der Kutscher (G02) ist für diese Vorbereitung zurückgestellt (F21). Ohne solche Gespräche wird die Zielortmarkierung nicht als Spielerwissen behandelt. Falkenried erhält aus keinem dieser Schritte automatisch Kenntnis.
 
 ## Gedankliche Gegenproben
 
@@ -86,5 +76,5 @@ Nach Mitteilung des Dorfnamens kann G01 bei Marianne das Familienhaus zuordnen. 
 | Professorin erhält Ort, Gruppe lehnt Obhut ab | Sie kennt nur die mitgeteilten Angaben. Ablehnung löst keinen verpflichtenden Kampf aus. |
 | Professorin erhält keinen Ort | Kein Auftritt beim Haus. |
 | Kirche früh verlassen, später Kontakt zu Eltern | Nachricht kann nach Mittag dort vorliegen; keine vorzeitige Beobachtung. |
-| Weder Grete noch Familie später kontaktiert | Zielortspur noch nicht zuverlässig zugestellt; nicht als gelöst abhaken. |
+| Weder Grete noch Familie später kontaktiert | Abends Bote der Eltern über tatsächlich besuchte Orte (Beschluss 17.12.2026). |
 | Gruppe will das Wesen trotz Träne töten | Die Träne schützt nicht; bekannte Warnung vor Vollzug deutlich erinnern. |

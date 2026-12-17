@@ -388,7 +388,7 @@ nsc-prof
 
 ### beschreibung
 
-Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten.
+Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten. Sie nennt es ein Verfahren, um Johanna zu helfen, und spricht nicht von Fang, Gefangenschaft oder Transfer; tatsächliche Wirkung siehe Regeln (SL) und F05.
 
 ### regeln
 
@@ -429,6 +429,16 @@ sei dir verschlossen.
 
 Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
 
+Beschluss Nico, 17.12.2026 (Issue #21): Spielerfelder nennen nur den angegebenen Zweck. Transferwirkung bleibt SL-Wahrheit, ermittelbar über F05.
+
+### spielername
+
+Anhänger der Professorin
+
+### spielertext
+
+Ein fein geflochtener Anhänger, den die Professorin als Hilfe für Johanna mitgibt, mit ihren Anwendungsunterlagen.
+
 <a id="obj-transfer"></a>
 
 ## Aufzeichnung zum verbundenen Fangexemplar
@@ -457,6 +467,36 @@ raum-falkenried-labor
 
 Private Aufzeichnungen zum Geschwisterversuch. Inhaltlicher Kenntnisstand nach dem dokumentierten Beschluss vom 16.12.2026 geklärt: Falkenried bemerkte die fortbestehende Bindung, verschwieg sie und entließ die Geschwister zur Beobachtung. Belege siehe [[F06 · Versuchsunterlagen zu den Geschwistern]]. Datum, Versuchsanordnung, technische Einzelheiten und endgültiger Handout-Wortlaut bleiben offen.
 
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Die Professorin gibt nur eine geschwärzte Abschrift heraus (obj-abschrift, F10). Dieses Original bleibt zurückgehalten und erfordert eigenes Vorgehen.
+
+<a id="obj-abschrift"></a>
+
+## Geschwärzte Abschrift des Untersuchungsberichts
+
+ID: `obj-abschrift` · übergeordnet: –
+
+### fundort
+
+nsc-prof
+
+### beschreibung
+
+Von der Professorin vorbereitete Abschrift ihres Berichts über die Untersuchung der Geschwister, mit blickdichten Schwärzungen. Belegt die gemeinsame Untersuchung und zeigt sichtbar, dass Inhalte zurückgehalten werden. Verrät weder fortbestehende Bindung noch mangelnde Aufklärung oder Verharmlosung. Original: obj-versuch.
+
+### spielername
+
+Geschwärzter Untersuchungsbericht
+
+### spielertext
+
+Eine saubere Abschrift auf gutem Papier. Mehrere Stellen sind mit dicken schwarzen Balken unkenntlich gemacht.
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Abschrift und Original getrennt halten: Die Wahrheit steht nur in hw-f06/obj-versuch (SL). Die Schwärzungen sind echte Balkenzeichen ohne hinterlegten Text; nichts lässt sich markieren oder kopieren. Begründung der Professorin: vertrauliche persönliche Angaben, sinngemäß ärztliche Verschwiegenheit (ihre Behauptung, keine juristische Feststellung).
+
 <a id="obj-brief-clara"></a>
 
 ## Privater Brief an Clara
@@ -479,9 +519,17 @@ ID: `obj-bibkarte` · übergeordnet: –
 
 ### fundort
 
-raum-falkenried-empfang
+raum-falkenried-labor
 
 ### beschreibung
 
-Karte/Verweis zur Bibliothek als unabhängige Spur zum alten Fangexemplar. Genaue Gestaltung und Fundposition sind noch offen. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben.
+Gewöhnliche Bestands- bzw. Karteikarte zwischen Falkenrieds Forschungsunterlagen. Führt zum Bestand mit dem alten Nachtgeflecht in der Bibliothek; verrät selbst weder Ritual- noch Transferwahrheit. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben.
+
+### spielername
+
+Karteikarte
+
+### spielertext
+
+Eine gewöhnliche Karteikarte aus einem Bestandsverzeichnis.
 

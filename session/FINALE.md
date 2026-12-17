@@ -18,6 +18,8 @@ Die vorhandene Ankunftsbeschreibung verwenden. Sie sagt ausdrücklich nicht, ob 
 
 **Spielziel:** Die Gruppe begegnet einer verängstigten Person mit eigener Entscheidung, nicht einer wartenden Gegnerin.
 
+**Johanna (Beschluss 17.12.2026):** Hält deutlich Abstand, ist stark verängstigt, paranoid und ratlos über ihren Zustand. Erschöpft, achtet auf Türen und Fenster, blickt wiederholt zu einer scheinbar leeren Stelle, wo sie das Wesen sieht. Bekannte Gesichter schaffen kein sofortiges Vertrauen.
+
 Sprechvorschlag für Johanna: „Seid ihr wegen Emil hier?“ Eine Erklärung, dass die Eltern sie suchen oder dass die Gruppe helfen möchte, eröffnet das Gespräch. Ein glaubwürdiges Anliegen zählt; kein bestimmter Satz und keine einzelne Pflichtprobe.
 
 Bei aggressivem Betreten zunächst sichtbar machen, dass sie sich bedroht fühlt. Nicht allein für eine ungeschickte Formulierung einen unumkehrbaren Ausgang auslösen.
@@ -25,6 +27,8 @@ Bei aggressivem Betreten zunächst sichtbar machen, dass sie sich bedroht fühlt
 ## 2. Johannas Bericht
 
 G03 verwenden, wenn die Gruppe nach der Konfrontation fragt und ihre Angst ernst nimmt. Sie erinnert sich an Emils Rettungsversuch und ihren eigenen Schlag. Sie wollte ihn nicht töten. Die genaue Tatwaffe bleibt offen; nicht in dieser Szene beiläufig festlegen.
+
+Bei Vertrauen kann sie sagen, dass sie die Bindung lösen möchte, aber Angst um sich und um das Wesen hat. Die sichere Durchführung kennt sie nicht.
 
 Sie weiß nur, was sie erlebt hat. Falkenrieds geheime Aufzeichnungen, Transfertechnik und kosmische Regeln erzählt sie nicht als plötzliches Expertenwissen.
 
@@ -41,9 +45,11 @@ Sie weiß nur, was sie erlebt hat. Falkenrieds geheime Aufzeichnungen, Transfert
 
 Wenn sich Aufmerksamkeit auf die Anwesenheit richtet, seine bestehende Erscheinung beschreiben: hohe schmale Gestalt, durchscheinende Haut und der offene Brustraum mit leuchtenden blumenartigen Organen. Bei Zuwendung Entfaltung; groteske Schönheit statt bloßer Monsterenthüllung.
 
+**Sichtbarkeit:** vereinbarte Szenenregel, je Figur einzeln 70 %, nach Erfolg dauerhaft für diese Figur, erneute Versuche erlaubt (Details [SPIELLOGIK](SPIELLOGIK.md)).
+
 G04 über Johanna vermitteln: Es hat Angst, will überleben und versteht das Fortgeschicktwerden als drohenden Verlust. Es spricht nicht frei hörbar mit der Gruppe.
 
-Die Spielleitung lässt Reaktionen lesbar werden: Zuwendung ermöglicht Kontakt; angekündigtes äußeres Kappen kann Abwehr auslösen. Keine erfundene unsichtbare Aggressionsleiste. Das Wesen muss nicht auf jedes Wort gleich reagieren.
+Die Spielleitung lässt Reaktionen lesbar werden: Zuwendung ermöglicht Kontakt. Angriff erst beim Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen; Anwesenheit, Fragen und Johannas Angst lösen keinen aus. Das Wesen ist körperlich anwesend und kann auch Menschen verletzen, die es nicht sehen. Keine erfundene unsichtbare Aggressionsleiste. Das Wesen muss nicht auf jedes Wort gleich reagieren.
 
 ## 4. Die Gruppe entscheidet
 
@@ -53,7 +59,7 @@ Voraussetzungen aus dem tatsächlich erworbenen Wissen prüfen: Beide müssen lo
 
 **Gesprächsfragen statt Passwort:** Will Johanna die Bindung beenden? Versteht das Wesen die angebotene Alternative? Ist auch seine Zustimmung erkennbar? Liegt die Absicherung bereit?
 
-Wenn eine Zustimmung fehlt, ist das Gespräch noch nicht abgeschlossen. Eine Probe kann nach gewähltem Regelwerk Unsicherheit behandeln; sie ersetzt keine fehlende Voraussetzung. Ohne Schutz nicht dieselbe sichere Wirkung behaupten.
+Wenn eine Zustimmung fehlt, ist das Gespräch noch nicht abgeschlossen. Kein zwingender sozialer Erfolgswurf; Proben unterstützen, kein einzelner Wurf ersetzt Zustimmung. Ohne Schutz nicht dieselbe sichere Wirkung behaupten.
 
 Beim geschützten beiderseitigen Loslassen kehrt das Wesen ohne zusätzliches Portal heim. Johanna bleibt unversehrt. Emil bleibt tot; die Rettung nimmt Johannas Trauer und den Ermittlungsbedarf nicht rückwirkend weg.
 
@@ -83,6 +89,8 @@ Nur verwenden, wenn die Gruppe ihr den tatsächlichen Ort mitgeteilt hat. Plausi
 
 **Sprechvorschlag:** „Sie braucht Ruhe und jemanden, der ihre Lage versteht. Lassen Sie mich Johanna in meine Obhut nehmen. Ich kann mich um sie kümmern und ihr helfen.“
 
+Ihr Verfahren bietet sie als Hilfe für Johanna an. Sie spricht dabei nie von Fang, Gefangenschaft oder Transfer in ihre Anlage.
+
 Ihre Haltung bleibt fürsorglich kontrollierend. Sie offenbart weder Forschungsschuld noch Transferfunktion ungefragt. Keine spontane Entführung oder zusätzliche bewaffnete Begleitung als bereits festgelegtes Ereignis ergänzen.
 
 | Gruppenreaktion | Spielbarer Umgang |
@@ -97,5 +105,16 @@ Ohne Ortsmitteilung entfällt dieser gesamte Auftritt am Haus. Es wird kein Ersa
 ## 6. Schlussbild und Nachbereitung
 
 Den gewählten Ausgang kurz ausspielen und jeder Figur eine Reaktion ermöglichen. Die Meldung an die Eltern ist eine Entscheidung der Gruppe, kein automatisches Happy End. Bei offenem Ausgang eine klare nächste Frage mitnehmen, zum Beispiel die Suche nach einer sicheren Lösung oder die Prüfung von Falkenrieds Angebot.
+
+## 7. Optionaler Ausklang bei den Leitners
+
+Kurz und nur, wenn die Spieler es spontan möchten. Keine Pflichtszene, kein Skript. Die Gruppe entscheidet, was sie den Eltern erzählt.
+
+| Ende | Möglicher Ausklang |
+|---|---|
+| Freiwillige Heimkehr | Rückkehr mit oder ohne Johanna, je nach ihrer Entscheidung. Erleichterung und Trauer um Emil zugleich. |
+| Gefangennahme | Johanna lebt; mit Träne unversehrt, ohne Träne verändert und bedrückt. Wer verwahrt den Anhänger? |
+| Tötung des gebundenen Wesens | Die Gruppe überbringt Johannas Tod. Ruhig, ohne Effekt; Raum für die Reaktion der Eltern. |
+| Offener Ausgang / Falkenrieds Obhut | Was sagt die Gruppe den Eltern über den Verbleib? Gute Brücke zum nächsten Abend. |
 
 Für die nächste Sitzung notieren: Johannas Zustand, Schicksal des Wesens, verwendetes Exemplar, Besitz der Träne, Falkenrieds tatsächlich erhaltene Informationen und noch offene Versprechen. Keine Vorgeschichte oder App-Freigabe ersetzt diese Spielnotizen.

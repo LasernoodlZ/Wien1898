@@ -14,6 +14,9 @@ Stand 17.12.2026, Claude (Issue #15). Spielerfelder (`spielername`, `spielertext
 | | | Vom Loslassen (hw-s04b) | Inhalt S04b wörtlich | Entwurf, F11 offen |
 | obj-nacht-kirche | Altes Nachtgeflecht | Anleitung und Wortlaut (hw-s05) | Inhalt S05, Überschrift „Begleittext – Entwurf“ → „Begleittext“ | Entwurf, F11 offen |
 | obj-herkunft | Alte Herkunftsnotiz | Notiz (hw-h03) | Beschluss F07 (Issue #17) | Text beschlossen |
+| obj-abschrift | Geschwärzter Untersuchungsbericht | Bericht (hw-f10) | Nicos Vorschlag, Schwärzungen als echte Balkenzeichen | Text beschlossen (Issue #21) |
+| obj-nacht-prof | Anhänger der Professorin | Anwendungsunterlagen (hw-f03) | Inhalt F03 ohne Anführungszeichen; kein Wort zu Fang/Transfer | Entwurf, F11 offen |
+| obj-bibkarte | Karteikarte | Karte (hw-f09) | Bestandskarte, beschlossen in Issue #21 | Text beschlossen |
 | obj-einladung | (bestand bereits) | Vorderseite, Rückseite | unverändert | unverändert |
 
 ## Datierung (Issue #19)

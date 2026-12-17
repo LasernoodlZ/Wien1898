@@ -734,7 +734,7 @@ er-geld
 
 ### bedingung
 
-Persönliches Gespräch, besonders abends; Diskretion glaubhaft machen.
+Aufrichtiges, diskretes Gespräch über Emil, besonders abends. Soziale Proben unterstützen; kein Pflichtwurf.
 
 ### inhalt
 
@@ -800,17 +800,19 @@ er-angebot
 
 ### bedingung
 
-Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.
+Aufrichtiges, diskretes Gespräch; nach Emils Begegnung mit von Falkenried fragen. Soziale Proben unterstützen; kein Pflichtwurf.
 
 ### inhalt
 
-„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“
+„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er freute sich, damit seine Spielschulden begleichen zu können.“
 
 ### notizen
 
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Rabenau kann weder den genauen Versuch noch dessen Folgen erklären.
+
+Beschluss Nico, 17.12.2026 (Issue #21): Emil berichtete Rabenau erst später vom Angebot. Falkenried kannte Johanna vorher nur aus Emils Erzählungen.
 
 <a id="hw-a05"></a>
 
@@ -832,7 +834,7 @@ er-kontakt
 
 ### bedingung
 
-Nach Kontaktmöglichkeit fragen oder entsprechende Korrespondenz einsehen.
+Rabenau nach der Professorin fragen, sobald Vertrauen besteht: Er nennt die Adresse oder zeigt die Karte. Alternativ Korrespondenz einsehen; keine Pflichtsuche.
 
 ### inhalt
 
@@ -844,7 +846,7 @@ Besuche nach Vereinbarung.
 
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Öffentlicher Titel ohne Clara. Noch keine reale Adresse festlegen.
+Öffentlicher Titel ohne Clara. Adresse fiktiv (F09).
 
 <a id="hw-s01"></a>
 
@@ -898,7 +900,7 @@ er-band
 
 ### bedingung
 
-Grete oder Konrad um passende Überlieferungen bitten und die Abhandlung lesen.
+Grete oder Konrad um passende Überlieferungen bitten (aufrichtiges Gespräch über Johanna genügt) und die Abhandlung lesen.
 
 ### inhalt
 
@@ -1324,6 +1326,8 @@ Ist die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezog
 
 Der App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. In der App als Ereignis [[Gretes Nachricht]] umgesetzt.
 
+Beschluss Nico, 17.12.2026 (Issue #21): Zustellung abgesichert: Die Familie hat bereits in der Pfarre gefragt; Grete meldet an die Eltern. Kehrt die Gruppe nicht zurück, erreicht sie am Abend ein Bote der Eltern über tatsächlich besuchte Orte. Ersetzt die frühere Lücke ohne vorherigen Grete-Kontakt.
+
 <a id="hw-h01"></a>
 
 ## H01 · Bestimmung des Fundstücks
@@ -1376,7 +1380,7 @@ er-material
 
 ### bedingung
 
-Passendes Stück ansehen und erwerben oder auf andere plausible Weise bekommen.
+Passendes Stück ansehen und kaufen. Bei glaubwürdigem Anliegen auch als Leihgabe gegen Pfand (Höhe nach SL).
 
 ### inhalt
 
@@ -1391,6 +1395,8 @@ Nr. 1147 · 4 fl. 50 kr.
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Gegenstand ist beschaffbar. Das Etikett selbst erklärt keine Magie; die Verwendung stammt aus anderen Quellen. Lieferkette muss nicht ermittelt werden.
+
+Beschluss Nico, 17.12.2026 (Issue #21): Kauf zum Etikettpreis oder Leihgabe gegen Pfand. Herkunftsnotiz H03 bleibt unabhängig vom Kauf zugänglich.
 
 <a id="hw-h03"></a>
 
@@ -1514,7 +1520,7 @@ er-fang
 
 ### bedingung
 
-Johannas tatsächlichen Aufenthaltsort mitteilen; danach Gespräch mit der Professorin und Aushändigung ihres Exemplars. Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
+Johannas tatsächlichen Aufenthaltsort mitteilen; danach Gespräch mit der Professorin; nimmt die Gruppe ihre Hilfe an, gibt sie Exemplar und Anwendungsunterlagen mit. Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.
 
 ### inhalt
 
@@ -1558,6 +1564,43 @@ Professorin offenbart nicht freiwillig, dass ihr Exemplar in ihre Infrastruktur 
 Kombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein durch Diebstahl erworbener Anhänger allein ist keine automatisch mitgelieferte Anleitung.
 
 Mündliche Warnung am 17.12.2026 auf die vorbereitete Fassung aus session/HINWEISWEGE.md gebracht (Issue #13). Sachliche Unterweisung, kein Eingeständnis von Schuld oder Transfer.
+
+### abschnitt
+
+Anwendungsunterlagen
+
+### spielertext
+
+Zwei Menschen, zwischen denen bereits eine Beziehung besteht, müssen den Text gemeinsam sprechen. Legen Sie die Glasröhre vorher im selben Raum auf den Boden, eine Öffnung nach unten. Ohne sie riskieren Sie einen dauerhaften Schaden an Johannas Seele. Töten Sie das Wesen keinesfalls, solange es an sie gebunden ist. Dann stirbt Johanna – auch wenn die Röhre richtig liegt.
+
+**Erste Stimme**
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+**Zweite Stimme**
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+**Erste Stimme**
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+**Zweite Stimme**
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+**Gemeinsam**
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
 
 <a id="hw-f04"></a>
 
@@ -1795,17 +1838,97 @@ er-bibliothek
 
 ### bedingung
 
-Die Karte finden; eine Wahrnehmungsprobe kann nach Ermessen der SL Kontext liefern.
+Die Karte zwischen Falkenrieds Forschungsunterlagen finden; eine Wahrnehmungsprobe kann nach Ermessen der SL Kontext liefern.
 
 ### inhalt
 
-Noch kein endgültiger Wortlaut: Die Karte weist auf die Bibliothek und den Bestand mit dem alten Nachtgeflecht und seiner Anleitung.
+**Bestandskarte**
+
+Nachtgeflecht, älteres Original
+mit zugehöriger Anleitung
+Standort: Bibliothek
 
 ### notizen
 
-Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
+Beschluss Nico, 17.12.2026 (Issue #21): Normale Bestands-/Karteikarte bei den Forschungsunterlagen (Fundort jetzt raum-falkenried-labor statt Empfang). Führt nur zum Bestand, nicht automatisch zum Ritualwissen.
 
-Bewusst als offener Textentwurf übernommen. Fundposition und Gestaltung gemeinsam festlegen; keine neue fertige Rätselmechanik erfinden.
+### abschnitt
+
+Karte
+
+### spielertext
+
+**Bestandskarte**
+
+Nachtgeflecht, älteres Original
+mit zugehöriger Anleitung
+Standort: Bibliothek
+
+<a id="hw-f10"></a>
+
+## F10 · Die geschwärzte Abschrift
+
+ID: `hw-f10` · übergeordnet: –
+
+### art
+
+echt
+
+### fundort
+
+obj-abschrift
+
+### erkenntnis
+
+er-angebot
+
+### bedingung
+
+Die Professorin gezielt nach ihrer Beziehung zu den Geschwistern oder nach der Untersuchung fragen. Sie zeigt die Abschrift und lässt sie mitnehmen.
+
+### inhalt
+
+**Untersuchungsbericht – Emil und Johanna Leitner**
+**Leitung: Prof. Dr. Clara von Falkenried**
+
+*Abschrift*
+
+Beide Geschwister erschienen zum vereinbarten Termin. Die Vergütung wurde mit Herrn Leitner besprochen.
+
+Gegenstand der Untersuchung: ███████████████████
+
+Beobachtungen während der Durchführung: ███████████████████ ███████████████████
+███████████████████
+
+Im anschließenden Gespräch mit den Geschwistern wurde ███████████████████ ███████████████████.
+
+Beide verließen das Haus nach Abschluss der Untersuchung. Weitere Aufzeichnungen: ███████████████████
+
+### abschnitt
+
+Bericht
+
+### spielertext
+
+**Untersuchungsbericht – Emil und Johanna Leitner**
+**Leitung: Prof. Dr. Clara von Falkenried**
+
+*Abschrift*
+
+Beide Geschwister erschienen zum vereinbarten Termin. Die Vergütung wurde mit Herrn Leitner besprochen.
+
+Gegenstand der Untersuchung: ███████████████████
+
+Beobachtungen während der Durchführung: ███████████████████ ███████████████████
+███████████████████
+
+Im anschließenden Gespräch mit den Geschwistern wurde ███████████████████ ███████████████████.
+
+Beide verließen das Haus nach Abschluss der Untersuchung. Weitere Aufzeichnungen: ███████████████████
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Fiktionaler Handouttext nach Nicos Vorschlag, ohne neue Versuchstatsachen. Keine Daten, keine Technik. Die belastenden Originalnotizen (F06) erfordern eigenes Vorgehen der Gruppe.
 
 <a id="hw-g01"></a>
 
@@ -1869,7 +1992,7 @@ Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
 
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Optionale Bestätigung, kein notwendiger Flaschenhals. Absetzpunkt Wegkapelle am Dorfrand von Lindenhain (Beschluss F09, 17.12.2026). Person und Auffindbarkeit noch offen (F21); nicht als bereits anwesenden Zeugen im Haus behandeln.
+Optionale Bestätigung, kein notwendiger Flaschenhals. Absetzpunkt Wegkapelle am Dorfrand von Lindenhain (Beschluss F09, 17.12.2026). Zurückgestellt (F21, Beschluss 17.12.2026): für diese Vorbereitung nicht ausgespielt; nicht als bereits anwesenden Zeugen im Haus behandeln.
 
 <a id="hw-g03"></a>
 
@@ -1923,7 +2046,7 @@ er-band
 
 ### bedingung
 
-Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.
+Johanna als Vermittlerin ansprechen. Sichtbarkeit nach der Szenenregel der Stube (je Figur 70 %).
 
 ### inhalt
 

@@ -1,5 +1,11 @@
 # Änderungen
 
+## 17.12.2026 · Abschließende Inhaltsbeschlüsse (Issue #21)
+
+- Rabenau, Heller, St. Severin, Falkenried, Johanna/Wesen, Grete/Bote, Bibliothekskarte und Kutscher nach Nicos Beschlüssen in 27 Einträgen angepasst; neu: geschwärzte Abschrift (obj-abschrift, hw-f10).
+- Sichtbarkeitsregel (je Figur 70 %) als vereinbarte Szenenregel in raum-land-stube, SPIELLOGIK, FINALE, Spickzettel. Optionaler Ausklang in FINALE.md.
+- F08, F18 erledigt; F21 zurückgestellt; F11, F12, F17, F19, F22 mit Nachweis in Arbeit. Nur Repository, keine Freigaben.
+
 ## 17.12.2026 · Einstieg und Probenvorschläge (Issue #20)
 
 - Neu: session/EINSTIEG.md (Ablauf, Einladung, fester Einstieg, Spickzettel Elterngespräch) und session/PROBENVORSCHLAEGE.md (Grundsätze, Vorschläge je Szene).

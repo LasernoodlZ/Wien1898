@@ -44,6 +44,7 @@ Danach übernimmt Marianne, wenn gefragt: „Was ihr braucht, bezahlen wir. Ihr 
 | Wie standen die Geschwister zueinander? | L02: gutes Verhältnis, auch mal Streit; Emil war Hannas erster Vertrauter. |
 | Wo arbeiten die beiden? | Emil in seiner eigenen Buchbinderei, wo Franz Moser arbeitet → Spur **Buchbinderei**. Hanna in der Blumenhandlung Kern → Spur **Blumenhandlung**. |
 | Familienbesitz, Orte von früher? | G01 nur bei passender Frage oder nach dem Dorfnamen: das Haus von Mariannes Eltern in Lindenhain. |
+| Haben Sie schon gesucht? | Sie haben bereits in der Pfarre St. Severin nach Johanna gefragt (Beschluss 17.12.2026). |
 | Kosten, Zimmer, Unterlagen | Auslagen werden übernommen; Emils und Johannas Zimmer dürfen durchsucht, relevante Unterlagen mitgenommen werden. |
 
 **Die Eltern wissen nicht:** was in der Nacht genau geschah, etwas über das Wesen, über Falkenried oder Emils Schulden. Johannas Versuch, Reiter zu erreichen (L05), kennen sie nicht.
