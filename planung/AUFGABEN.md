@@ -304,6 +304,8 @@ Buchbinderei zuerst, Blumenhandlung zuerst, Kirche früh/verpasst, Falkenried ge
 
 **Bezug:** `hw-s04b`, `hw-s09`, `hw-f03`
 
+**Nachweis:** 17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert.
+
 ## F24 · Ausweichmaterial bereitlegen
 
 - [ ] **P1 · Organisation · offen**
@@ -315,6 +317,8 @@ Wichtige Texte, Regelzettel und Ritualanleitung außerhalb der App lesbar halten
 **Abhängigkeiten:** F03, F19
 
 **Bezug:** Organisation / allgemeine Vorbereitung
+
+**Nachweis:** 17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert.
 
 ## F25 · Ton und Grenzen der Gruppe absprechen
 

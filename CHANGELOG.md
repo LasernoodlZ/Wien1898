@@ -1,5 +1,9 @@
 # Änderungen
 
+## 17.12.2026 · Prüfbericht und Übernahmepaket (Issue #16)
+
+- dokumentation/PRUEFBERICHT-2026-12-17-claude.md: Prüfungen, offene Inhalte, Übernahmeanleitung, Änderungsliste nach ID. Kein App-Eingriff, kein Gerätetest.
+
 ## 17.12.2026 · Inventarentwürfe (Issue #15)
 
 - Spielername/-text für sechs Fundstücke und Abschnittstitel/Spielertexte ihrer Hinweise vorbereitet (Übersicht session/entwuerfe/F19-inventar.md). Heft und Taschenkalender ohne Spielertext, bis Kalenderdaten entschieden sind. Keine Freigaben, F19 in_arbeit.
