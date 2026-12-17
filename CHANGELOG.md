@@ -1,5 +1,10 @@
 # Änderungen
 
+## 18.12.2026 · Mac-App auf Repository-Inhalt aktualisiert
+
+- Über die Aktualisierungsfunktion der App übernommen: 4 neue und 72 geänderte Einträge sowie der Überblick. 0 Konflikte, 0 Löschungen. Spielstand, Sitzung und Markerpositionen bleiben erhalten.
+- Protokoll und Prüfungen A01–A10 im Nachtrag zu dokumentation/GERAETETEST-2026-12-17-mac.md. Befund: Der Markdown-Weg rundet Markerpositionen, deshalb wurde die JSON-Quelle verwendet. Keine Live-Daten im Repository.
+
 ## 17.12.2026 · GERÄTETEST MacBook und iPad (F15)
 
 - Neu: dokumentation/GERAETETEST-2026-12-17-mac.md mit Einrichtung auf dem Mac, Übernahme des Windows-Spielstands und 18 gekennzeichneten Prüfpunkten (bestanden auf dem Gerät, bestanden technisch, eingeschränkt, offen, fehlt).

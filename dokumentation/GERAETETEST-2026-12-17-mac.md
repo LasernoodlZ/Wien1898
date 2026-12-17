@@ -24,7 +24,7 @@ Durchgeführt am 17.12.2026 abends von Nico (Bedienung der Geräte) und Claude C
 | Tragbarer externer Monitor | in diesem Test **nicht verwendet** |
 | Quellstand | Branch `claude/project-thread-nzn3hw` (PR #18), Commit `fc1f0bd`, lokal als Branch `setup-mac`. PR #18 wurde nicht zusammengeführt. |
 | Laufzeit | Node.js 26.15.1, npm 11.21.3, Electron 42.11.18 (arm64) |
-| Abenteuer in der App | `98fe981f00e5`, **rev 98**, 159 Einträge, vom Windows-PC übernommen. Der neuere Repository-Inhalt (rev 103, 163 Einträge) ist **noch nicht** eingespielt. |
+| Abenteuer in der App | Beim Test am 17.12.: `98fe981f00e5`, rev 98, 159 Einträge, vom Windows-PC übernommen. **Seit 18.12. aktualisiert** auf den Repository-Inhalt (163 Einträge, App-rev 99), siehe [Nachtrag](#nachtrag--aktualisierung-auf-den-repository-inhalt-18122026). |
 
 ## Einrichtung auf dem Mac
 
@@ -94,8 +94,50 @@ Nur die Navigation auszublenden genügt nicht. Diese Erweiterung ist ein Vorschl
 
 ## Nächste Schritte
 
-1. Repository-Inhalt rev 103 über **„Aktualisieren“** mit Vorschau und Sicherung in die Mac-App übernehmen (Spielstand und Sitzung bleiben).
+1. ~~Repository-Inhalt rev 103 über „Aktualisieren“ in die Mac-App übernehmen.~~ Erledigt am 18.12.2026, siehe Nachtrag.
 2. G12 bis G16 am Gerät durchgehen, besonders das Spielerfenster auf dem iPad sowie Freigabe und Rücknahme von Marker und Fundstück.
 3. F16: Startzustand für Freitag festlegen (Sitzung, Tageszeit, Anfangsort, nur beabsichtigte Freigaben) und eine Sicherung anlegen.
 4. Entscheiden, ob vor dem Abend ein eingeschränkter Spielerzugang für Safari gebaut wird oder die Spieler nur über Sidecar und Pencil mitlesen.
 5. G17: Externen Monitor anschließen und das Spielerfenster dorthin verschieben, falls er statt des iPads die Karte zeigen soll.
+
+## Nachtrag · Aktualisierung auf den Repository-Inhalt (18.12.2026)
+
+> **Art:** technische Übernahme und Prüfung durch Claude Code auf dem MacBook, kein neuer Gerätetest. Am Bildschirm wurde nichts geprüft.
+
+**Quellstand:** Programmcode und Inhalt aus `311c4e6` (PR #25), der direkt auf PR #18 (`fc1f0bd`) aufbaut. Am 18.12. um 00:05 Uhr gab es keine neueren Commits. Kein PR wurde zusammengeführt. Der App-Code ist unverändert gegenüber dem Gerätetest, der Arbeitsordner hatte keine lokalen Änderungen.
+
+**Ablauf:**
+1. Datenordner der App vorher vollständig gesichert, außerhalb des Repositorys und mit SHA-256-Prüfsummen. Die Kopie ist identisch zum Original.
+2. Basis geprüft: Die SHA-256 der Mac-Abenteuerdatei stimmt mit `sha256Original` in `dokumentation/quellenstand.json` überein (`41febcb3…`). Seit der Repository-Erstellung gab es also keine lokalen Bearbeitungen.
+3. Vorschau mit dem Code der App erzeugt: `VALIDATE.validate` und `VALIDATE.diffUpdate`, wie die Oberfläche es beim Aktualisieren tut. Als Exportzeitpunkt galt der Basisstand `2026-12-16T23:26:30.753Z`, damit spätere lokale Änderungen als Konflikt erscheinen würden.
+4. Übernahme über `POST /api/adventures/98fe981f00e5/update` mit der Standardauswahl der Oberfläche: alle neuen Einträge, alle konfliktfreien Änderungen, der Überblick und keine Löschungen. Der Server legte vorher selbst `sicherungen/98fe981f00e5-vor-aktualisierung-2026-12-17T23-06-58-595Z.json` an.
+
+**Vorschau:**
+
+| | |
+|---|---|
+| Neu | 4: `obj-herkunft`, `obj-abschrift`, `hw-h03`, `hw-f10` |
+| Geändert | 72 Einträge, alle über die ID zugeordnet, **0 Konflikte** |
+| Unverändert | 87, darunter die Karte mit allen Markerpositionen |
+| Fehlt in der Datei | 0, es wurde nichts gelöscht |
+| Überblick | 8 Felder |
+| Prüfmeldungen | 31 Hinweise (Quellenempfehlungen), keine Fehler oder Korrekturen |
+
+**Befund – Markdown-Weg ist für die Karte verlustbehaftet:** Wird die Lesefassung `kampagne/ABENTEUER.md` statt der JSON-Quelle eingelesen, rundet der Markdown-Leser die Markerpositionen (z. B. 0,5196 → 0,52). Die Karte erschiene dann als geändert, und alle 9 Marker würden leicht verschoben. Daneben weichen Leerzeichen und leere Felder ab. Deshalb wurde **`kampagne/wien-1898.json`** übernommen. Für künftige Aktualisierungen gilt: JSON-Quelle verwenden oder die Karte in der Vorschau abwählen.
+
+**Ergebnisse:**
+
+| Nr. | Prüfung | Ergebnis | Nachweis |
+|---|---|---|---|
+| A01 | Inhalt gleich Repository | **BESTANDEN · technisch** | 163 Einträge. Titel, Zuordnung und alle Felder stimmen bei allen Einträgen mit `kampagne/wien-1898.json` überein, der Überblick ebenso. App-rev 99, die App zählt eigene Speicherungen. |
+| A02 | Spielstand erhalten | **BESTANDEN · technisch** | Identisch zum Stand vor der Aktualisierung: Tageszeit „morgens“, `ort-leitner` bekannt und besucht |
+| A03 | Sitzungen erhalten | **BESTANDEN · technisch** | 1 Sitzung, 5 Mitschrift-Einträge, identisch |
+| A04 | Karte und Markerpositionen | **BESTANDEN · technisch** | Unverändert |
+| A05 | Medien | **BESTANDEN · technisch** | 8 Bildverweise, alle mit HTTP 200 ausgeliefert |
+| A06 | Freigaben | **BESTANDEN · technisch** | Spielerkarte nur „Haus Leitner“. Fundstücke 0, auch die 2 neuen Gegenstände sind nicht freigegeben. |
+| A07 | Speicherung nach Neustart | **BESTANDEN · technisch** | Server beendet, App über die Start-App neu gestartet, A01 bis A06 erneut bestanden |
+| A08 | App-Tests `npm test` | **BESTANDEN · technisch** | 78 von 78 |
+| A09 | Inhaltsprüfung `node scripts/check.cjs` | **BESTANDEN · technisch** | 163 Einträge, 0 Strukturprobleme, 0 Fehlschläge |
+| A10 | Sicherung vorhanden (Teil von G16) | **BESTANDEN · technisch** | Server-Sicherung vor der Aktualisierung und Tagessicherung in `app/data/sicherungen/`, dazu die externe Kopie. **Wiederherstellen ist weiter OFFEN.** |
+
+Die Geräteprüfungen G12 bis G18 bleiben unverändert offen.
