@@ -4,4 +4,4 @@ Automatisch aus allen Textfeldern erhoben; zusätzlich zur App-Prüfung, die vor
 
 | Eintrag | Feld | Angaben |
 |---|---|---|
-| A03 · Die offene Spielrechnung (`hw-a03`) | inhalt | `[Betrag]` |
+

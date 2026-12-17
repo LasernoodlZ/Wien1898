@@ -129,7 +129,7 @@
   {
     "id": "F09",
     "priority": "P0",
-    "status": "in_arbeit",
+    "status": "erledigt",
     "title": "Platzhalter konsistent schließen",
     "kind": "Inhalt",
     "action": "Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.",
@@ -146,7 +146,7 @@
       "hw-g02"
     ],
     "dependsOn": [],
-    "evidence": "17.12.2026, Claude: Nach Nicos Freigabe 17 von 18 Platzhalterfeldern in wien-1898.json geschlossen (siehe ENTSCHEIDUNGEN.md, Protokoll). Offen: [Betrag] in hw-a03; wartet auf Nicos Entscheidung."
+    "evidence": "17.12.2026, Claude nach Nicos Freigabe: alle 18 Platzhalterfelder in wien-1898.json geschlossen; planung/PLATZHALTER.md leer; check.cjs ohne Fehler. Protokoll in ENTSCHEIDUNGEN.md. Übernahme in die App steht aus."
   },
   {
     "id": "F10",

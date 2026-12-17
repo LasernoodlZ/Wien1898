@@ -102,7 +102,7 @@ Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachri
 
 ## F09 · Platzhalter konsistent schließen
 
-- [ ] **P0 · Inhalt · in_arbeit**
+- [x] **P0 · Inhalt · erledigt**
 
 Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.
 
@@ -112,7 +112,7 @@ Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Abse
 
 **Bezug:** `hw-b04`, `hw-a03`, `hw-a05`, `hw-s06`, `hw-s07`, `hw-s09`, `hw-h02`, `hw-f07`, `hw-g02`
 
-**Nachweis:** 17.12.2026, Claude: Nach Nicos Freigabe 17 von 18 Platzhalterfeldern in wien-1898.json geschlossen (siehe ENTSCHEIDUNGEN.md, Protokoll). Offen: [Betrag] in hw-a03; wartet auf Nicos Entscheidung.
+**Nachweis:** 17.12.2026, Claude nach Nicos Freigabe: alle 18 Platzhalterfelder in wien-1898.json geschlossen; planung/PLATZHALTER.md leer; check.cjs ohne Fehler. Protokoll in ENTSCHEIDUNGEN.md. Übernahme in die App steht aus.
 
 ## F10 · Einstieg und Auftrag spielbereit machen
 

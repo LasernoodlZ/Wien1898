@@ -861,7 +861,7 @@ Führt zu: Emil verschwieg Spielverluste
 Bedingung: Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen gelangen.
 
 ## Inhalt
-Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].
+Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von 1.000 Gulden.
 
 Ausgleich bis Monatsende.
 
@@ -870,7 +870,7 @@ E. Leitner
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Betrag, Datierung und genaue Rechtsform offen. Keine historische Vertragsbehauptung.
+Betrag 1.000 Gulden (Nico, 17.12.2026), etwa zwei Jahreseinkommen eines Handwerkers; fällig bis Monatsende. Genaue Rechtsform offen. Keine historische Vertragsbehauptung.
 
 # Hinweis: A04 · Das Angebot der Professorin
 ID: hw-a04

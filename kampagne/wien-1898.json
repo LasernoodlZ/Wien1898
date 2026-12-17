@@ -1792,12 +1792,12 @@
         "fundort": "obj-schuld",
         "erkenntnis": "er-geld",
         "bedingung": "Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen gelangen.",
-        "inhalt": "Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].\n\nAusgleich bis Monatsende.\n\nE. Leitner",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBetrag, Datierung und genaue Rechtsform offen. Keine historische Vertragsbehauptung."
+        "inhalt": "Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von 1.000 Gulden.\n\nAusgleich bis Monatsende.\n\nE. Leitner",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBetrag 1.000 Gulden (Nico, 17.12.2026), etwa zwei Jahreseinkommen eines Handwerkers; fällig bis Monatsende. Genaue Rechtsform offen. Keine historische Vertragsbehauptung."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:44:00.462Z"
+      "updated": "2026-12-17T01:11:38.671Z"
     },
     {
       "id": "hw-a04",
