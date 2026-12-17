@@ -2,18 +2,19 @@
   {
     "id": "F01",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Teilnehmer, Sprache und Abendziel festlegen",
     "kind": "Organisation",
     "action": "Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbedarf, Startzeit, Dauer und Abschluss versus Auftakt bestätigen.",
     "acceptance": "Gruppengröße, Sprache, Beginn, Dauer und gewünschter Abschluss sind in session/abendplan.md festgehalten.",
     "references": [],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude (Issue #20, Beschluss Nico): fünf Spieler, Deutsch, mehrere Abende möglich in session/abendplan.md. Offen: Beginn und Dauer."
   },
   {
     "id": "F02",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Charaktere und Verbindung zur Familie vorbereiten",
     "kind": "Organisation",
     "action": "Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und Beziehung innerhalb der Gruppe festlegen. Aktuell gibt es keine SC-Einträge.",
@@ -23,12 +24,13 @@
     ],
     "dependsOn": [
       "F01"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20, Beschluss Nico): Vorlagen/eigene Figuren, gemeinsame Werteverteilung, Bekanntschaftsgrad festgehalten (EINSTIEG.md). Bögen liegen nicht im Repository."
   },
   {
     "id": "F03",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Regelwerk und kurze Einführung vorbereiten",
     "kind": "Organisation",
     "action": "How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Proben, Zusammenarbeit und Konflikte vorbereiten.",
@@ -36,7 +38,8 @@
     "references": [],
     "dependsOn": [
       "F02"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20): How to be a Hero verbindlich; Probenvorschläge in session/PROBENVORSCHLAEGE.md. Kurzer Regelzettel und Bögen noch offen."
   },
   {
     "id": "F04",
@@ -157,7 +160,7 @@
   {
     "id": "F10",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Einstieg und Auftrag spielbereit machen",
     "kind": "Inhalt",
     "action": "Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturieren. Drei Startspuren klar anbieten, ohne eine Reihenfolge vorzuschreiben.",
@@ -171,7 +174,8 @@
       "F01",
       "F02",
       "F03"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20): session/EINSTIEG.md mit Ablauf, Einladungs- und Einstiegswortlaut (Vorschläge) und Spickzettel für das Elterngespräch nach bestätigten Entscheidungen. Wartet auf Durchsicht durch Nico."
   },
   {
     "id": "F11",
@@ -239,7 +243,7 @@
   {
     "id": "F14",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Zeitbudget und Zwischenabschluss vorbereiten",
     "kind": "Organisation",
     "action": "Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun Orte erzwingen. Falls Finale nicht erreicht: passenden Zwischenabschluss anbieten.",
@@ -249,7 +253,8 @@
       "F01",
       "F10",
       "F12"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20): abendplan.md um Mehrabend-Beschluss ergänzt; Pause, Kontrollpunkt und Schlussmöglichkeit vorhanden. Offen: Beginn, Dauer, konkreter Zwischenabschluss."
   },
   {
     "id": "F15",

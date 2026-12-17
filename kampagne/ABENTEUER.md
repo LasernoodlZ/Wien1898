@@ -1,7 +1,7 @@
 # Abenteuer: Wien 1898 · Der Fall Leitner
 Exportiert: 2026-12-16T23:41:18.675Z
-Regelwerk: How to be a Hero (favorisiert; Vorbereitung regelneutral)
-Gruppe: 3–5 Personen; derzeit 5. Anfänger, erste Sitzung 3–5 Stunden.
+Regelwerk: How to be a Hero (verbindlich, Beschluss Nico 17.12.2026). Proben über Handeln, Wissen, Soziales; Vorschläge in session/PROBENVORSCHLAEGE.md.
+Gruppe: 5 Spieler, Deutsch, Anfänger. Fünf Vorlagen vorhanden, eigene Figuren erlaubt; Werte verteilt die Gruppe gemeinsam. Der Fall darf mehrere Abende dauern; Abschluss am ersten Abend möglich, kein erzwungenes Tempo (Beschluss 17.12.2026).
 Ton: Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik. Herbststimmung als Szenengestaltung: kühler, feuchter Oktobermorgen, gefallenes Laub auf dem Pflaster, gedämpftes Licht, Regenflecken auf Mänteln. Keine Behauptung über das historische Wetter und ohne Auswirkung auf Mechaniken.
 Tageszeiten: morgens, vormittags, mittags, nachmittags, abends, nachts
 
@@ -51,12 +51,22 @@ Schauplatz: Wohn- und Geschäftshaus Leitner
 ## Beschreibung
 Die Eltern empfangen die befreundete Gruppe. Die Stube vermittelt die Leere nach Emils Tod. Der Zustand ist kein zusätzliches kriminaltechnisches Rätsel. Die Eltern waren bei der Tat nicht anwesend.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Keine Probe nötig: Eltern erzählen offen. Optional Soziales + Einfühlungsvermögen für ein ruhigeres Gespräch.
+
 # Szene: Emils Zimmer
 ID: raum-emil
 Schauplatz: Wohn- und Geschäftshaus Leitner
 
 ## Beschreibung
 Einbandentwürfe und persönliche Arbeitsunterlagen. Arbeitskalender und Bertas Nachricht öffnen Buchbinderei und Blumenhandlung. Hier liegt keine Rabenau-Einladung.
+
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Ohne Probe: Kalender und Bertas Brief werden gefunden. Optional Wissen + Wahrnehmung: schneller.
 
 # Szene: Johannas Zimmer
 ID: raum-johanna
@@ -103,6 +113,11 @@ Schauplatz: Buchbinderei Emil Leitner
 ## Beschreibung
 Hinterer Schreib- und Lagerbereich mit Emils privaten Papieren, Beobachtungsheft und Einladung. Moser schützt die Unterlagen der Kunden.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Überzeugen bei Moser: Erfolg = Einsicht allein; Fehlschlag = Moser bleibt dabei oder fragt erst bei den Leitners. Einladung umdrehen ohne Probe.
+
 # Schauplatz: Blumenhandlung Kern
 ID: ort-blumen
 Kurz: Johannas Veränderung und ihr abgebrochener Kontakt zu St. Severin.
@@ -134,6 +149,11 @@ Schauplatz: Blumenhandlung Kern
 ## Beschreibung
 Bindetisch und Wasserstelle, dahinter kühles Lager und winziger Hof. Im schmalen Holzschrank befinden sich persönliche Fächer.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Einfühlungsvermögen bei Berta: Erfolg = sie bietet Hannas Fach selbst an; Fehlschlag = Herr Kern erlaubt den Zugang.
+
 # Schauplatz: Praxis Dr. Ferdinand Reiter
 ID: ort-reiter
 Kurz: Ärztlicher Zweifel an der Wucht des Schlages und Johannas frühere Beschwerden.
@@ -164,6 +184,11 @@ Schauplatz: Praxis Dr. Ferdinand Reiter
 
 ## Beschreibung
 Vertrauliches Gespräch und verschlossene Patientenunterlagen. Keine frei ausliegenden Akten.
+
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Überzeugen: Erfolg = Reiter liest aus dem Patientenvermerk (R02). Optional Wissen + Medizin: eigene Einordnung von R01, kein neuer Befund.
 
 # Schauplatz: Haus Rabenau
 ID: ort-rabenau
@@ -201,12 +226,22 @@ Schauplatz: Haus Rabenau
 ## Beschreibung
 Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Überzeugen oder Etikette: Erfolg = offener über Emils Verluste. Deutlich misslungen: Gespräch endet; Kirchenspur führt unabhängig zu Falkenried.
+
 # Szene: Private Unterlagen Rabenau
 ID: raum-rabenau-papiere
 Schauplatz: Haus Rabenau
 
 ## Beschreibung
 Geschäftliche und persönliche Korrespondenz. Nicht frei zugänglich; Einsicht nach Vertrauen, Verhandlung oder eigenem Vorgehen.
+
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Heimlich: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Eder ertappt die Gruppe. A05 auch über S06.
 
 # Schauplatz: St. Severin mit Pfarrhaus und Registratur
 ID: ort-kirche
@@ -248,6 +283,11 @@ Schauplatz: St. Severin mit Pfarrhaus und Registratur
 ## Beschreibung
 Enge trockene Sammlung von Kirchenbüchern, Briefen, Nachlässen und älteren Berichten. Grete kennt die Bestände.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Ohne Probe lesbar. Optional Wissen + Geschichte, Theologie oder alte Schriften: schneller gefunden und gelesen.
+
 # Szene: Vorplatz St. Severin
 ID: raum-kirchvorplatz
 Schauplatz: St. Severin mit Pfarrhaus und Registratur
@@ -279,6 +319,11 @@ Schauplatz: Hellers Naturalienhandlung
 ## Beschreibung
 Handbeschriftete Schilder, Lupen, Waage und Literatur. Heller erklärt ungewöhnliche Naturformen, wenn echtes Interesse besteht.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Ohne Probe: H01 und H03. Optional Wissen + Naturkunde; Soziales + Feilschen für den Preis (H02). Kauf für H03 nicht nötig.
+
 # Schauplatz: Wohn- und Forschungshaus Falkenried
 ID: ort-falkenried
 Kurz: Eine kundige Forscherin mit eigener Agenda und zugänglicheren oder verborgenen Quellen.
@@ -305,6 +350,11 @@ Schauplatz: Wohn- und Forschungshaus Falkenried
 ## Beschreibung
 Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Menschenkenntnis: Die Figur merkt, dass sie mehr weiß. Kein Geständnis.
+
 # Szene: Bibliothek Falkenried
 ID: raum-falkenried-bib
 Schauplatz: Wohn- und Forschungshaus Falkenried
@@ -312,12 +362,22 @@ Schauplatz: Wohn- und Forschungshaus Falkenried
 ## Beschreibung
 Fachliteratur und Familienbestand. Altes originales Nachtgeflecht, Ritualüberlieferung und Karte zur passenden Ablage. Zugang durch soziales Vorgehen, Erkundung oder andere plausible Ideen.
 
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Erlaubt ohne Probe, sonst Handeln + Schleichen. Optional Wissen + Wahrnehmung für Kontext zur Karte F09.
+
 # Szene: Forschungsanbau Falkenried
 ID: raum-falkenried-labor
 Schauplatz: Wohn- und Forschungshaus Falkenried
 
 ## Beschreibung
 Vorbereitung und Untersuchungsräume, technische Aufzeichnungen und Transferinfrastruktur. Zutritt und Fundbedingungen situativ.
+
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Nur bei Zugang: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Georg oder Ida bemerken etwas.
 
 # Szene: Privates Arbeitszimmer Falkenried
 ID: raum-falkenried-privat
@@ -355,6 +415,11 @@ Schauplatz: Ehemaliges Haus der Großeltern
 
 ## Beschreibung
 Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf.
+
+## Proben
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Einfühlungsvermögen: Johanna spricht früher über den Abend. Keine Probe ersetzt das beiderseitige freiwillige Loslassen.
 
 # Karte: Wien 1898 · Stadtplan
 ID: karte-wien

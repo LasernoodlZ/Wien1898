@@ -2,7 +2,7 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-17T11:14:20.309Z",
+  "updated": "2026-12-17T13:15:23.753Z",
   "rev": 100,
   "entries": [
     {
@@ -28,11 +28,12 @@
       "parent": "ort-leitner",
       "order": 1,
       "f": {
-        "beschreibung": "Die Eltern empfangen die befreundete Gruppe. Die Stube vermittelt die Leere nach Emils Tod. Der Zustand ist kein zusätzliches kriminaltechnisches Rätsel. Die Eltern waren bei der Tat nicht anwesend."
+        "beschreibung": "Die Eltern empfangen die befreundete Gruppe. Die Stube vermittelt die Leere nach Emils Tod. Der Zustand ist kein zusätzliches kriminaltechnisches Rätsel. Die Eltern waren bei der Tat nicht anwesend.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nKeine Probe nötig: Eltern erzählen offen. Optional Soziales + Einfühlungsvermögen für ein ruhigeres Gespräch."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-emil",
@@ -41,11 +42,12 @@
       "parent": "ort-leitner",
       "order": 2,
       "f": {
-        "beschreibung": "Einbandentwürfe und persönliche Arbeitsunterlagen. Arbeitskalender und Bertas Nachricht öffnen Buchbinderei und Blumenhandlung. Hier liegt keine Rabenau-Einladung."
+        "beschreibung": "Einbandentwürfe und persönliche Arbeitsunterlagen. Arbeitskalender und Bertas Nachricht öffnen Buchbinderei und Blumenhandlung. Hier liegt keine Rabenau-Einladung.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOhne Probe: Kalender und Bertas Brief werden gefunden. Optional Wissen + Wahrnehmung: schneller."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-johanna",
@@ -109,11 +111,12 @@
       "parent": "ort-buch",
       "order": 7,
       "f": {
-        "beschreibung": "Hinterer Schreib- und Lagerbereich mit Emils privaten Papieren, Beobachtungsheft und Einladung. Moser schützt die Unterlagen der Kunden."
+        "beschreibung": "Hinterer Schreib- und Lagerbereich mit Emils privaten Papieren, Beobachtungsheft und Einladung. Moser schützt die Unterlagen der Kunden.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Überzeugen bei Moser: Erfolg = Einsicht allein; Fehlschlag = Moser bleibt dabei oder fragt erst bei den Leitners. Einladung umdrehen ohne Probe."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-blumen",
@@ -151,11 +154,12 @@
       "parent": "ort-blumen",
       "order": 10,
       "f": {
-        "beschreibung": "Bindetisch und Wasserstelle, dahinter kühles Lager und winziger Hof. Im schmalen Holzschrank befinden sich persönliche Fächer."
+        "beschreibung": "Bindetisch und Wasserstelle, dahinter kühles Lager und winziger Hof. Im schmalen Holzschrank befinden sich persönliche Fächer.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Einfühlungsvermögen bei Berta: Erfolg = sie bietet Hannas Fach selbst an; Fehlschlag = Herr Kern erlaubt den Zugang."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-reiter",
@@ -193,11 +197,12 @@
       "parent": "ort-reiter",
       "order": 13,
       "f": {
-        "beschreibung": "Vertrauliches Gespräch und verschlossene Patientenunterlagen. Keine frei ausliegenden Akten."
+        "beschreibung": "Vertrauliches Gespräch und verschlossene Patientenunterlagen. Keine frei ausliegenden Akten.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Überzeugen: Erfolg = Reiter liest aus dem Patientenvermerk (R02). Optional Wissen + Medizin: eigene Einordnung von R01, kein neuer Befund."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-rabenau",
@@ -236,11 +241,12 @@
       "parent": "ort-rabenau",
       "order": 16,
       "f": {
-        "beschreibung": "Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen."
+        "beschreibung": "Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Überzeugen oder Etikette: Erfolg = offener über Emils Verluste. Deutlich misslungen: Gespräch endet; Kirchenspur führt unabhängig zu Falkenried."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-rabenau-papiere",
@@ -249,11 +255,12 @@
       "parent": "ort-rabenau",
       "order": 17,
       "f": {
-        "beschreibung": "Geschäftliche und persönliche Korrespondenz. Nicht frei zugänglich; Einsicht nach Vertrauen, Verhandlung oder eigenem Vorgehen."
+        "beschreibung": "Geschäftliche und persönliche Korrespondenz. Nicht frei zugänglich; Einsicht nach Vertrauen, Verhandlung oder eigenem Vorgehen.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nHeimlich: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Eder ertappt die Gruppe. A05 auch über S06."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-kirche",
@@ -304,11 +311,12 @@
       "parent": "ort-kirche",
       "order": 21,
       "f": {
-        "beschreibung": "Enge trockene Sammlung von Kirchenbüchern, Briefen, Nachlässen und älteren Berichten. Grete kennt die Bestände."
+        "beschreibung": "Enge trockene Sammlung von Kirchenbüchern, Briefen, Nachlässen und älteren Berichten. Grete kennt die Bestände.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOhne Probe lesbar. Optional Wissen + Geschichte, Theologie oder alte Schriften: schneller gefunden und gelesen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-kirchvorplatz",
@@ -346,11 +354,12 @@
       "parent": "ort-heller",
       "order": 24,
       "f": {
-        "beschreibung": "Handbeschriftete Schilder, Lupen, Waage und Literatur. Heller erklärt ungewöhnliche Naturformen, wenn echtes Interesse besteht."
+        "beschreibung": "Handbeschriftete Schilder, Lupen, Waage und Literatur. Heller erklärt ungewöhnliche Naturformen, wenn echtes Interesse besteht.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOhne Probe: H01 und H03. Optional Wissen + Naturkunde; Soziales + Feilschen für den Preis (H02). Kauf für H03 nicht nötig."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-falkenried",
@@ -375,11 +384,12 @@
       "parent": "ort-falkenried",
       "order": 26,
       "f": {
-        "beschreibung": "Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch."
+        "beschreibung": "Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Menschenkenntnis: Die Figur merkt, dass sie mehr weiß. Kein Geständnis."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-falkenried-bib",
@@ -388,11 +398,12 @@
       "parent": "ort-falkenried",
       "order": 27,
       "f": {
-        "beschreibung": "Fachliteratur und Familienbestand. Altes originales Nachtgeflecht, Ritualüberlieferung und Karte zur passenden Ablage. Zugang durch soziales Vorgehen, Erkundung oder andere plausible Ideen."
+        "beschreibung": "Fachliteratur und Familienbestand. Altes originales Nachtgeflecht, Ritualüberlieferung und Karte zur passenden Ablage. Zugang durch soziales Vorgehen, Erkundung oder andere plausible Ideen.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nErlaubt ohne Probe, sonst Handeln + Schleichen. Optional Wissen + Wahrnehmung für Kontext zur Karte F09."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-falkenried-labor",
@@ -401,11 +412,12 @@
       "parent": "ort-falkenried",
       "order": 28,
       "f": {
-        "beschreibung": "Vorbereitung und Untersuchungsräume, technische Aufzeichnungen und Transferinfrastruktur. Zutritt und Fundbedingungen situativ."
+        "beschreibung": "Vorbereitung und Untersuchungsräume, technische Aufzeichnungen und Transferinfrastruktur. Zutritt und Fundbedingungen situativ.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nNur bei Zugang: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Georg oder Ida bemerken etwas."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-falkenried-privat",
@@ -444,11 +456,12 @@
       "parent": "ort-land",
       "order": 31,
       "f": {
-        "beschreibung": "Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf."
+        "beschreibung": "Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Einfühlungsvermögen: Johanna spricht früher über den Abend. Keine Probe ersetzt das beiderseitige freiwillige Loslassen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "nsc-leopold",
@@ -2759,8 +2772,8 @@
     }
   ],
   "overview": {
-    "regelwerk": "How to be a Hero (favorisiert; Vorbereitung regelneutral)",
-    "gruppe": "3–5 Personen; derzeit 5. Anfänger, erste Sitzung 3–5 Stunden.",
+    "regelwerk": "How to be a Hero (verbindlich, Beschluss Nico 17.12.2026). Proben über Handeln, Wissen, Soziales; Vorschläge in session/PROBENVORSCHLAEGE.md.",
+    "gruppe": "5 Spieler, Deutsch, Anfänger. Fünf Vorlagen vorhanden, eigene Figuren erlaubt; Werte verteilt die Gruppe gemeinsam. Der Fall darf mehrere Abende dauern; Abschluss am ersten Abend möglich, kein erzwungenes Tempo (Beschluss 17.12.2026).",
     "ton": "Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik. Herbststimmung als Szenengestaltung: kühler, feuchter Oktobermorgen, gefallenes Laub auf dem Pflaster, gedämpftes Licht, Regenflecken auf Mänteln. Keine Behauptung über das historische Wetter und ohne Auswirkung auf Mechaniken.",
     "zeitabschnitte": "morgens, vormittags, mittags, nachmittags, abends, nachts",
     "aufhaenger": "Montagmorgen, 17. Oktober 1898: Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben (Samstag, 15. Oktober); ein voller Zwischentag liegt hinter der Familie.",

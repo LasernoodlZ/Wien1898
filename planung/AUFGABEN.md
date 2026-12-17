@@ -6,7 +6,7 @@ Automatisch erzeugt aus aufgaben.json. P0 = vor dem Spiel klären; P1 = spielrel
 
 ## F01 · Teilnehmer, Sprache und Abendziel festlegen
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbedarf, Startzeit, Dauer und Abschluss versus Auftakt bestätigen.
 
@@ -16,9 +16,11 @@ Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbed
 
 **Bezug:** Organisation / allgemeine Vorbereitung
 
+**Nachweis:** 17.12.2026, Claude (Issue #20, Beschluss Nico): fünf Spieler, Deutsch, mehrere Abende möglich in session/abendplan.md. Offen: Beginn und Dauer.
+
 ## F02 · Charaktere und Verbindung zur Familie vorbereiten
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und Beziehung innerhalb der Gruppe festlegen. Aktuell gibt es keine SC-Einträge.
 
@@ -28,9 +30,11 @@ Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und
 
 **Bezug:** `overview.gruppe`
 
+**Nachweis:** 17.12.2026, Claude (Issue #20, Beschluss Nico): Vorlagen/eigene Figuren, gemeinsame Werteverteilung, Bekanntschaftsgrad festgehalten (EINSTIEG.md). Bögen liegen nicht im Repository.
+
 ## F03 · Regelwerk und kurze Einführung vorbereiten
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Proben, Zusammenarbeit und Konflikte vorbereiten.
 
@@ -39,6 +43,8 @@ How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Pro
 **Abhängigkeiten:** F02
 
 **Bezug:** Organisation / allgemeine Vorbereitung
+
+**Nachweis:** 17.12.2026, Claude (Issue #20): How to be a Hero verbindlich; Probenvorschläge in session/PROBENVORSCHLAEGE.md. Kurzer Regelzettel und Bögen noch offen.
 
 ## F04 · Falkenrieds Versuch zwischen Quellen abgleichen
 
@@ -126,7 +132,7 @@ Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Abse
 
 ## F10 · Einstieg und Auftrag spielbereit machen
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturieren. Drei Startspuren klar anbieten, ohne eine Reihenfolge vorzuschreiben.
 
@@ -135,6 +141,8 @@ Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturie
 **Abhängigkeiten:** F01, F02, F03
 
 **Bezug:** `ort-leitner`, `raum-wohnstube`, `overview.aufhaenger`
+
+**Nachweis:** 17.12.2026, Claude (Issue #20): session/EINSTIEG.md mit Ablauf, Einladungs- und Einstiegswortlaut (Vorschläge) und Spickzettel für das Elterngespräch nach bestätigten Entscheidungen. Wartet auf Durchsicht durch Nico.
 
 ## F11 · Spätere Schauplätze redaktionell durchgehen
 
@@ -178,7 +186,7 @@ Bestätigten Auslöser beachten: Falkenried kennt Johannas tatsächlichen Aufent
 
 ## F14 · Zeitbudget und Zwischenabschluss vorbereiten
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun Orte erzwingen. Falls Finale nicht erreicht: passenden Zwischenabschluss anbieten.
 
@@ -187,6 +195,8 @@ Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun
 **Abhängigkeiten:** F01, F10, F12
 
 **Bezug:** Organisation / allgemeine Vorbereitung
+
+**Nachweis:** 17.12.2026, Claude (Issue #20): abendplan.md um Mehrabend-Beschluss ergänzt; Pause, Kontrollpunkt und Schlussmöglichkeit vorhanden. Offen: Beginn, Dauer, konkreter Zwischenabschluss.
 
 ## F15 · Echten Geräteaufbau testen
 

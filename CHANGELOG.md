@@ -1,5 +1,10 @@
 # Änderungen
 
+## 17.12.2026 · Einstieg und Probenvorschläge (Issue #20)
+
+- Neu: session/EINSTIEG.md (Ablauf, Einladung, fester Einstieg, Spickzettel Elterngespräch) und session/PROBENVORSCHLAEGE.md (Grundsätze, Vorschläge je Szene).
+- Feld `proben` (vorhandenes Schema) in 13 Szenen mit Kurzvorschlägen; overview.regelwerk und overview.gruppe auf Beschluss. Abendplan, ENTSCHEIDUNGEN, F01/F02/F03/F10/F14 aktualisiert. Keine Spielerfelder, keine Freigaben, App unberührt.
+
 ## 17.12.2026 · Spieltag 17. Oktober 1898 (Issue #19)
 
 - B03 und K04 mit Kalenderdaten (2.–15. Oktober 1898) und fertigen Spielertexten; R02 auf 10. Oktober datiert; Einladung B04 auf Donnerstag, 29. September 1898.

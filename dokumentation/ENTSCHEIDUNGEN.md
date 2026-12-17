@@ -32,8 +32,8 @@ Stand 17.12.2026. Kategorien: **vorhanden** = in aktuellen Daten; **dokumentiert
 
 | Thema | Aufgabe |
 |---|---|
-| Gruppe, Sprache, Terminrahmen, abgeschlossen oder Auftakt | F01 |
-| Charaktere und Regeln | F02, F03 |
+| Startzeit und Dauer des ersten Abends | F01 |
+| Figurenwahl und Bögen am Tisch | F02, F03 |
 | Zustellung ohne vorherigen Kontakt / unbekannter Gruppenort | F08 |
 | Weitere individuelle Bestätigung der importierten Entwürfe | F11 |
 
@@ -61,6 +61,8 @@ Je Beschluss: Datum · Thema · Entscheidung im Wortlaut oder präziser Zusammen
 
 ## Protokoll
 
+- **17.12.2026 · Einstieg und Gruppe (F01/F02/F10/F14).** Nico per Issue #20: Fall darf mehrere Abende dauern, Abschluss am ersten Abend möglich. Fünf Spieler, Deutsch, ausschließlich How to be a Hero; fünf Vorlagen, eigene Figuren erlaubt, Werte verteilt die Gruppe gemeinsam. Figuren kennen sich mindestens flüchtig, Emil/Johanna kennen alle mindestens flüchtig. Persönliche Einladung der Leitners am Morgen, nur dringende Bitte um Hilfe (kein Tod, kein Verschwinden). Kurze Anfangsszenen zu Hause; Marianne begrüßt, Leopold wartet in der Wohnstube; Sachgespräch erst, wenn alle fünf da sind. Eltern erzählen offen, was sie wissen. Auslagen übernommen; Zimmer dürfen untersucht, Unterlagen mitgenommen werden. Fester Einstieg plus knapper Spickzettel, keine Durchskriptung. Offen: Startzeit, tatsächliche Dauer. Umsetzung: session/EINSTIEG.md, session/abendplan.md, overview.gruppe/regelwerk.
+- **17.12.2026 · Proben.** Nico per Issue #20: Bei sinnvollem Vorgehen sind wichtige Informationen zugänglich; gewöhnlicher Fehlschlag blockiert nicht; deutlich misslungenes Vorgehen kann den unmittelbaren Zugang erschweren, Nico entscheidet spontan. Nicht beschlossen: feste Schwellen, Patzerfolgen, neue Würfelmechanik. Umsetzung: session/PROBENVORSCHLAEGE.md und Feld `proben` von 13 Szenen (Vorschläge).
 - **17.12.2026 · Spielinterne Datierung.** Nico/Codex per Issue #19 (Wahl des Spieltags an Codex delegiert, Herbststimmung gewünscht): Spielbeginn Montagmorgen, 17. Oktober 1898, Wien. Emils Tod Samstagabend, 15. Oktober (D−2); Zwischentag Sonntag, 16. Oktober (D−1); Rabenau-Einladung Donnerstag, 29. September 1898, halb acht Uhr. Relative Zeichen D−n = Kalendertage vor dem 17.10. Kein Versuchsdatum festgelegt. Getrennt vom realen Sitzungstermin Freitag, 18.12.2026. Betroffen: hw-b03, hw-k04, hw-r02, hw-b04, obj-heft, notiz-zeit, overview.aufhaenger, overview.ton. Repository: übernommen. App: offen.
 - **17.12.2026 · Zweiter Heimkehrzugang (F07).** Nico per Issue #17: Zweiter Zugang zum Heimkehrwissen bei Heller als alte Herkunftsnotiz aus einem Nachlass, leicht zugänglich beim Betrachten oder Besprechen der Glasröhre, ohne Kaufzwang. Heller hält den Inhalt für Volksglauben. Ersetzt den Bibliotheksvorschlag hw-f04b. Betroffen: obj-herkunft, hw-h03 (neu), nsc-heller, er-heimkehr. Repository: übernommen. App: offen.
 - **17.12.2026 · Platzhalter (F09).** Nico im Projektthread: Dorfname frei wählbar, nahe Wien, etwa zwei Kutschenstunden; Hausnummern wie historisch üblich (Wien nummerierte seit 1862 straßenweise). Umsetzung durch Claude: Dorf Lindenhain im Wienerwald, Absetzpunkt Wegkapelle am Dorfrand; Rabenau Wien IV., Wohllebengasse 9; Falkenried Wien XIII., Gloriettegasse 21; Heller Burggasse 38; Einladung „Donnerstag, halb acht Uhr“; Spielschuld „bis Monatsende“, Unterschrift „E. Leitner“; Etikett „Nr. 1147 · 4 fl. 50 kr.“. Betroffen: hw-b04, hw-a03, hw-a05, hw-s06, hw-s07, hw-s09, hw-h02, hw-f07, hw-g02, er-land, nsc-konrad, nsc-grete, nsc-kutscher, nsc-johanna, nsc-wesen, ort-land, notiz-zeit, notiz-ereignis-mittag, ereignis-grete-mittag. Repository: übernommen. App: offen. Spielschuld A03: 1.000 Gulden (Nico, 17.12.2026). Dorf Lindenhain von Nico bestätigt.
