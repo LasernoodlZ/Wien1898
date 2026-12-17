@@ -1,5 +1,7 @@
 # Vorschlag zu F09 · Platzhalter schließen
 
+> **Historisches Vorschlagsdokument.** Abweichende Varianten unten (etwa „Erlach“) sind verworfen. Maßgeblich sind die übernommenen Werte in `kampagne/wien-1898.json`.
+
 **Stand 17.12.2026, nachts:** Nico hat Dorf (Wahl frei, nahe Wien, zwei Kutschenstunden) und Adressen mit Hausnummern freigegeben. Übernommen in `kampagne/wien-1898.json`: Dorf **Lindenhain im Wienerwald** (statt „Erlach“, weil es in Niederösterreich ein reales Erlach gibt), Absetzpunkt Wegkapelle, Adressen mit Hausnummern, Einladung, Datum und Unterschrift der Spielschuld, Hellers Etikett. Spielschuld: **1.000 Gulden** (Nico). Damit sind alle Platzhalter geschlossen.
 
 Ursprünglicher Vorschlag von Claude: Grundlage: [PLATZHALTER.md](../planung/PLATZHALTER.md) (18 Felder). Nach Bestätigung einzeln übertragen, rendern und prüfen.

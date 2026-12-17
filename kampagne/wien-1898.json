@@ -2,7 +2,7 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-17T00:46:31.883Z",
+  "updated": "2026-12-17T02:15:35.335Z",
   "rev": 100,
   "entries": [
     {
@@ -1265,11 +1265,11 @@
       "order": 81,
       "f": {
         "fundort": "raum-rabenau-papiere",
-        "beschreibung": "Öffentlicher Titel und Korrespondenzadresse; konkrete Adresse noch offen."
+        "beschreibung": "Öffentlicher Titel und Korrespondenzadresse; Adresse Wien XIII., Gloriettegasse 21 (Beschluss F09, 17.12.2026)."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T02:15:35.335Z"
     },
     {
       "id": "obj-alt",
@@ -1323,12 +1323,12 @@
       "order": 85,
       "f": {
         "fundort": "raum-heller",
-        "beschreibung": "Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.",
+        "beschreibung": "Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Hellers Etikett: Nr. 1147 · 4 fl. 50 kr. (Beschluss F09, 17.12.2026).",
         "regeln": "Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.\n\nBeschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T02:15:35.335Z"
     },
     {
       "id": "obj-nacht-bib",
@@ -2244,11 +2244,11 @@
         "erkenntnis": "er-land",
         "bedingung": "Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.",
         "inhalt": "„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nOptionale Bestätigung, kein notwendiger Flaschenhals. Person, Auffindbarkeit und Absetzpunkt noch offen; nicht als bereits anwesenden Zeugen im Haus behandeln."
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nOptionale Bestätigung, kein notwendiger Flaschenhals. Absetzpunkt Wegkapelle am Dorfrand von Lindenhain (Beschluss F09, 17.12.2026). Person und Auffindbarkeit noch offen (F21); nicht als bereits anwesenden Zeugen im Haus behandeln."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:44:00.462Z"
+      "updated": "2026-12-17T02:15:35.335Z"
     },
     {
       "id": "hw-g03",
@@ -2311,11 +2311,11 @@
       "parent": null,
       "order": 141,
       "f": {
-        "text": "Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der App einzeln besprechen. Übernahme ist keine pauschale Kanonbestätigung.\n\nSchauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.\n\nSchauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. F09 Karte noch nicht textfertig.\n\nL05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.\n\nJohanna und ihr Wesen sind vor dem Nachmittag NICHT im Großelternhaus. Ihre Standardzuordnung bezeichnet den Finalort; Zeitplan lesen. G02 ist ein optionaler Ermittlungsansatz außerhalb des Hauses, kein dort wartender Kutscher.\n\nNicht jeder Hinweis ist unabhängig: z.B. B04/B05 dieselbe Einladung und mehrere S-Hinweise dieselbe Überlieferung. Warnungen des Drei-Hinweise-Checks dürfen bestehen bleiben, bis das Netz gemeinsam vervollständigt ist.\n\nLogikprüfung: Zu weit reichende Erkenntnisverknüpfungen getrennt. Fangwissen verrät keinen geheimen Transfer mehr; Karte ist nur ein Wegweiser; Etikett erklärt keine Magie. Vorhandene Ortsverbindungen als App-Verweise ergänzt. Keine zusätzlichen unabhängigen Spuren erfunden. Kritische Engpässe siehe Logikpruefung.md."
+        "text": "Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der App einzeln besprechen. Übernahme ist keine pauschale Kanonbestätigung.\n\nSchauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.\n\nSchauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname (Lindenhain), Adressen, Einladungsangaben, Spielschuld (1.000 Gulden) und Hellers Etikett am 17.12.2026 festgelegt (F09). F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. Hinweis F09 (Bibliothekskarte) noch nicht textfertig.\n\nL05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.\n\nJohanna und ihr Wesen sind vor dem Nachmittag NICHT im Großelternhaus. Ihre Standardzuordnung bezeichnet den Finalort; Zeitplan lesen. G02 ist ein optionaler Ermittlungsansatz außerhalb des Hauses, kein dort wartender Kutscher.\n\nNicht jeder Hinweis ist unabhängig: z.B. B04/B05 dieselbe Einladung und mehrere S-Hinweise dieselbe Überlieferung. Warnungen des Drei-Hinweise-Checks dürfen bestehen bleiben, bis das Netz gemeinsam vervollständigt ist.\n\nLogikprüfung: Zu weit reichende Erkenntnisverknüpfungen getrennt. Fangwissen verrät keinen geheimen Transfer mehr; Karte ist nur ein Wegweiser; Etikett erklärt keine Magie. Vorhandene Ortsverbindungen als App-Verweise ergänzt. Keine zusätzlichen unabhängigen Spuren erfunden. Kritische Engpässe siehe Logikpruefung.md."
       },
-      "v": 5,
+      "v": 6,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T02:15:35.335Z"
     },
     {
       "id": "notiz-zeit",

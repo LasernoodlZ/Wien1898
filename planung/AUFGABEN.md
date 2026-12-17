@@ -286,7 +286,7 @@ Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna
 
 **Bezug:** `nsc-prof`, `nsc-johanna`
 
-**Nachweis:** 17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind.
+**Nachweis:** 17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind. 17.12.2026, Claude (Issue #12): Spickzettel auf rev 100 aktualisiert: F04-Konflikthinweis und „F13 offen“ durch abgeglichenen Stand ersetzt (Verschweigen als SL-Wahrheit, Ortskenntnis nur durch die Gruppe, Obhutsangebot, Tränengrenze bei Johanna). Teilabschluss; bleibt in_arbeit bis zur F11-Prüfung.
 
 ## F23 · Generalprobe der Ermittlungswege
 

@@ -1,6 +1,6 @@
 # NSC-Spickzettel · Freitag, 18.12.2026
 
-**Spielhilfe zu F22, erstellt von Claude am 17.12.2026 aus `kampagne/wien-1898.json` (Quellstand rev 98).** Verdichtet nur vorhandene Inhalte; keine neuen Tatsachen. Viele spätere Figuren sind noch Entwürfe (F11). Zitate und vollständige Bedingungen stehen in [texte/nsc.md](../kampagne/texte/nsc.md) und [texte/hinweis.md](../kampagne/texte/hinweis.md). Enthält Spoiler.
+**Spielhilfe zu F22, erstellt von Claude am 17.12.2026 aus `kampagne/wien-1898.json`, aktualisiert auf Quellstand rev 100 (Beschlüsse F04, F05, F09, F13).** Verdichtet nur vorhandene Inhalte; keine neuen Tatsachen. Viele spätere Figuren sind noch Entwürfe (F11). Verbindliche Regeln: [SPIELLOGIK.md](SPIELLOGIK.md). „Gibt preis“ beschreibt, was die Figur weiß; die SL-Wahrheit steht getrennt in den Geheimnisfeldern. Zitate und vollständige Bedingungen stehen in [texte/nsc.md](../kampagne/texte/nsc.md) und [texte/hinweis.md](../kampagne/texte/hinweis.md). Enthält Spoiler.
 
 Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna öffnen Türen. Es gibt kein Kennwort und keine einzelne Pflichtprobe.
 
@@ -41,7 +41,7 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 ### Dr. Ferdinand Reiter · 54, Familienarzt
 - **Will:** Verantwortlich Auskunft geben und Schweigepflicht abwägen.
 - **Gibt preis:** R01 schwere Kopfverletzung, überraschende Wucht; Johanna klagte kurz zuvor über schwindende Kraft. Er bekommt beides nicht zusammen.
-- **Grenze:** Braucht Vertrauen und einen nachvollziehbaren Grund. Weiß nichts von Johannas Versuch hinter der Praxis (L05, Hintergrund).
+- **Grenze:** Braucht Vertrauen und einen nachvollziehbaren Grund. Weiß nichts von Johannas Versuch hinter der Praxis (L05, Hintergrund) und nichts von magischen Wirkungen oder Falkenrieds Forschung.
 
 (Agnes Winter, Empfang: ohne eigenes Hinweiswissen.)
 
@@ -51,7 +51,7 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 - **Wo:** Tagsüber im Kontor, abends im Salon.
 - **Will:** Helfen, ohne seinen Kreis bloßzustellen.
 - **Gibt preis:** A02 Emils Ehrgeiz und Spielverluste. A04 Die Professorin interessierte sich für die Geschwister und bot eine vergütete Teilnahme an → Spur zu Falkenried.
-- **Grenze:** Weiß von Schulden und der Begegnung, nicht von der übernatürlichen Wahrheit. Diskretion muss glaubhaft sein.
+- **Grenze:** Weiß von Schulden und der Begegnung, nicht von der übernatürlichen Wahrheit oder dem Forschungsgeheimnis. Diskretion muss glaubhaft sein.
 
 ### Herr Eder · Hausdiener
 - **Gibt preis:** A01 Emil fragte, ob die Professorin schon da sei. Vermittelt tagsüber Nachrichten oder einen Abendtermin.
@@ -73,7 +73,7 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 ### Ernst Heller · 61, Naturalienhändler
 - **Will:** Sachkundig beraten und verkaufen.
 - **Gibt preis:** H01 bestimmt die Zeichnung als Konjunktionsfulgurit. H02 verkauft ein passendes Exemplar (die Träne).
-- **Grenze:** Kennt weder die Wirkung noch die Professorin. Nennt seinen Lieferanten nicht.
+- **Grenze:** Kennt weder die Wirkung noch die Professorin; kein Magiewissen. Nennt seinen Lieferanten nicht.
 
 ## Haus Falkenried
 
@@ -81,9 +81,10 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 - **Auftreten:** Aufmerksam, gesellschaftlich sicher, vorsichtig im Urteil.
 - **Will:** Die Gruppe beobachten, Daten und Kontrolle gewinnen.
 - **Gibt preis:** F01 warnt davor, die Verbindung gewaltsam zu lösen. F02 konkrete Hilfe nur gegen Johannas Aufenthaltsort. F03 erst danach Anleitung und ihr modifiziertes Exemplar.
-- **Grenze:** Gesteht weder Schuld noch Versuchszusammenhang. Kennt Johannas Aufenthaltsort nicht von selbst.
-- **Achtung, offener Konflikt (F04):** Die Daten sagen noch „Kenntnis beim Versuch offen“. Laut Beschluss vom 16.12. hat sie die Bindung bemerkt, verschwiegen und als Erschöpfung verharmlost. Bis zur Bestätigung im Zweifel den Beschluss spielen, aber nichts davon im Gespräch zugeben.
-- **Eingreifen am Abend:** noch offen (F13).
+- **Grenze:** Gesteht weder Schuld noch Versuchszusammenhang.
+- **SL-Wahrheit (F04, im Repository abgeglichen):** Sie hat die fortbestehende Bindung bemerkt, verschwiegen, als Erschöpfung verharmlost und die Geschwister zur Beobachtung entlassen. Im Gespräch gibt sie davon nichts zu. Versuchsdatum und Versuchstechnik bleiben offen.
+- **Ortskenntnis (F13):** Kennt Johannas tatsächlichen Aufenthaltsort nur, wenn die Gruppe ihn ihr mitteilt. Ohne Mitteilung kein Auftauchen am Großelternhaus. Eine Vermutung oder ein ungenauer Ortsname ist keine Kenntnis.
+- **Nach Mitteilung:** Kann anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Anreise braucht plausible Zeit. Ablehnung löst keinen automatischen Kampf aus; das Angebot ist kein Geständnis.
 
 ### Georg Weiss · 29, technische Unterstützung
 - **Gibt preis:** F08 absolute Loyalität zur Professorin; stimmt alles mit ihr ab.
@@ -97,6 +98,7 @@ Für alle gilt: Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen 
 - **Will:** Hilfe finden; hat Angst vor den Folgen von Emils Tod.
 - **Gibt preis:** G03 erinnert sich an den Schlag, wollte ihn nicht töten. G04 vermittelt die Angst des Wesens. G05 Loslassen als Ausweg.
 - **Grenze:** Beide müssen freiwillig loslassen. Kein Kennwort, keine automatische Überreden-Siegbedingung.
+- **Achtung:** Wird das noch gebundene Wesen getötet, stirbt Johanna, auch mit bereitgelegter Träne.
 
 ### Johannas Schleierträger
 - **Will:** Überleben und die Bindung halten. Keine böse Absicht.

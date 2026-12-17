@@ -19,6 +19,6 @@ F01–F03 organisatorisch klären; parallel F04 und F05 gemeinsam entscheiden. A
 
 Karte und manuell platzierte Symbole, Spielerinventar, getrennte Freigaben, Tageszeitleiste und Ereignisse sowie UI-Schnellansichten sind bereits umgesetzt. Offen sind echter Gerätetest und konkrete Abenteuerinhalte. Nicht von veralteten Formulierungen im Export auf fehlende Funktionen schließen.
 
-## Kritischer Konflikt
+## Falkenrieds Verschweigen (vormals kritischer Konflikt)
 
-app/docs/auftraege/wien-fall-2026-12-16.md dokumentiert eine Entscheidung über Falkenrieds bewusstes Verschweigen. Die aktuelle Abenteuerdatei (rev 98) enthält noch den vorherigen offenen Stand. Zunächst den dokumentierten Beschluss bestätigen und gezielt abgleichen. Datum und Versuchstechnik bleiben offen.
+Der Beschluss aus app/docs/auftraege/wien-fall-2026-12-16.md ist seit 17.12.2026 in kampagne/wien-1898.json abgeglichen (F04 erledigt). Datum, Versuchstechnik und endgültiger Handout-Wortlaut (F17) bleiben offen.

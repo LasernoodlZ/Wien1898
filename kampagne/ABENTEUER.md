@@ -1271,7 +1271,7 @@ Bedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Zi
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Optionale Bestätigung, kein notwendiger Flaschenhals. Person, Auffindbarkeit und Absetzpunkt noch offen; nicht als bereits anwesenden Zeugen im Haus behandeln.
+Optionale Bestätigung, kein notwendiger Flaschenhals. Absetzpunkt Wegkapelle am Dorfrand von Lindenhain (Beschluss F09, 17.12.2026). Person und Auffindbarkeit noch offen (F21); nicht als bereits anwesenden Zeugen im Haus behandeln.
 
 # Hinweis: G03 · Johanna erinnert sich an den Schlag
 ID: hw-g03
@@ -2099,7 +2099,7 @@ ID: obj-karte
 Fundort: Private Unterlagen Rabenau
 
 ## Beschreibung
-Öffentlicher Titel und Korrespondenzadresse; konkrete Adresse noch offen.
+Öffentlicher Titel und Korrespondenzadresse; Adresse Wien XIII., Gloriettegasse 21 (Beschluss F09, 17.12.2026).
 
 # Gegenstand: Emils Arbeitskalender
 ID: obj-kal-emil
@@ -2305,7 +2305,7 @@ ID: obj-traene
 Fundort: Verkaufs- und Arbeitstisch Heller
 
 ## Beschreibung
-Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.
+Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Hellers Etikett: Nr. 1147 · 4 fl. 50 kr. (Beschluss F09, 17.12.2026).
 
 ## Regeln
 Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.
@@ -2343,7 +2343,7 @@ Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der Ap
 
 Schauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.
 
-Schauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. F09 Karte noch nicht textfertig.
+Schauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname (Lindenhain), Adressen, Einladungsangaben, Spielschuld (1.000 Gulden) und Hellers Etikett am 17.12.2026 festgelegt (F09). F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. Hinweis F09 (Bibliothekskarte) noch nicht textfertig.
 
 L05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.
 

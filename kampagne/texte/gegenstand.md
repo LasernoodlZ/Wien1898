@@ -128,7 +128,7 @@ raum-rabenau-papiere
 
 ### beschreibung
 
-Öffentlicher Titel und Korrespondenzadresse; konkrete Adresse noch offen.
+Öffentlicher Titel und Korrespondenzadresse; Adresse Wien XIII., Gloriettegasse 21 (Beschluss F09, 17.12.2026).
 
 <a id="obj-alt"></a>
 
@@ -221,7 +221,7 @@ raum-heller
 
 ### beschreibung
 
-Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.
+Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Hellers Etikett: Nr. 1147 · 4 fl. 50 kr. (Beschluss F09, 17.12.2026).
 
 ### regeln
 

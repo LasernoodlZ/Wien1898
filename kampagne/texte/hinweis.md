@@ -1655,7 +1655,7 @@ Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.
 
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
-Optionale Bestätigung, kein notwendiger Flaschenhals. Person, Auffindbarkeit und Absetzpunkt noch offen; nicht als bereits anwesenden Zeugen im Haus behandeln.
+Optionale Bestätigung, kein notwendiger Flaschenhals. Absetzpunkt Wegkapelle am Dorfrand von Lindenhain (Beschluss F09, 17.12.2026). Person und Auffindbarkeit noch offen (F21); nicht als bereits anwesenden Zeugen im Haus behandeln.
 
 <a id="hw-g03"></a>
 

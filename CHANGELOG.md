@@ -1,5 +1,12 @@
 # Änderungen
 
+## 17.12.2026 · Restwidersprüche und Spickzettel (Issue #12)
+
+- obj-traene: „Preis noch offen“ durch Hellers Etikett (Nr. 1147 · 4 fl. 50 kr.) ersetzt. obj-karte: Adresse Gloriettegasse 21 statt „noch offen“. hw-g02: Absetzpunkt Wegkapelle eingetragen; Person und Auffindbarkeit bleiben offen (F21). notiz-redaktion: F09-Angaben als festgelegt vermerkt.
+- session/nsc-spickzettel.md: Falkenried-Abschnitt auf F04/F13-Stand; Wissensgrenzen von Rabenau, Reiter und Heller (kein Magie- und Forschungswissen) betont; Tränengrenze bei Johanna.
+- vorschlag-f09-platzhalter.md als historisch markiert; CLAUDE.md-Konflikthinweis auf erledigten F04-Stand gebracht.
+- Offen bleiben bewusst: Versuchstechnik und -datum, Kutscher (F21), F11-Redaktion. Nur Repository, App unberührt.
+
 ## 17.12.2026 · Zusammenführung PR #10 mit main (Issue #11)
 
 - PR #10 (F09/F20/Spickzettel, Stand bf2e55c) mit main 43924e5 (Tränengrenze, Obhutsangebot, Spiellogik/Finale) zusammengeführt. rev 100.
