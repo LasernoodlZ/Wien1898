@@ -2,6 +2,66 @@
 
 Automatisch erzeugte Lesefassung; alle Felder unverändert aus der Inhaltsquelle. IDs und Felder nicht direkt hier bearbeiten.
 
+<a id="hw-einladung-leitner"></a>
+
+## L00 · Einladung der Familie Leitner
+
+ID: `hw-einladung-leitner` · übergeordnet: –
+
+### art
+
+echt
+
+### fundort
+
+obj-einladung-leitner
+
+### erkenntnis
+
+er-start
+
+### bedingung
+
+Wird am Morgen jeder Figur persönlich überbracht; in der App mit „Einladung zeigen“ in der Ansicht „Einstieg“.
+
+### inhalt
+
+Liebe Freunde,
+
+bitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.
+
+Eine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.
+
+Wir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.
+
+In herzlicher Verbundenheit
+Marianne und Leopold Leitner
+
+### abschnitt
+
+Brief
+
+### spielertext
+
+Liebe Freunde,
+
+bitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.
+
+Eine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.
+
+Wir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.
+
+In herzlicher Verbundenheit
+Marianne und Leopold Leitner
+
+### darstellung
+
+Papier
+
+### notizen
+
+Exakter Wortlaut aus Issue #27 (Nico, 18.12.2026); ersetzt den früheren Vorschlag „Lieber Freund …“ aus session/EINSTIEG.md. Ordnet den Brief nur dem vorhandenen Auftrag zu ([[Der Auftrag und die Ausgangslage]]); er enthält selbst keine Fallinformation und begründet keine neue Erkenntnis oder Probe.
+
 <a id="hw-l01"></a>
 
 ## L01 · Bericht der Eltern zur Todesnacht

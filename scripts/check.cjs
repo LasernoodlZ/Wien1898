@@ -23,6 +23,13 @@ for(const t of tasks)visit(t.id);
 const media=new Set();
 function walk(v){if(typeof v==='string'&&/^[a-f0-9]{12}\.(png|jpg|jpeg|webp|gif)$/i.test(v))media.add(v);else if(Array.isArray(v))v.forEach(walk);else if(v&&typeof v==='object')Object.values(v).forEach(walk);}
 walk(adv);for(const n of media)assert(fs.existsSync(path.join(root,'kampagne/medien',n)),`Medium fehlt: ${n}`);
+// Abschriften in session/EINSTIEG.md müssen der Inhaltsquelle entsprechen (Issue #27)
+const einstieg=fs.readFileSync(path.join(root,'session/EINSTIEG.md'),'utf8');
+const quote=t=>String(t||'').split('\n').map(l=>l?'> '+l:'>').join('\n');
+const letter=adv.entries.find(e=>e.id==='hw-einladung-leitner');
+assert(adv.overview.einstiegtext&&einstieg.includes(quote(adv.overview.einstiegtext)),'EINSTIEG.md: Vorlesetext weicht von overview.einstiegtext ab');
+assert(letter&&einstieg.includes(quote(letter.f.spielertext)),'EINSTIEG.md: Einladung weicht von hw-einladung-leitner ab');
+assert(rel.introItem(adv)?.id==='obj-einladung-leitner','Einstiegs-Fundstück nicht auflösbar');
 const prep=rel.prepCheck(rel.createIndex(adv));
 assert(prep.problems.length===0,'Strukturelle Probleme im Vorbereitungscheck');
 const text=fs.readFileSync(path.join(root,'kampagne/ABENTEUER.md'),'utf8');

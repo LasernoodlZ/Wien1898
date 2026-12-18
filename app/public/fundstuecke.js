@@ -1,7 +1,7 @@
 'use strict';
 // Darstellung der Fundstücke – gemeinsam für das Spielerfenster (karte.html) und die Spielervorschau
 // der Spielleitung (app.js). Bekommt nur Daten in der Form von REL.playerItems:
-//   { id, name, bild?, text, abschnitte: [{ id, titel, text }] }
+//   { id, name, bild?, text, abschnitte: [{ id, titel, text, papier? }] }
 // Texte werden als schlichter Text gezeigt (Absätze, Zeilenumbrüche), nie als HTML oder Markdown mit Verweisen.
 (function (root) {
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -40,7 +40,7 @@
 
   function detailHtml(it, opts) {
     opts = opts || {};
-    const parts = (it.abschnitte || []).map(a => `<section class="fs-part ${opts.fresh && opts.fresh.has(a.id) ? 'neu' : ''}" data-part="${esc(a.id)}">
+    const parts = (it.abschnitte || []).map(a => `<section class="fs-part ${a.papier ? 'papier' : ''} ${opts.fresh && opts.fresh.has(a.id) ? 'neu' : ''}" data-part="${esc(a.id)}">
         ${a.titel || opts.partNote ? `<h3>${esc(a.titel)}${opts.partNote ? opts.partNote(a) : ''}</h3>` : ''}<div class="fs-text">${textHtml(a.text, opts)}</div></section>`).join('');
     return `<article class="fs-detail" data-fid="${esc(it.id)}">
       ${opts.back === false ? '' : '<button type="button" class="fs-back" data-fs-back>‹ Alle Fundstücke</button>'}

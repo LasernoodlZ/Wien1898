@@ -71,10 +71,11 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Georg Weiss](texte/nsc.md#nsc-georg) · `nsc-georg`
 - [Johannas Schleierträger](texte/nsc.md#nsc-wesen) · `nsc-wesen`
 
-## Hinweise · 51
+## Hinweise · 52
 
 [Alle Hinweise lesen](texte/hinweis.md)
 
+- [L00 · Einladung der Familie Leitner](texte/hinweis.md#hw-einladung-leitner) · `hw-einladung-leitner`
 - [L01 · Bericht der Eltern zur Todesnacht](texte/hinweis.md#hw-l01) · `hw-l01`
 - [L02 · Ein gutes Geschwisterverhältnis](texte/hinweis.md#hw-l02) · `hw-l02`
 - [L03 · Der Arzt war in der Todesnacht da](texte/hinweis.md#hw-l03) · `hw-l03`
@@ -166,10 +167,11 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Beide müssen dem Loslassen zustimmen](texte/erkenntnis.md#er-loslassen) · `er-loslassen`
 - [Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain](texte/erkenntnis.md#er-haus) · `er-haus`
 
-## Gegenstände · 20
+## Gegenstände · 21
 
 [Alle Gegenstände lesen](texte/gegenstand.md)
 
+- [Leitner-Einladung zum Auftrag](texte/gegenstand.md#obj-einladung-leitner) · `obj-einladung-leitner`
 - [Emils Arbeitskalender](texte/gegenstand.md#obj-kal-emil) · `obj-kal-emil`
 - [Bertas Nachricht an Emil](texte/gegenstand.md#obj-berta) · `obj-berta`
 - [Emils Beobachtungsheft](texte/gegenstand.md#obj-heft) · `obj-heft`

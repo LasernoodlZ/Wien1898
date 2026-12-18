@@ -1,25 +1,62 @@
 # Einstieg · Montag, 17. Oktober 1898
 
-Stand 17.12.2026, Claude (Issue #20, F10). Grundlage: Nicos bestätigte Einstiegsentscheidungen vom 17.12.2026 (siehe [ENTSCHEIDUNGEN](../dokumentation/ENTSCHEIDUNGEN.md)). **Wortlaute sind Vorschläge**; Details entstehen am Tisch. Realer Sitzungstermin: Freitag, 18.12.2026.
+Stand 17.12.2026, Claude (Issue #20, F10); Einleitung und Einladung 18.12.2026 (Issue #27). Grundlage: Nicos bestätigte Einstiegsentscheidungen vom 17.12.2026 (siehe [ENTSCHEIDUNGEN](../dokumentation/ENTSCHEIDUNGEN.md)). **Wortlaute sind Vorschläge**; Details entstehen am Tisch. Realer Sitzungstermin: Freitag, 18.12.2026.
 
-## Ablauf in fünf Schritten
+## In der App
 
-1. **Am Morgen: die Einladung.** Jede der fünf Figuren erhält eine persönliche Nachricht der Familie Leitner, zugestellt passend zum Anfahrtsweg (etwa Bote oder Dienstmädchen). Genug Zeit zum Fertigmachen.
-2. **Kurze Szenen zu Hause.** Je Figur ein, zwei Sätze: Wo erreicht sie die Nachricht, was tut sie gerade, woher kennt sie die Leitners? Ankunft gemeinsam oder einzeln, ganz nach Wunsch.
+Ansicht **Einstieg** (Seitenleiste unter „Überblick“; auch aus „Sitzung leiten“ erreichbar): Vorlesetext und Ablauf nur für die SL, dazu „Spielertitel zeigen“, „Einladung zeigen“, „Karte zeigen“, „Fundstücke zeigen“ und „Zur Sitzung“. Öffnen der Ansicht und „Zur Sitzung“ ändern nichts; nur „Einladung zeigen“ gibt die Leitner-Einladung samt Brief frei (Issue #27).
+
+## Ablauf
+
+0. **Gemeinsame Einleitung vorlesen** (unten). Dabei kann das Spielerfenster das Titelbild „Wien 1898 · Der Fall Leitner · 17. Oktober 1898“ zeigen.
+1. **Am Morgen: die Einladung.** Jede der fünf Figuren erhält die Nachricht der Familie Leitner persönlich überbracht (etwa Bote oder Dienstmädchen). In der App „Einladung zeigen“. Genug Zeit zum Fertigmachen.
+2. **Kurze Szenen zu Hause.** Je Figur ein, zwei Sätze. Impuls: „Wo erreicht dich diese Nachricht, was tust du gerade – und wie machst du dich auf den Weg?“ Ankunft gemeinsam oder einzeln, ganz nach Wunsch.
 3. **Ankunft am Haus.** Vorlesetext aus [[Wohn- und Geschäftshaus Leitner]] (Feld „Vorlesetext“). Marianne öffnet und begrüßt; Leopold wartet in der Wohnstube.
 4. **Warten auf alle.** Marianne bittet zum Platznehmen, bietet Tee an und sagt nur: „Bitte, lasst uns warten, bis alle da sind. Ich möchte es nur einmal erzählen müssen.“ Kein Sachgespräch vorher.
 5. **Das Gespräch.** Leopold beginnt mit dem festen Einstieg unten, danach offenes Gespräch mit dem Spickzettel.
 
-## Die Einladung (Vorschlag für den Wortlaut)
+## Gemeinsame Einleitung (Vorlesetext, angenommen)
 
-> Lieber Freund,
+Von Nico am 18.12.2026 angenommen (Issue #27). **Maßgeblich ist `overview.einstiegtext` in kampagne/wien-1898.json**; dies ist eine Abschrift, die `node scripts/check.cjs` auf Gleichheit prüft. Änderungen nur in der Inhaltsquelle und dann hier nachziehen.
+
+> Wien, Montagmorgen, der 17. Oktober 1898.
 >
-> ich bitte Sie von Herzen, heute Vormittag zu uns zu kommen. Es geht um eine dringende persönliche Angelegenheit, und wir wüssten niemanden, den wir lieber um Hilfe bitten würden. Bitte kommen Sie, sobald es Ihnen möglich ist.
+> In den Straßen steht noch die Feuchtigkeit der vergangenen Nacht. Die ersten Wagen ziehen dunkle Spuren über das Pflaster. Ein Pferd schnaubt, irgendwo schlägt eine Ladentür gegen ihren Rahmen. Aus einer Bäckerei dringt warme Luft auf die Straße; sie riecht nach Brot und dem Holzfeuer im Ofen.
 >
-> In Dankbarkeit
+> Wien ist längst wach.
+>
+> In den Kaffeehäusern werden Zeitungen auseinandergefaltet. Man spricht über Geschäfte, über Politik und über Menschen, die gerade nicht am Tisch sitzen. Hinter den Schaufenstern richten Händler ihre Waren aus. In den Werkstätten beginnt die Arbeit, während in den oberen Stockwerken noch jemand versucht, ein paar Minuten Schlaf zu gewinnen.
+>
+> Es ist eine Stadt, in der ein guter Name Türen öffnen kann. Eine Empfehlung, ein erwiesener Gefallen, eine Bekanntschaft aus besseren Tagen. Wer Hilfe braucht, muss wissen, an wen er sich wenden kann.
+>
+> Ihr habt euch hier ein Leben aufgebaut. Einen Beruf, Menschen, auf die ihr euch verlasst, und Dinge, die euch beschäftigen. Manche von euch kennen einander gut. Andere sind sich bisher nur gelegentlich begegnet. Die Namen und Gesichter sind euch vertraut.
+>
+> Eine Verbindung habt ihr alle gemeinsam: die Familie Leitner.
+>
+> Leopold, den Tuchhändler, und seine Frau Marianne kennt ihr als Menschen, bei denen ein Besuch selten ohne ein Gespräch und eine Einladung zum Bleiben endet. Auch ihre Kinder, Emil und Johanna, sind euch bekannt. Vielleicht verbindet euch eine Freundschaft. Vielleicht erinnert ihr euch an ein gemeinsames Essen oder eine Unterhaltung, die länger dauerte als geplant.
+>
+> An diesem Morgen erreicht euch eine Nachricht aus ihrem Haus.
+>
+> Sie ist persönlich überbracht worden. Der Umschlag ist schlicht, das Papier sorgfältig gefaltet.
+>
+> Noch bevor ihr ihn öffnet, erkennt ihr, von wem er kommt.
+
+## Die Einladung (Wortlaut, angenommen)
+
+Von Nico am 18.12.2026 angenommen (Issue #27); ersetzt den früheren Vorschlag „Lieber Freund …“. **Maßgeblich ist der Spielertext von `hw-einladung-leitner`** (Gegenstand `obj-einladung-leitner`, Abschnitt „Brief“); Abschrift, von check.cjs geprüft.
+
+> Liebe Freunde,
+>
+> bitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.
+>
+> Eine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.
+>
+> Wir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.
+>
+> In herzlicher Verbundenheit
 > Marianne und Leopold Leitner
 
-Nur eine dringende Bitte um Hilfe: **kein Tod, kein Verschwinden.** Anrede je Figur anpassen („Liebe Freundin“, Name).
+Nur eine dringende Bitte um Hilfe: **kein Tod, kein Verschwinden, keine Verbindung zu Rabenau.** Gruppenanrede; eine individuelle Anrede je Figur ist am Tisch frei möglich. Nicht verwechseln mit der früheren Rabenau-Einladung an Emil (`obj-einladung`).
 
 ## Stimmung (Szenengestaltung, kein historisches Wetter)
 

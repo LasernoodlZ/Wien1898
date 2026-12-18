@@ -17,7 +17,7 @@ F01–F03 organisatorisch klären; parallel F04 und F05 gemeinsam entscheiden. A
 
 ## Nicht erneut entwickeln
 
-Karte und manuell platzierte Symbole, Spielerinventar, getrennte Freigaben, Tageszeitleiste und Ereignisse sowie UI-Schnellansichten sind bereits umgesetzt. Offen sind echter Gerätetest und konkrete Abenteuerinhalte. Nicht von veralteten Formulierungen im Export auf fehlende Funktionen schließen.
+Karte und manuell platzierte Symbole, Spielerinventar, getrennte Freigaben, Tageszeitleiste und Ereignisse sowie UI-Schnellansichten sind bereits umgesetzt; seit 18.12.2026 (Issue #27) auch SL-Ansicht „Einstieg“, Spieler-Titelbild und die Leitner-Einladung als erstes Fundstück. Offen sind echter Gerätetest und konkrete Abenteuerinhalte. Nicht von veralteten Formulierungen im Export auf fehlende Funktionen schließen.
 
 ## Falkenrieds Verschweigen (vormals kritischer Konflikt)
 

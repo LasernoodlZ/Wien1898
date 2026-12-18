@@ -348,6 +348,20 @@ Familientod, Fremdeinfluss, Körperhorror und mögliche tragische Folgen vorab k
 
 **Bezug:** Organisation / allgemeine Vorbereitung
 
+## F26 · App-Einstieg, Spieler-Titelbild und Leitner-Einladung
+
+- [x] **P0 · App · erledigt**
+
+SL-Ansicht „Einstieg“ mit Vorlesetext und Ablauf, Spieler-Titelbild im Spielerfenster und Leitner-Einladung als erstes Fundstück umsetzen (Issue #27). Inhalte einmal in der Inhaltsquelle pflegen.
+
+**Fertig, wenn:** Nur „Einladung zeigen“ gibt frei; Titel/Karte/Fundstücke schalten nur die Ansicht; keine neue Sitzung; Rabenau-Einladung unverändert; render/check und App-Tests grün.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `obj-einladung-leitner`, `hw-einladung-leitner`, `obj-einladung`
+
+**Nachweis:** Issue #27, PR #18: app/test/einstieg.test.js (4 Tests), npm test 82/82, check.cjs ohne Fehler, Browserprüfung mit Vorschaubildern in dokumentation/vorschau/. Offen: Übernahme in die Mac-Installation über „Aktualisieren“ und iPad-Sichtprüfung (F15).
+
 ## L01 · Weitere Illustrationen ergänzen
 
 - [ ] **P2 · Gestaltung · offen**

@@ -2,8 +2,8 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-18T01:15:01.006Z",
-  "rev": 104,
+  "updated": "2026-12-18T18:30:00.000Z",
+  "rev": 105,
   "entries": [
     {
       "id": "ort-leitner",
@@ -1180,6 +1180,22 @@
       "updated": "2026-12-16T09:07:27.147Z"
     },
     {
+      "id": "obj-einladung-leitner",
+      "type": "gegenstand",
+      "title": "Leitner-Einladung zum Auftrag",
+      "parent": null,
+      "order": 73,
+      "f": {
+        "beschreibung": "Die Einladung zum Auftrag am Morgen des 17. Oktober 1898. Jede der fünf Figuren erhält sie persönlich überbracht. Nicht zu verwechseln mit der früheren Rabenau-Einladung an Emil ([[Rabenau-Einladung an Emil]]).",
+        "spielername": "Einladung der Familie Leitner",
+        "spielertext": "Eine persönlich überbrachte Einladung von Marianne und Leopold Leitner.",
+        "notizen": "Wortlaut von Nico angenommen und zur Umsetzung in der App beauftragt (Issue #27, 18.12.2026). Erster erzählerischer Gegenstand: keine Fallauflösung, kein Tod, kein Verschwinden, keine Verbindung zu Rabenau, kein versteckter Zusatzhinweis. Wird in der Ansicht „Einstieg“ mit „Einladung zeigen“ freigegeben."
+      },
+      "v": 1,
+      "created": "2026-12-18T18:30:00.000Z",
+      "updated": "2026-12-18T18:30:00.000Z"
+    },
+    {
       "id": "obj-kal-emil",
       "type": "gegenstand",
       "title": "Emils Arbeitskalender",
@@ -1497,6 +1513,27 @@
       "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
       "updated": "2026-12-17T13:33:33.570Z"
+    },
+    {
+      "id": "hw-einladung-leitner",
+      "type": "hinweis",
+      "title": "L00 · Einladung der Familie Leitner",
+      "parent": null,
+      "order": 91,
+      "f": {
+        "art": "echt",
+        "fundort": "obj-einladung-leitner",
+        "erkenntnis": "er-start",
+        "bedingung": "Wird am Morgen jeder Figur persönlich überbracht; in der App mit „Einladung zeigen“ in der Ansicht „Einstieg“.",
+        "inhalt": "Liebe Freunde,\n\nbitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.\n\nEine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.\n\nWir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.\n\nIn herzlicher Verbundenheit\nMarianne und Leopold Leitner",
+        "abschnitt": "Brief",
+        "spielertext": "Liebe Freunde,\n\nbitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.\n\nEine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.\n\nWir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.\n\nIn herzlicher Verbundenheit\nMarianne und Leopold Leitner",
+        "darstellung": "Papier",
+        "notizen": "Exakter Wortlaut aus Issue #27 (Nico, 18.12.2026); ersetzt den früheren Vorschlag „Lieber Freund …“ aus session/EINSTIEG.md. Ordnet den Brief nur dem vorhandenen Auftrag zu ([[Der Auftrag und die Ausgangslage]]); er enthält selbst keine Fallinformation und begründet keine neue Erkenntnis oder Probe."
+      },
+      "v": 1,
+      "created": "2026-12-18T18:30:00.000Z",
+      "updated": "2026-12-18T18:30:00.000Z"
     },
     {
       "id": "hw-l01",
@@ -2853,7 +2890,13 @@
     "wahrheit": "Emil beobachtete seine veränderte Schwester, erkannte in der Konfrontation den Schleierträger und wollte die Bindung kappen. Unter dessen Einfluss schlug Johanna mit übermenschlicher Kraft zu und tötete ihn. Sie floh aus Panik. Das neutrale Wesen will überleben. Emil hatte aufgrund seiner Spielverluste ein bezahltes Forschungsangebot von Prof. Dr. von Falkenried für beide angenommen. Sie wählte die Geschwister wegen ihrer engen Beziehung. Johanna nahm die Zuwendung freiwillig an, ohne die Folgen zu kennen. Falkenried bemerkte die fortbestehende Bindung, verschwieg sie, verharmloste die Folgen als Erschöpfung und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchungen. Versuchsdatum, Anordnung und technische Einzelheiten bleiben offen.",
     "verlauf": "Start im Elternhaus → drei offene Spuren: Buchbinderei, Blumenhandlung, Reiter. Buchbinderei ermöglicht später Rabenau; Blumenhandlung öffnet St. Severin. Kirche führt unabhängig zu Heller und Falkenried und enthält altes Fangexemplar und Warnungen. Johanna fährt erst mittags ins Umland; späterer Reisehinweis und Eltern verknüpfen das Dorf mit dem Großelternhaus. Finale dort nach Ermittlungsfortschritt; Reihenfolge flexibel.\n\nAb der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. In der App als Ereignis [[Gretes Nachricht]] umgesetzt: Es erinnert die SL ab Mittag, übermittelt den Figuren aber kein Wissen automatisch.",
     "enden": "1. Freiwillige beidseitige geschützte Trennung: Wesen kehrt durch Loslassen selbst heim, Johanna bleibt unversehrt. Tragik um Emil bleibt.\n2. Gefangennahme: altes Nachtgeflecht = mobiles Gefängnis; Falkenrieds modifiziertes Exemplar = Transfer in ihre Infrastruktur. Mit Träne sicher, ohne sie dauerhafter Seelenschaden: Johanna lebt lange, tief deprimiert und verändert bei erhaltenem Lebenswillen.\n3. Tötung des gebundenen Wesens: vollständiger Energierückfluss, Johanna stirbt in einer Lichtexplosion. Die Träne schützt ausdrücklich nicht vor dieser Tötungsfolge.\nAndere Lösungswege und Zwischenenden entscheidet Nico situativ.",
-    "notizen": "Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf. Stadtplan mit neun Markierungen und das Mittagsereignis sind in der App vorhanden. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet."
+    "notizen": "Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf. Stadtplan mit neun Markierungen und das Mittagsereignis sind in der App vorhanden. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet.",
+    "einstiegtext": "Wien, Montagmorgen, der 17. Oktober 1898.\n\nIn den Straßen steht noch die Feuchtigkeit der vergangenen Nacht. Die ersten Wagen ziehen dunkle Spuren über das Pflaster. Ein Pferd schnaubt, irgendwo schlägt eine Ladentür gegen ihren Rahmen. Aus einer Bäckerei dringt warme Luft auf die Straße; sie riecht nach Brot und dem Holzfeuer im Ofen.\n\nWien ist längst wach.\n\nIn den Kaffeehäusern werden Zeitungen auseinandergefaltet. Man spricht über Geschäfte, über Politik und über Menschen, die gerade nicht am Tisch sitzen. Hinter den Schaufenstern richten Händler ihre Waren aus. In den Werkstätten beginnt die Arbeit, während in den oberen Stockwerken noch jemand versucht, ein paar Minuten Schlaf zu gewinnen.\n\nEs ist eine Stadt, in der ein guter Name Türen öffnen kann. Eine Empfehlung, ein erwiesener Gefallen, eine Bekanntschaft aus besseren Tagen. Wer Hilfe braucht, muss wissen, an wen er sich wenden kann.\n\nIhr habt euch hier ein Leben aufgebaut. Einen Beruf, Menschen, auf die ihr euch verlasst, und Dinge, die euch beschäftigen. Manche von euch kennen einander gut. Andere sind sich bisher nur gelegentlich begegnet. Die Namen und Gesichter sind euch vertraut.\n\nEine Verbindung habt ihr alle gemeinsam: die Familie Leitner.\n\nLeopold, den Tuchhändler, und seine Frau Marianne kennt ihr als Menschen, bei denen ein Besuch selten ohne ein Gespräch und eine Einladung zum Bleiben endet. Auch ihre Kinder, Emil und Johanna, sind euch bekannt. Vielleicht verbindet euch eine Freundschaft. Vielleicht erinnert ihr euch an ein gemeinsames Essen oder eine Unterhaltung, die länger dauerte als geplant.\n\nAn diesem Morgen erreicht euch eine Nachricht aus ihrem Haus.\n\nSie ist persönlich überbracht worden. Der Umschlag ist schlicht, das Papier sorgfältig gefaltet.\n\nNoch bevor ihr ihn öffnet, erkennt ihr, von wem er kommt.",
+    "einstiegablauf": "1. **Gemeinsame Einleitung** vorlesen (oben).\n2. **Einladung zeigen:** Jede Figur erhält die Nachricht der Familie Leitner am Morgen persönlich überbracht. Der Brief erscheint im Spielerfenster; eine individuelle Anrede ist am Tisch frei möglich.\n3. **Kurze Anfangsszenen zu Hause:** je Figur ein, zwei Sätze. Impuls: „Wo erreicht dich diese Nachricht, was tust du gerade – und wie machst du dich auf den Weg?“ Zeit zum Fertigmachen.\n4. **Ankunft bei Marianne und Leopold:** einzeln oder gemeinsam. Marianne begrüßt, Leopold wartet in der Wohnstube. Das Sachgespräch beginnt erst, wenn alle fünf da sind; danach Leopolds fester Einstieg und die Spickzettel.",
+    "einstiegfundstueck": "Leitner-Einladung zum Auftrag",
+    "spielertitel": "Wien 1898",
+    "spieleruntertitel": "Der Fall Leitner",
+    "spielerdatum": "17. Oktober 1898"
   },
   "metaV": 2,
   "format": 2

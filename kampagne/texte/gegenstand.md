@@ -2,6 +2,28 @@
 
 Automatisch erzeugte Lesefassung; alle Felder unverändert aus der Inhaltsquelle. IDs und Felder nicht direkt hier bearbeiten.
 
+<a id="obj-einladung-leitner"></a>
+
+## Leitner-Einladung zum Auftrag
+
+ID: `obj-einladung-leitner` · übergeordnet: –
+
+### beschreibung
+
+Die Einladung zum Auftrag am Morgen des 17. Oktober 1898. Jede der fünf Figuren erhält sie persönlich überbracht. Nicht zu verwechseln mit der früheren Rabenau-Einladung an Emil ([[Rabenau-Einladung an Emil]]).
+
+### spielername
+
+Einladung der Familie Leitner
+
+### spielertext
+
+Eine persönlich überbrachte Einladung von Marianne und Leopold Leitner.
+
+### notizen
+
+Wortlaut von Nico angenommen und zur Umsetzung in der App beauftragt (Issue #27, 18.12.2026). Erster erzählerischer Gegenstand: keine Fallauflösung, kein Tod, kein Verschwinden, keine Verbindung zu Rabenau, kein versteckter Zusatzhinweis. Wird in der Ansicht „Einstieg“ mit „Einladung zeigen“ freigegeben.
+
 <a id="obj-kal-emil"></a>
 
 ## Emils Arbeitskalender

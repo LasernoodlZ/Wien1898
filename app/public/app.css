@@ -1083,3 +1083,13 @@ details.ed-sec.pub > summary { color: var(--pub); }
 .map.editing .mapview { outline: 2px dashed var(--accent-line); outline-offset: 2px; }
 .mklist .toggle.on { color: var(--pub); border-color: var(--pub); background: var(--pub-soft); }
 .gmk.on .gmk-p:not(.img) { border-color: var(--pub); }
+
+/* Einstieg: Vorlesetext mit ruhiger Typografie und Leseraum, darunter Ablauf und Präsentationsaktionen */
+.page.intro { max-width: 46rem; }
+.intro-when { margin: -4px 0 18px; color: var(--muted); font: 500 1.05rem/1.4 var(--ui); letter-spacing: .02em; }
+.intro-read { padding: 26px 30px 22px 32px; }
+.intro-read .md { font: 400 1.24rem/1.8 var(--serif); max-width: 38em; }
+.intro-read .md p { margin: 0 0 1.05em; }
+.intro-flow, .intro-acts { margin: 0 0 16px; }
+.intro-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 8px 0; }
+.intro-go { display: flex; justify-content: flex-end; margin: 8px 0 40px; }
