@@ -284,17 +284,17 @@ Nach späteren Beobachtungen fragen. Die Sichtung allein beweist weder ihren inn
 
 <a id="er-land"></a>
 
-## Eine junge Frau fuhr in das genannte Dorf
+## Eine junge Frau fuhr nach Lindenhain außerhalb der Stadt
 
 ID: `er-land` · übergeordnet: –
 
 ### aussage
 
-Grete beobachtete die Abfahrt einer jungen Frau nach [Ortschaft]. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.
+Grete beobachtete die Abfahrt einer jungen Frau nach Lindenhain. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.
 
 ### wozu
 
-[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu diesem Dorf fragen. Erst [[Die Familie besitzt im genannten Dorf ein vertrautes Haus]] konkretisiert den Rückzugsort.
+[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu Lindenhain fragen. Erst [[Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain]] konkretisiert den Rückzugsort.
 
 <a id="er-transfer"></a>
 
@@ -396,17 +396,17 @@ Seine Haltung berücksichtigen. Keine unabhängige Bestätigung von Falkenrieds 
 
 <a id="er-gegenleistung"></a>
 
-## Die Professorin verlangt Johannas Aufenthaltsort
+## Die Professorin fragt nach Johannas Aufenthaltsort
 
 ID: `er-gegenleistung` · übergeordnet: –
 
 ### aussage
 
-Konkrete Hilfe bietet sie erst an, wenn sie den Aufenthaltsort kennt. Sie begründet dies mit verantwortlicher Vorbereitung.
+Sie möchte wissen, wo Johanna ist, und begründet das mit Fürsorge und verantwortlicher Vorbereitung. Ihre Hilfe und die Herausgabe der Unterlagen hängen nicht davon ab (Beschluss Nico, 17.12.2026 (Issue #23)).
 
 ### wozu
 
-Über ihren Preis entscheiden. Keine Kenntnis von Transfertechnik aus dieser Forderung ableiten.
+Entscheiden, ob man ihr den Ort mitteilt. Nur nach Mitteilung kennt sie ihn und kann Hilfe oder Obhut vor Ort anbieten. Keine Kenntnis von Transfertechnik aus dieser Frage ableiten.
 
 <a id="er-bibliothek"></a>
 
@@ -466,7 +466,7 @@ Das Gespräch im Finale soll Johanna und das Wesen zu einem freiwilligen Ende ih
 
 <a id="er-haus"></a>
 
-## Die Familie besitzt im genannten Dorf ein vertrautes Haus
+## Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain
 
 ID: `er-haus` · übergeordnet: –
 
@@ -476,5 +476,5 @@ Marianne kennt das geerbte Haus ihrer Eltern und hält es für einen plausiblen 
 
 ### wozu
 
-Nach einer Spur ins Dorf das ehemalige Haus der Großeltern prüfen. Der Besitz allein beweist weder Johannas Anwesenheit noch ihre Ankunftszeit. Dieser späte Verweis bleibt bewusst ohne automatische Ortsverknüpfung, damit die Ortsübersicht des Elternhauses ihn nicht schon als regulären Startweg ausweist. Nach Ermittlung manuell zum Finalort wechseln.
+Nach der Spur nach Lindenhain das ehemalige Haus der Großeltern prüfen. Der Besitz allein beweist weder Johannas Anwesenheit noch ihre Ankunftszeit. Dieser späte Verweis bleibt bewusst ohne automatische Ortsverknüpfung, damit die Ortsübersicht des Elternhauses ihn nicht schon als regulären Startweg ausweist. Nach Ermittlung manuell zum Finalort wechseln.
 

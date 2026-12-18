@@ -12,6 +12,12 @@ ID: `raum-wohnstube` · übergeordnet: ort-leitner
 
 Die Eltern empfangen die befreundete Gruppe. Die Stube vermittelt die Leere nach Emils Tod. Der Zustand ist kein zusätzliches kriminaltechnisches Rätsel. Die Eltern waren bei der Tat nicht anwesend.
 
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Keine Probe nötig: Eltern erzählen offen. Optional Soziales + Einfühlungsvermögen für ein ruhigeres Gespräch.
+
 <a id="raum-emil"></a>
 
 ## Emils Zimmer
@@ -21,6 +27,12 @@ ID: `raum-emil` · übergeordnet: ort-leitner
 ### beschreibung
 
 Einbandentwürfe und persönliche Arbeitsunterlagen. Arbeitskalender und Bertas Nachricht öffnen Buchbinderei und Blumenhandlung. Hier liegt keine Rabenau-Einladung.
+
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Ohne Probe: Kalender und Bertas Brief werden gefunden. Optional Wissen + Wahrnehmung: schneller.
 
 <a id="raum-johanna"></a>
 
@@ -62,6 +74,12 @@ ID: `raum-buch-schreib` · übergeordnet: ort-buch
 
 Hinterer Schreib- und Lagerbereich mit Emils privaten Papieren, Beobachtungsheft und Einladung. Moser schützt die Unterlagen der Kunden.
 
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Überzeugen bei Moser: Erfolg = Einsicht allein; Fehlschlag = Moser bleibt dabei oder fragt erst bei den Leitners. Einladung umdrehen ohne Probe.
+
 <a id="raum-blumen-vorn"></a>
 
 ## Verkaufsraum der Blumenhandlung
@@ -81,6 +99,12 @@ ID: `raum-blumen-hinten` · übergeordnet: ort-blumen
 ### beschreibung
 
 Bindetisch und Wasserstelle, dahinter kühles Lager und winziger Hof. Im schmalen Holzschrank befinden sich persönliche Fächer.
+
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Einfühlungsvermögen bei Berta: Erfolg = sie bietet Hannas Fach selbst an; Fehlschlag = Herr Kern erlaubt den Zugang.
 
 <a id="raum-reiter-warten"></a>
 
@@ -102,6 +126,12 @@ ID: `raum-reiter-sprechen` · übergeordnet: ort-reiter
 
 Vertrauliches Gespräch und verschlossene Patientenunterlagen. Keine frei ausliegenden Akten.
 
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Optional Soziales + Überzeugen: Erfolg = Reiter liest aus dem Patientenvermerk (R02). Optional Wissen + Medizin: eigene Einordnung von R01, kein neuer Befund.
+
 <a id="raum-rabenau-empfang"></a>
 
 ## Empfangszimmer Rabenau
@@ -120,7 +150,13 @@ ID: `raum-rabenau-salon` · übergeordnet: ort-rabenau
 
 ### beschreibung
 
-Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen.
+Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen. Emil war geschätzter Gast; Johanna war nie bei der Abendgesellschaft.
+
+### proben
+
+Vorschläge (unverbindlich), Details in session/PROBENVORSCHLAEGE.md. Aufrichtiges, diskretes Gespräch öffnet Schulden, Angebot und Falkenrieds Adresse ohne Probe.
+
+Optional Soziales + Überzeugen oder Etikette: Rabenau spricht offener und ausführlicher. Deutlich misslungen (Bloßstellung, Drohung): Gespräch endet; die Kirchenspur führt unabhängig zu Falkenried (S06).
 
 <a id="raum-rabenau-papiere"></a>
 
@@ -131,6 +167,12 @@ ID: `raum-rabenau-papiere` · übergeordnet: ort-rabenau
 ### beschreibung
 
 Geschäftliche und persönliche Korrespondenz. Nicht frei zugänglich; Einsicht nach Vertrauen, Verhandlung oder eigenem Vorgehen.
+
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Heimlich: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Eder ertappt die Gruppe. A05 auch über S06.
 
 <a id="raum-kirche"></a>
 
@@ -162,6 +204,12 @@ ID: `raum-register` · übergeordnet: ort-kirche
 
 Enge trockene Sammlung von Kirchenbüchern, Briefen, Nachlässen und älteren Berichten. Grete kennt die Bestände.
 
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Ohne Probe lesbar. Optional Wissen + Geschichte, Theologie oder alte Schriften: schneller gefunden und gelesen.
+
 <a id="raum-kirchvorplatz"></a>
 
 ## Vorplatz St. Severin
@@ -170,7 +218,7 @@ ID: `raum-kirchvorplatz` · übergeordnet: ort-kirche
 
 ### beschreibung
 
-Umfeld des späteren Abfahrtsbeobachtens. Ein Kutscher ist ein optionaler weiterer Ermittlungsansatz, keine immer anwesende Auskunftsperson.
+Umfeld des späteren Abfahrtsbeobachtens. Der Kutscher als Zeuge ist zurückgestellt (F21); keine Kutscher-Szene vorbereitet.
 
 <a id="raum-heller"></a>
 
@@ -182,6 +230,12 @@ ID: `raum-heller` · übergeordnet: ort-heller
 
 Handbeschriftete Schilder, Lupen, Waage und Literatur. Heller erklärt ungewöhnliche Naturformen, wenn echtes Interesse besteht.
 
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Ohne Probe: H01 und H03. Optional Wissen + Naturkunde; Soziales + Feilschen für den Preis (H02). Kauf für H03 nicht nötig.
+
 <a id="raum-falkenried-empfang"></a>
 
 ## Salon Falkenried
@@ -191,6 +245,14 @@ ID: `raum-falkenried-empfang` · übergeordnet: ort-falkenried
 ### beschreibung
 
 Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch.
+
+Empfang (Beschluss 17.12.2026): Ohne Anlass verweist das Haus auf einen Termin in einigen Tagen. Wird der Fall Emil/Johanna erwähnt, empfängt sie die Gruppe sofort.
+
+### proben
+
+Vorschläge (unverbindlich), Details in session/PROBENVORSCHLAEGE.md. Geschwärzte Abschrift (F10) ohne Probe auf gezielte Fragen.
+
+Optional Soziales + Menschenkenntnis: Die Figur merkt, dass sie beschönigt und mehr weiß. Nachhaken bleibt höflich-bestimmt abgewiesen; keine Offenlegung durch eine einzelne Probe. Kein Geständnis.
 
 <a id="raum-falkenried-bib"></a>
 
@@ -202,6 +264,12 @@ ID: `raum-falkenried-bib` · übergeordnet: ort-falkenried
 
 Fachliteratur und Familienbestand. Altes originales Nachtgeflecht, Ritualüberlieferung und Karte zur passenden Ablage. Zugang durch soziales Vorgehen, Erkundung oder andere plausible Ideen.
 
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Erlaubt ohne Probe, sonst Handeln + Schleichen. Optional Wissen + Wahrnehmung für Kontext zur Karte F09.
+
 <a id="raum-falkenried-labor"></a>
 
 ## Forschungsanbau Falkenried
@@ -211,6 +279,12 @@ ID: `raum-falkenried-labor` · übergeordnet: ort-falkenried
 ### beschreibung
 
 Vorbereitung und Untersuchungsräume, technische Aufzeichnungen und Transferinfrastruktur. Zutritt und Fundbedingungen situativ.
+
+### proben
+
+Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.
+
+Nur bei Zugang: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Georg oder Ida bemerken etwas.
 
 <a id="raum-falkenried-privat"></a>
 
@@ -230,5 +304,11 @@ ID: `raum-land-stube` · übergeordnet: ort-land
 
 ### beschreibung
 
-Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf.
+Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf. Angriffe des Wesens erst beim Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen. Optionaler Ausklang bei den Leitners siehe session/FINALE.md.
+
+### proben
+
+**Vereinbarte Szenenregel (Nico, 17.12.2026), keine allgemeine How-to-be-a-Hero-Regel:** Ob eine Figur das Wesen sieht, wird je Figur einzeln gewürfelt, Grundchance 70 %. Nach Erfolg bleibt es für diese Figur sichtbar. Erneute Versuche sind erlaubt. Eine passende Fähigkeit darf berücksichtigt werden; ein fester Bonus oder eine Verrechnung ist nicht beschlossen. Die Aufmerksamkeit des Wesens spielt für die Wahrnehmung eine Rolle, es kann gezieltes Ansprechen oder Suchen aber nicht bewusst vollständig abblocken.
+
+Vorschläge (unverbindlich): Optional Soziales + Einfühlungsvermögen, damit Johanna früher über den Abend spricht. Keine Probe ersetzt das beiderseitige freiwillige Loslassen. Details in session/PROBENVORSCHLAEGE.md.
 

@@ -97,6 +97,7 @@ const SCHEMA = (() => {
         // Handout-Abschnitt eines Fundstücks (nur wenn die Quelle ein Gegenstand ist)
         { key: 'abschnitt', label: 'Abschnitt im Fundstück', kind: 'text', hint: 'z. B. Vorderseite, Rückseite, Seite 2 – Überschrift für die Spieler' },
         { key: 'spielertext', label: 'Text für die Spieler', kind: 'md', hint: 'Öffentliche Fassung, erst nach ausdrücklicher Freigabe sichtbar. Offene Angaben in [eckigen Klammern] werden vor der Freigabe angemahnt.' },
+        { key: 'darstellung', label: 'Darstellung im Spielerfenster', kind: 'select', options: ['', 'Papier'], hint: '„Papier“: Abschnitt als heller Brief mit Serifenschrift (z. B. für Briefe und Einladungen)' },
         notizen
       ]
     },
@@ -181,8 +182,20 @@ const SCHEMA = (() => {
     { key: 'wahrheit', label: 'Was wirklich geschah', kind: 'md', secret: true },
     { key: 'verlauf', label: 'Grober Verlauf', kind: 'md' },
     { key: 'enden', label: 'Mögliche Enden', kind: 'md' },
-    { key: 'notizen', label: 'Notizen', kind: 'md' }
+    { key: 'notizen', label: 'Notizen', kind: 'md' },
+    // Einstieg: eigene Ansicht der Spielleitung vor der ersten Szene (nur für die Spielleitung)
+    { key: 'einstiegtext', label: 'Einstieg: Vorlesetext', kind: 'read', hint: 'Gemeinsame Einleitung zum Vorlesen; erscheint in der Ansicht „Einstieg“' },
+    { key: 'einstiegablauf', label: 'Einstieg: Ablauf', kind: 'md', hint: 'Kurzer Ablauf und Spielimpuls unter dem Vorlesetext' },
+    { key: 'einstiegfundstueck', label: 'Einstieg: Fundstück', kind: 'text', hint: 'Titel des Gegenstands, den „Einladung zeigen“ samt seinen Abschnitten freigibt' },
+    // Titelbild im Spielerfenster: öffentlich, sobald die Spielleitung „Spielertitel zeigen“ wählt
+    { key: 'spielertitel', label: 'Spielertitel', kind: 'text', hint: 'Öffentlich: großer Titel im Spielerfenster, z. B. „Wien 1898“' },
+    { key: 'spieleruntertitel', label: 'Spieler-Untertitel', kind: 'text', hint: 'Öffentlich: Untertitel im Spielerfenster, z. B. „Der Fall Leitner“' },
+    { key: 'spielerdatum', label: 'Spieler-Datum', kind: 'text', hint: 'Öffentlich: Tag im Spiel, z. B. „17. Oktober 1898“ – kein echtes Sitzungsdatum' }
   ];
+  // Öffentliche Felder des Überblicks (Titelbild im Spielerfenster); alles andere bleibt bei der Spielleitung
+  const PUBLIC_OVERVIEW = ['spielertitel', 'spieleruntertitel', 'spielerdatum'];
+  // Was das Spielerfenster zeigt: Titelbild, Karte oder Fundstücke (state.anzeige.modus)
+  const ANZEIGE_MODI = ['titel', 'karte', 'fund'];
 
   const sessionFields = [
     { key: 'titel', label: 'Titel', kind: 'text' },
@@ -217,7 +230,7 @@ const SCHEMA = (() => {
   const SPECIAL_KINDS = ['image', 'markers', 'symbols', 'size'];
   const SYMBOL_SIZE = 4; // Vorgabe für die Symbolgröße (Prozent der Kartenbreite)
 
-  return { types, order, overviewFields, sessionFields, HALTUNG, HINT_STATES, DEFAULT_TIMES, MARKER_ICONS, MARKER_SICHT, SPECIAL_KINDS, SYMBOL_SIZE, EVENT_STATES, EVENT_LABEL };
+  return { types, order, overviewFields, PUBLIC_OVERVIEW, ANZEIGE_MODI, sessionFields, HALTUNG, HINT_STATES, DEFAULT_TIMES, MARKER_ICONS, MARKER_SICHT, SPECIAL_KINDS, SYMBOL_SIZE, EVENT_STATES, EVENT_LABEL };
 })();
 root.SCHEMA = SCHEMA;
 if (typeof module !== 'undefined' && module.exports) module.exports = SCHEMA;

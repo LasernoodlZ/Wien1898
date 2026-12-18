@@ -6,7 +6,7 @@ Zielsession: Freitag, 18.12.2026. Quelle: lokale Abenteuerdatei rev 98, aktualis
 
 | Bereich | Stand |
 |---|---|
-| Rahmen | Wien 1898; menschlicher Ermittlungsfall mit schrittweise mythologischem Übernatürlichen; drei bis fünf Stunden als bisheriger Plan |
+| Rahmen | Wien 1898, spielintern ab Montag, 17. Oktober 1898 (realer Sitzungstermin Freitag, 18.12.2026); menschlicher Ermittlungsfall mit schrittweise mythologischem Übernatürlichen; drei bis fünf Stunden als bisheriger Plan |
 | Aufhänger | Familie Leitner bittet befreundete Figuren, Johanna zu finden und Emils Tod unvoreingenommen zu untersuchen |
 | Struktur | Drei Startspuren: Buchbinderei, Blumenhandlung, Arzt; spätere Verbindungen zu Rabenau, Kirche, Heller und Falkenried |
 | Umfang | 9 Orte, 23 Räume/Bereiche, 20 NSC, 49 Hinweise, 34 Erkenntnisse, 18 Gegenstände, 4 Notizen, 1 Ereignis, 1 Karte |
@@ -51,6 +51,6 @@ Aktuelle Daten zeigen, was die App tatsächlich enthält. Historische Änderungs
 - F04: dokumentierter Beschluss zum Verschweigen in der Repository-Kopie abgeglichen; F17 bleibt ein noch nicht fertiges Handout.
 - F05/F13: Träne schützt nicht bei Tötung; Falkenried kennt den Ort nur durch die Gruppe und kann dann Hilfe/Obhut anbieten.
 - [Regelblatt](../session/SPIELLOGIK.md), [Finalszene](../session/FINALE.md) und [Hinweiswege](../session/HINWEISWEGE.md) ausgearbeitet.
-- Warnformulierungen und zweite Heimkehrquelle sind vorbereitete Vorschläge. F06/F07 bleiben bis zur Abstimmung/Übernahme in Arbeit.
+- Warnformulierungen seit 17.12.2026 in den Fundtexten S03, S04a, S05, F03, F04 (F06). Zweite Heimkehrquelle seit 17.12.2026 bei Heller umgesetzt (F07, H03).
 - F08 bleibt für den Fall ohne erneuten Grete-/Elternkontakt offen. F12 bleibt von Warntexten/Zweitquelle abhängig.
 - Aufgaben von Claude (Satzkorrekturen, Platzhaltervorschläge, NSC-Spickzettel) nicht bearbeitet. Laufende App nicht geändert.

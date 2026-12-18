@@ -14,7 +14,7 @@ Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der Ap
 
 Schauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.
 
-Schauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. F09 Karte noch nicht textfertig.
+Schauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname (Lindenhain), Adressen, Einladungsangaben, Spielschuld (1.000 Gulden) und Hellers Etikett am 17.12.2026 festgelegt (F09). F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. Hinweis F09 (Bibliothekskarte) noch nicht textfertig.
 
 L05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.
 
@@ -32,15 +32,19 @@ ID: `notiz-zeit` · übergeordnet: –
 
 ### text
 
-D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.
+Spielinterner Beginn: Montagmorgen, 17. Oktober 1898, Wien (Beschluss 17.12.2026, Issue #19). Nicht mit dem realen Sitzungstermin Freitag, 18.12.2026 verwechseln. Rabenau-Abendgesellschaft laut Einladung: Donnerstag, 29. September 1898, halb acht Uhr. Kein Versuchsdatum festgelegt.
 
-D−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.
+D−2 · Samstag, 15. Oktober 1898, abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.
 
-D morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.
+D−1 · Sonntag, 16. Oktober 1898: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.
 
-D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortschaft]. Wissen erst danach verfügbar.
+D · Montag, 17. Oktober 1898, morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.
+
+D mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Lindenhain. Wissen erst danach verfügbar.
 
 D früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.
+
+Frühe Ankunft der Gruppe: Haus vor Johannas Eintreffen leer, ohne Sichtung und ohne Ausschluss des Ortes; Überschneidung unterwegs oder späteres Eintreffen möglich (session/FINALE.md).
 
 D abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.
 
@@ -74,11 +78,11 @@ ID: `notiz-ereignis-mittag` · übergeordnet: –
 
 **Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.
 
-**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“
+**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain außerhalb der Stadt abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“
 
 **Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.
 
-**Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.
+**Danach:** [[G01 · Marianne verbindet Lindenhain mit dem Familienhaus]] kann die Zielangabe „Lindenhain“ mit dem geerbten Haus verbinden.
 
-**Aktueller App-Stand:** Als Vorbereitungsnotiz importierbar. Automatisches Aufpoppen und Ereignisstatus sind ein Auftrag für Claude, noch keine vorhandene Funktion. Vorschlag für spätere Status: offen, erinnert, weitergegeben; Zurückstellen der Tageszeit darf keine Duplikate erzeugen.
+**App-Stand (16.12.2026):** Umgesetzt als Ereignis [[Gretes Nachricht]]. Es erscheint in „Sitzung leiten“ als Erinnerung, sobald die SL mittags einstellt oder die Mittagsphase überspringt. Zustände: fällig, zurückgestellt, mitgeteilt, entfällt; dauerhaft im Spielstand, Zurückstellen der Tageszeit erzeugt keine Wiederholung. S09 wird erst bei „Den Figuren mitgeteilt“ als erzählt markiert.
 

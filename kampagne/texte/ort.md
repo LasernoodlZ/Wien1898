@@ -208,7 +208,7 @@ Eine kundige Forscherin mit eigener Agenda und zugänglicheren oder verborgenen 
 
 Ältere Familienvilla mit ummauertem Garten, teilweise für Forschung umgebaut. Prof. Dr. von Falkenried ist aufmerksam und gesellschaftlich sicher. Sie gesteht einer zufälligen Ermittlergruppe weder Schuld noch Versuchszusammenhänge. Sie möchte die Gruppe beobachten und glaubt, bei einem Scheitern selbst eingreifen zu können.
 
-Konkrete Hilfe im Gespräch erst gegen den Aufenthaltsort Johannas: Sie begründet dies mit der Vorbereitung und Einschätzung der Situation. Das ist ihre soziale Bedingung, keine zusätzliche kosmische Ritualvoraussetzung. Unabhängige Quellen in Kirche und Bibliothek bleiben möglich. Wer weit genug ins Haus gelangt, kann theoretisch die ganze Wahrheit finden. Noch nicht formulierte Dokumente dürfen nicht als fertig ausgearbeitete Hinweise behandelt werden.
+Konkrete Hilfe im Gespräch: Sie fragt nach Johannas Aufenthaltsort und begründet das mit Vorbereitung und Einschätzung der Situation. Nimmt die Gruppe ihre Hilfe an, gibt sie Anhänger und Anwendungsunterlagen auch ohne Ortsangabe mit (Beschluss Nico, 17.12.2026 (Issue #23)). Für die Glasröhre verweist sie auf Hellers Naturalienhandlung (Beschluss Nico, 17.12.2026 (Issue #24)). Keine kosmische Ritualvoraussetzung. Unabhängige Quellen in Kirche und Bibliothek bleiben möglich. Wer weit genug ins Haus gelangt, kann theoretisch die ganze Wahrheit finden. Noch nicht formulierte Dokumente dürfen nicht als fertig ausgearbeitete Hinweise behandelt werden.
 
 **Weiterführende Spuren für die Spielleitung:** [[Hellers Naturalienhandlung]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.
 
@@ -236,13 +236,15 @@ Johannas später Rückzugsort und bevorzugter Finalschauplatz.
 
 Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.
 
-Johanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorfname und Fahrzeit bleiben offen.
+Johanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Ortsangabe: Lindenhain außerhalb der Stadt, im Wienerwald, etwa zwei Kutschenstunden von Wien (Beschluss F09, 17.12.2026). Das Haus liegt abgelegen; ein Dorf ist kein zusätzlicher Schauplatz (Beschluss Nico, 17.12.2026 (Issue #24)).
 
 ### notizen
 
 Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.
 
 Ankunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.
+
+Frühe Ankunft (Generalprobe 17.12.2026, Issue #22): Nach der tatsächlich gesetzten Weltzeit prüfen, ob Johanna schon hier ist; nicht jede frühe Ankunft automatisch leer machen. Vor ihrer Ankunft ist das Haus unbewohnt und zeigt keine Spur von ihr. Tür und Zugang flexibel behandeln, ohne neue Hinweisquelle. Ein leeres Haus ist keine Sichtung und schließt den Ort nicht aus. Wartet die Gruppe oder überschneidet sich die Anreise, kann Johanna später eintreffen. Szenenhilfe: session/FINALE.md, Abschnitt „Frühe Ankunft“.
 
 ### tageszeiten
 
@@ -253,5 +255,5 @@ abends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Falkenried kann 
 
 ### vorlesen
 
-Etwas abseits des Dorfes steht ein kleines Haus mit verputzten Wänden und hölzernen Fensterläden. Ein niedriger Zaun umgibt den Garten; hinter dem Haus wachsen alte Obstbäume. Der schmale Weg endet an einer schlichten Haustür. Von hier aus könnt ihr nicht erkennen, ob jemand im Inneren ist.
+Abgelegen steht ein kleines Haus mit verputzten Wänden und hölzernen Fensterläden. Ein niedriger Zaun umgibt den Garten; hinter dem Haus wachsen alte Obstbäume. Der schmale Weg endet an einer schlichten Haustür. Von hier aus könnt ihr nicht erkennen, ob jemand im Inneren ist.
 

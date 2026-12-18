@@ -567,6 +567,7 @@
            <button class="add" data-act="newEntry" data-type="${sub.type}" title="${esc(T[sub.type].label)} anlegen" aria-label="${esc(T[sub.type].label)} anlegen">+</button>`;
       h += `<div class="sb-fix">
         <a class="nav-item ${r.view === 'overview' ? 'active' : ''}" href="#/a/${a.id}">Überblick</a>
+        ${introReady() ? `<a class="nav-item ${r.view === 'einstieg' ? 'active' : ''}" href="#/a/${a.id}/einstieg">Einstieg</a>` : ''}
         <a class="nav-item lead ${r.view === 's' ? 'active' : ''}" href="#/a/${a.id}/s">Sitzung leiten${cur ? ` <span class="muted">· ${esc(String(cur.nr || ''))}</span>` : ''}</a>
         <div class="sb-tabs" role="tablist" aria-label="Bereiche">${NAV.map(t => `<button role="tab" class="sbt ${t === tab ? 'on' : ''}" aria-selected="${t === tab}" data-act="navTab" data-tab="${t.k}">${t.label}${t.k === 'handlung' && due ? dueDot : ''}</button>`).join('')}</div>
         <div class="sb-subs" role="tablist" aria-label="${esc(tab.label)}">${tab.subs.map(s => `<button role="tab" class="sbs ${s === sub ? 'on' : ''}" aria-selected="${s === sub}" data-act="navSub" data-sub="${s.k}"><span class="sl">${esc(s.label)}</span> <span class="cnt">${count(s) || ''}</span>${s.type === 'ereignis' && due ? dueDot : ''}</button>`).join('')}</div>
@@ -610,6 +611,7 @@
       h = e ? `<article class="page ${e.type === 'karte' ? 'mappage' : ''}">${viewEntry(e)}</article>` : `<div class="page"><p class="muted">Dieser Eintrag existiert nicht mehr.</p></div>`;
     }
     else if (S.route.view === 's') h = viewSession();
+    else if (S.route.view === 'einstieg') h = viewIntro();
     else if (S.route.view === 't') h = viewList(S.route.id);
     else h = viewOverview();
     m.innerHTML = h;
@@ -647,7 +649,7 @@
   // gegliedert und einklappbar, am Ende der Vorbereitungscheck nach Gewicht.
   function viewOverview() {
     const a = S.adv, o = a.overview;
-    const facts = SCHEMA.overviewFields.filter(f => f.kind === 'text' && o[f.key]);
+    const facts = SCHEMA.overviewFields.filter(f => f.kind === 'text' && o[f.key] && !/^(einstieg|spieler)/.test(f.key));
     const s = activeSession();
     const scene = s && byId(s.szene);
     const chk = prepData();
@@ -667,6 +669,9 @@
         </div>
       </header>
       <div class="starts">
+        ${introReady() ? `<a class="start-c" href="#/a/${a.id}/einstieg">
+          <b>Einstieg</b>
+          <span>Vorlesetext, Spielertitel und Einladung · nur für dich</span></a>` : ''}
         <a class="start-c main" href="#/a/${a.id}/s">
           <b>${s ? `${esc(sessionName(s))} fortsetzen` : 'Erste Sitzung beginnen'}</b>
           <span>${s ? `${scene ? esc(entryLabel(scene)) : 'noch kein Schauplatz'} · ${nowTime() ? esc(nowTime()) : 'Tageszeit egal'}` : 'Szene, Mitschrift und Freigaben an einem Ort'}</span></a>
@@ -1231,7 +1236,7 @@
     return {
       id: REL.publicKey(g.id), name: pubTxt(g.f.spielername) || '(kein Name für die Spieler)',
       ...(g.f.spielerbild ? { bild: g.f.spielerbild } : {}), text: pubTxt(g.f.spielertext),
-      abschnitte: REL.itemSections(S.adv, g.id).filter(h => pubTxt(h.f.spielertext)).map(h => ({ id: REL.publicKey(h.id), titel: pubTxt(h.f.abschnitt), text: pubTxt(h.f.spielertext), _h: h }))
+      abschnitte: REL.itemSections(S.adv, g.id).filter(h => pubTxt(h.f.spielertext)).map(h => ({ id: REL.publicKey(h.id), titel: pubTxt(h.f.abschnitt), text: pubTxt(h.f.spielertext), ...(h.f.darstellung === 'Papier' ? { papier: true } : {}), _h: h }))
     };
   }
 
@@ -1812,6 +1817,7 @@
           <select data-change="pickSession" aria-label="Sitzung wählen">${opts}</select>
           <button class="btn ghost" data-act="editSession">Sitzung bearbeiten</button>
           <button class="btn ghost" data-act="newSession">+ Neue Sitzung</button>
+          ${introReady() ? `<a class="btn ghost" href="#/a/${a.id}/einstieg" title="Vorlesetext, Spielertitel und Einladung">Einstieg</a>` : ''}
           <span class="grow"></span>
           ${erk.length ? `<button class="btn" data-act="qvOpen" data-kind="erk" aria-haspopup="dialog" title="Alle Erkenntnisse mit Haken für „verstanden“">Erkenntnisse <span class="cnt">${erk.filter(x => understood(x.id)).length}/${erk.length}</span></button>` : ''}
           <button class="btn sess-logbtn" data-act="qvOpen" data-kind="log" aria-haspopup="dialog">Mitschrift <kbd>N</kbd></button>
@@ -1841,6 +1847,64 @@
         }).join('')}</section>` : ''}
       </aside>
     </div>`;
+  }
+
+  // ---------------- Einstieg ----------------
+  // Eigene Ansicht nur für die Spielleitung: Vorlesetext, Ablauf und Präsentationsaktionen.
+  // Öffnen und Lesen verändern nichts; erst die Aktionen schalten das Spielerfenster oder geben frei.
+  // „Zur Sitzung“ führt in die gewählte Sitzung und legt keine neue an.
+  function introReady() { const o = (S.adv && S.adv.overview) || {}; return !!(o.einstiegtext || o.einstiegablauf || o.einstiegfundstueck); }
+  function viewIntro() {
+    const a = S.adv, o = a.overview || {};
+    const s = activeSession();
+    const g = REL.introItem(a);
+    const shown = REL.shownView(a);
+    const gShown = g && REL.itemShown(a, g);
+    const secs = g ? REL.itemSections(a, g.id).filter(h => (h.f.spielertext || '').trim()) : [];
+    const allOpen = gShown && secs.every(h => REL.sectionShown(a, h));
+    const when = [o.spielerdatum, nowTime()].filter(Boolean).join(' · ');
+    const modeLabel = { titel: 'Titelbild', karte: 'Karte', fund: 'Fundstücke' };
+    const pl = playerOpen() ? '' : ' <span class="muted small">(öffnet das Spielerfenster)</span>';
+    return `<article class="page intro">
+      <header class="ehead">
+        <div class="crumbs"><a href="#/a/${a.id}">Abenteuer</a></div>
+        <div class="etitle"><h1>${esc(a.title)}</h1></div>
+        <div class="eactions"><button class="btn ghost" data-act="editOverview" title="Vorlesetext, Ablauf und Titel stehen im Überblick">Bearbeiten</button></div>
+      </header>
+      ${when ? `<p class="intro-when">${esc(when)}</p>` : ''}
+      ${o.einstiegtext ? `<aside class="readaloud lead intro-read"><div class="ra-label">Vorlesen · nur für dich</div><div class="md">${md(o.einstiegtext)}</div></aside>` : '<p class="muted">Noch kein Vorlesetext. Im Überblick unter „Einstieg: Vorlesetext“ eintragen.</p>'}
+      ${o.einstiegablauf ? `<section class="card intro-flow"><h3>Ablauf</h3><div class="md">${md(o.einstiegablauf)}</div></section>` : ''}
+      <section class="card intro-acts" aria-label="Spielerfenster und Sitzung">
+        <h3>Spielerfenster</h3>
+        <p class="muted small">Gerade gewünscht: ${shown ? esc(modeLabel[shown.modus]) : 'nichts (die Spieler wählen selbst)'}${g ? ` · Einladung ${allOpen ? '<b>freigegeben</b>' : gShown ? 'im Inventar, Abschnitte teils verborgen' : 'noch verborgen'}` : ''}</p>
+        <div class="intro-btns">
+          <button class="btn" data-act="showPlayer" data-modus="titel" ${o.spielertitel ? '' : 'disabled title="Im Überblick fehlt der Spielertitel"'}>Spielertitel zeigen</button>
+          ${g ? `<button class="btn primary" data-act="showIntroItem" title="Gibt „${esc(g.f.spielername || g.title)}“ und ${secs.length === 1 ? 'seinen Abschnitt' : 'seine Abschnitte'} frei und öffnet sie im Spielerfenster">Einladung zeigen</button>` : '<span class="muted small">Kein Einstiegs-Fundstück eingetragen.</span>'}
+          <button class="btn ghost" data-act="showPlayer" data-modus="karte">Karte zeigen</button>
+          <button class="btn ghost" data-act="showPlayer" data-modus="fund">Fundstücke zeigen</button>
+        </div>
+        <p class="muted small">Nur „Einladung zeigen“ gibt etwas frei. Titel, Karte und Fundstücke schalten nur die Ansicht um; Freigaben bleiben, wie sie sind.${pl}</p>
+      </section>
+      <div class="intro-go">
+        <a class="btn primary" href="#/a/${a.id}/s">${s ? `Zur Sitzung · ${esc(sessionName(s))}` : 'Zur Sitzung'}</a>
+      </div>
+    </article>`;
+  }
+  async function showPlayer(modus) {
+    if (!playerOpen()) openPlayerWindow();
+    try { const r = await api('PATCH', `adventures/${S.adv.id}/state`, { anzeige: { modus } }); S.adv.rev = r.rev; S.adv.state = r.state; }
+    catch (err) { toast('Nicht gespeichert: ' + esc(err.message), 'bad'); }
+    render();
+  }
+  async function showIntroItem() {
+    if (!playerOpen()) openPlayerWindow();
+    try {
+      const r = await api('POST', `adventures/${S.adv.id}/state/einladung`, {});
+      S.adv.rev = r.rev; S.adv.state = r.state;
+      const g = REL.introItem(S.adv);
+      toast(`„${esc((g && g.f.spielername) || 'Einladung')}“ ist freigegeben und im Spielerfenster geöffnet.`);
+    } catch (err) { toast('Nicht freigegeben: ' + esc(err.message), 'bad'); }
+    render();
   }
 
   // Mitschrift: Eingabe und die letzten Einträge (in der Seitenspalte und in der Schnellansicht)
@@ -2960,6 +3024,8 @@
     },
     mapShow(el) { if (REL.shownMap(S.adv) !== byId(el.dataset.id) || S.adv.state.karte !== el.dataset.id) setShownMap(el.dataset.id); },
     mapWindow() { openPlayerWindow(); },
+    showPlayer(el) { showPlayer(el.dataset.modus); },
+    showIntroItem() { showIntroItem(); },
     mapToggle(el) { toggleMarker(el.dataset.id, el.dataset.mid); },
     invToggle(el) { invToggle(el.dataset.id); },
     handoutToggle(el) { handoutToggle(el.dataset.id); },

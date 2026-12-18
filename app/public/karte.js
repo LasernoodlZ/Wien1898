@@ -1,5 +1,7 @@
 'use strict';
-// Spielerfenster mit zwei Ansichten:
+// Spielerfenster mit drei Ansichten:
+// – Titel: Titelbild mit öffentlichem Titel, Untertitel und Spieltag (GET /api/spieler/anzeige/:abenteuer);
+//   die Spielleitung wählt es ausdrücklich, ebenso den Wechsel zu Karte oder Fundstücken (anzeige.n zählt mit)
 // – Karte: die freigegebene Karte mit den sichtbaren Markierungen (GET /api/spieler/karte/:abenteuer;
 //   nur Bild, Symbolgröße, Namen, Symbole und Positionen)
 // – Fundstücke: das Gruppeninventar (GET /api/spieler/fundstuecke/:abenteuer; nur freigegebene Gegenstände
@@ -21,17 +23,54 @@
     get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* */ } }
   };
-  let view = store.get('sl.karte.view', 'karte') === 'fund' ? 'fund' : 'karte';
+  const VIEWS = ['karte', 'fund', 'titel'];
+  let view = VIEWS.includes(store.get('sl.karte.view', 'karte')) ? store.get('sl.karte.view', 'karte') : 'karte';
   function setView(v) {
     view = v;
     store.set('sl.karte.view', v);
-    document.body.classList.toggle('v-karte', v === 'karte');
-    document.body.classList.toggle('v-fund', v === 'fund');
+    for (const x of VIEWS) document.body.classList.toggle('v-' + x, v === x);
     for (const b of document.querySelectorAll('#tabs button')) b.classList.toggle('on', b.dataset.view === v);
     $('#fund').hidden = v !== 'fund';
+    $('#titel').hidden = v !== 'titel';
     if (v === 'fund') renderItems(true);
+    else if (v === 'titel') renderTitle();
     else document.title = (data && data.karte ? data.karte.titel : 'Karte') + ' – Karte';
     wake();
+  }
+
+  // ---------- Titelbild und Präsentationswunsch der Spielleitung ----------
+  // Der Server liefert nur { titel: { spielertitel?, spieleruntertitel?, spielerdatum? }, anzeige: { modus, n, fund? } | null }.
+  // Eine Anweisung wird einmal ausgeführt (n gemerkt); danach wählen die Spieler frei, und Neuladen bleibt in der Ansicht.
+  const showKey = 'sl.anzeige.n.' + adv;
+  let show = null;
+  function renderTitle() {
+    const t = (show && show.titel) || {};
+    $('#titel .t-main').textContent = t.spielertitel || '';
+    $('#titel .t-sub').textContent = t.spieleruntertitel || '';
+    $('#titel .t-sub').hidden = !t.spieleruntertitel;
+    $('#titel .t-date').textContent = t.spielerdatum || '';
+    $('#titel .t-date').hidden = !t.spielerdatum;
+    document.title = [t.spielertitel, t.spieleruntertitel].filter(Boolean).join(' · ') || 'Spielerfenster';
+  }
+  async function loadShow() {
+    let r;
+    try {
+      const res = await fetch(`/api/spieler/anzeige/${encodeURIComponent(adv)}`, { cache: 'no-store' });
+      if (res.status === 401) { location.href = '/login.html'; return; }
+      r = await res.json();
+      if (!res.ok) throw new Error(r.error || res.status);
+    } catch { return; }
+    show = r;
+    const a = r.anzeige;
+    if (a && store.get(showKey, null) !== a.n) {
+      store.set(showKey, a.n);
+      if (a.modus === 'fund' && a.fund) { openId = a.fund; store.set(openKey, a.fund); }
+      else if (a.modus === 'fund') { openId = null; store.set(openKey, null); }
+      if (a.modus === 'fund') { await loadItems(); markOpenSeen(); }
+      setView(a.modus);
+      return;
+    }
+    if (view === 'titel') renderTitle();
   }
 
   // ---------- Fundstücke ----------
@@ -105,6 +144,7 @@
     // Bei einer Aktualisierung bleibt die Leseposition; beim Wechsel der Ansicht beginnt sie oben
     fundEl.scrollTop = viewChanged ? 0 : top;
   }
+  function markOpenSeen() { const it = items && openId && items.find(x => x.id === openId); if (it) markSeen(it); }
   function openItem(id) { openId = id; store.set(openKey, id); renderItems(true); }
 
   let noteTimer = null;
@@ -177,9 +217,9 @@
     const es = new EventSource('/api/events');
     es.onmessage = msg => {
       let d; try { d = JSON.parse(msg.data); } catch { return; }
-      if (d.adv === adv || (d.removed && d.removed === adv)) { clearTimeout(timer); timer = setTimeout(() => { load(); loadItems(); }, 120); }
+      if (d.adv === adv || (d.removed && d.removed === adv)) { clearTimeout(timer); timer = setTimeout(() => { load(); loadItems(); loadShow(); }, 120); }
     };
-    es.onopen = () => { load(); loadItems(); };
+    es.onopen = () => { load(); loadItems(); loadShow(); };
   }
 
   function toggleFs() {
@@ -219,5 +259,5 @@
 
   setView(view);
   if (!adv) showEmpty('Kein Abenteuer angegeben.');
-  else { load(); loadItems(); listen(); }
+  else { load(); loadItems(); loadShow(); listen(); }
 })();

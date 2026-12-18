@@ -2,6 +2,28 @@
 
 Automatisch erzeugte Lesefassung; alle Felder unverändert aus der Inhaltsquelle. IDs und Felder nicht direkt hier bearbeiten.
 
+<a id="obj-einladung-leitner"></a>
+
+## Leitner-Einladung zum Auftrag
+
+ID: `obj-einladung-leitner` · übergeordnet: –
+
+### beschreibung
+
+Die Einladung zum Auftrag am Morgen des 17. Oktober 1898. Jede der fünf Figuren erhält sie persönlich überbracht. Nicht zu verwechseln mit der früheren Rabenau-Einladung an Emil ([[Rabenau-Einladung an Emil]]).
+
+### spielername
+
+Einladung der Familie Leitner
+
+### spielertext
+
+Eine persönlich überbrachte Einladung von Marianne und Leopold Leitner.
+
+### notizen
+
+Wortlaut von Nico angenommen und zur Umsetzung in der App beauftragt (Issue #27, 18.12.2026). Erster erzählerischer Gegenstand: keine Fallauflösung, kein Tod, kein Verschwinden, keine Verbindung zu Rabenau, kein versteckter Zusatzhinweis. Wird in der Ansicht „Einstieg“ mit „Einladung zeigen“ freigegeben.
+
 <a id="obj-kal-emil"></a>
 
 ## Emils Arbeitskalender
@@ -15,6 +37,18 @@ raum-emil
 ### beschreibung
 
 Zwischen Arbeitsnotizen und Einbandentwürfen.
+
+### spielername
+
+Emils Arbeitskalender
+
+### spielertext
+
+Ein abgegriffener Kalender zwischen Arbeitsnotizen und Einbandentwürfen.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 <a id="obj-berta"></a>
 
@@ -30,6 +64,18 @@ raum-emil
 
 Kurze private Nachricht, die Sorge um Hanna ausdrückt.
 
+### spielername
+
+Brief an Emil
+
+### spielertext
+
+Ein kurzer, handgeschriebener Brief an Emil.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 <a id="obj-heft"></a>
 
 ## Emils Beobachtungsheft
@@ -42,7 +88,19 @@ raum-buch-schreib
 
 ### beschreibung
 
-Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt.
+Private, datierte Notizen vom 9. bis 14. Oktober 1898. Spieltag ist Montag, 17. Oktober 1898; die Todesnacht Samstag, 15. Oktober.
+
+### spielername
+
+Emils Notizheft
+
+### spielertext
+
+Ein kleines Heft mit privaten Notizen in Emils Handschrift.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 <a id="obj-einladung"></a>
 
@@ -88,6 +146,18 @@ raum-blumen-hinten
 
 Im persönlichen Fach des Holzschranks, zwischen Schürze und Kleinigkeiten. Arbeitsorganisation, Zukunftspläne und Gesprächstermine.
 
+### spielername
+
+Johannas Taschenkalender
+
+### spielertext
+
+Ein kleiner, viel benutzter Taschenkalender.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
 <a id="obj-akte"></a>
 
 ## Johannas Patientenvermerk
@@ -128,7 +198,7 @@ raum-rabenau-papiere
 
 ### beschreibung
 
-Öffentlicher Titel und Korrespondenzadresse; konkrete Adresse noch offen.
+Öffentlicher Titel und Korrespondenzadresse; Adresse Wien XIII., Gloriettegasse 21 (Beschluss F09, 17.12.2026).
 
 <a id="obj-alt"></a>
 
@@ -143,6 +213,18 @@ raum-register
 ### beschreibung
 
 Alte Abhandlung mit Zeichnung einer natürlichen Glasröhre sowie Abschnitten zu Bindung, Schutz, Heimkehr und Gefangennahme. Exaktes Alter und Herkunft noch offen.
+
+### spielername
+
+Alte Abhandlung aus St. Severin
+
+### spielertext
+
+Eine alte, handgeschriebene Abhandlung mit der Zeichnung einer röhrenförmigen Glasbildung.
+
+### notizen
+
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
 <a id="obj-schrift"></a>
 
@@ -209,6 +291,16 @@ sei dir verschlossen.
 
 Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
 
+Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
+
+### spielername
+
+Altes Nachtgeflecht
+
+### spielertext
+
+Ein alter, schlafschützender Anhänger aus der Registratur von St. Severin.
+
 <a id="obj-traene"></a>
 
 ## Träne der Gnade bei Heller
@@ -221,13 +313,39 @@ raum-heller
 
 ### beschreibung
 
-Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.
+Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Hellers Etikett: Nr. 1147 · 4 fl. 50 kr. (Beschluss F09, 17.12.2026).
 
 ### regeln
 
 Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.
 
 Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt.
+
+<a id="obj-herkunft"></a>
+
+## Herkunftsnotiz zur Träne
+
+ID: `obj-herkunft` · übergeordnet: –
+
+### fundort
+
+raum-heller
+
+### beschreibung
+
+Alte handschriftliche Notiz aus einem Nachlass, die bei Hellers Träne liegt. Heller hält ihren Inhalt für überlieferten Volksglauben und kennt keine übernatürliche Wirkung.
+
+### spielername
+
+Alte Herkunftsnotiz
+
+### spielertext
+
+Ein vergilbter Zettel in alter Handschrift, der bei der Glasröhre lag.
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #17, F07): zweiter erreichbarer Zugang zum Heimkehrwissen bei Heller statt in Falkenrieds Bibliothek. Leicht zugänglich beim Betrachten oder Besprechen der Glasröhre; kein Kauf, kein Geheimwort, kein Suchrätsel. Kein Hinweis auf Falkenrieds Schuld oder Transfertechnik. Zweiter Fundort, nicht automatisch ein unabhängiger historischer Autor.
 
 <a id="obj-nacht-bib"></a>
 
@@ -292,7 +410,7 @@ nsc-prof
 
 ### beschreibung
 
-Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten.
+Verändertes Exemplar. Wird als Hilfe angeboten und bei Annahme mit den Anwendungsunterlagen mitgegeben, unabhängig davon, ob die Gruppe Johannas Aufenthaltsort nennt (Beschluss Issue #23). Sie nennt es ein Verfahren, um Johanna zu helfen, und spricht nicht von Fang, Gefangenschaft oder Transfer; tatsächliche Wirkung siehe Regeln (SL) und F05.
 
 ### regeln
 
@@ -333,6 +451,16 @@ sei dir verschlossen.
 
 Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.
 
+Beschluss Nico, 17.12.2026 (Issue #21): Spielerfelder nennen nur den angegebenen Zweck. Transferwirkung bleibt SL-Wahrheit, ermittelbar über F05.
+
+### spielername
+
+Anhänger der Professorin
+
+### spielertext
+
+Ein fein geflochtener Anhänger, den die Professorin als Hilfe für Johanna mitgibt, mit ihren Anwendungsunterlagen.
+
 <a id="obj-transfer"></a>
 
 ## Aufzeichnung zum verbundenen Fangexemplar
@@ -361,6 +489,36 @@ raum-falkenried-labor
 
 Private Aufzeichnungen zum Geschwisterversuch. Inhaltlicher Kenntnisstand nach dem dokumentierten Beschluss vom 16.12.2026 geklärt: Falkenried bemerkte die fortbestehende Bindung, verschwieg sie und entließ die Geschwister zur Beobachtung. Belege siehe [[F06 · Versuchsunterlagen zu den Geschwistern]]. Datum, Versuchsanordnung, technische Einzelheiten und endgültiger Handout-Wortlaut bleiben offen.
 
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Die Professorin gibt nur eine geschwärzte Abschrift heraus (obj-abschrift, F10). Dieses Original bleibt zurückgehalten und erfordert eigenes Vorgehen.
+
+<a id="obj-abschrift"></a>
+
+## Geschwärzte Abschrift des Untersuchungsberichts
+
+ID: `obj-abschrift` · übergeordnet: –
+
+### fundort
+
+nsc-prof
+
+### beschreibung
+
+Von der Professorin vorbereitete Abschrift ihres Berichts über die Untersuchung der Geschwister, mit blickdichten Schwärzungen. Belegt die gemeinsame Untersuchung und zeigt sichtbar, dass Inhalte zurückgehalten werden. Verrät weder fortbestehende Bindung noch mangelnde Aufklärung oder Verharmlosung. Original: obj-versuch.
+
+### spielername
+
+Geschwärzter Untersuchungsbericht
+
+### spielertext
+
+Eine saubere Abschrift auf gutem Papier. Mehrere Stellen sind mit dicken schwarzen Balken unkenntlich gemacht.
+
+### notizen
+
+Beschluss Nico, 17.12.2026 (Issue #21): Abschrift und Original getrennt halten: Die Wahrheit steht nur in hw-f06/obj-versuch (SL). Die Schwärzungen sind echte Balkenzeichen ohne hinterlegten Text; nichts lässt sich markieren oder kopieren. Begründung der Professorin: vertrauliche persönliche Angaben, sinngemäß ärztliche Verschwiegenheit (ihre Behauptung, keine juristische Feststellung).
+
 <a id="obj-brief-clara"></a>
 
 ## Privater Brief an Clara
@@ -383,9 +541,17 @@ ID: `obj-bibkarte` · übergeordnet: –
 
 ### fundort
 
-raum-falkenried-empfang
+raum-falkenried-labor
 
 ### beschreibung
 
-Karte/Verweis zur Bibliothek als unabhängige Spur zum alten Fangexemplar. Genaue Gestaltung und Fundposition sind noch offen. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben.
+Gewöhnliche Bestands- bzw. Karteikarte zwischen Falkenrieds Forschungsunterlagen. Führt zum Bestand mit dem alten Nachtgeflecht in der Bibliothek; verrät selbst weder Ritual- noch Transferwahrheit. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben.
+
+### spielername
+
+Karteikarte
+
+### spielertext
+
+Eine gewöhnliche Karteikarte aus einem Bestandsverzeichnis.
 

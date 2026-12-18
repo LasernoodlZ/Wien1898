@@ -330,7 +330,36 @@ function patchState(a, body) {
     if (body.karte && !a.entries.some(e => e.id === body.karte && e.type === 'karte')) throw invalid('Unbekannte Karte.');
     if (body.karte) a.state.karte = body.karte; else delete a.state.karte;
   }
+  if ('anzeige' in body) setShown(a, body.anzeige);
   return { state: a.state };
+}
+// Präsentation im Spielerfenster (Titelbild, Karte, Fundstücke). Reine Ansicht: ändert keine Freigabe.
+// n zählt jede Anweisung, damit das Spielerfenster auch eine wiederholte erkennt.
+function setShown(a, v) {
+  if (v === null) { delete a.state.anzeige; return; }
+  if (!v || typeof v !== 'object' || !SCHEMA.ANZEIGE_MODI.includes(v.modus)) throw invalid('Ungültige Ansicht für das Spielerfenster.');
+  const next = { modus: v.modus, n: ((a.state.anzeige && a.state.anzeige.n) || 0) + 1 };
+  if (v.modus === 'fund' && v.fund) {
+    if (!a.entries.some(e => e.id === v.fund && e.type === 'gegenstand')) throw invalid('Unbekannter Gegenstand.');
+    next.fund = v.fund;
+  }
+  a.state.anzeige = next;
+}
+// „Einladung zeigen“: gibt genau den Einstiegs-Gegenstand und seine Abschnitte mit Spielertext frei
+// und öffnet ihn im Spielerfenster. Andere Freigaben bleiben unverändert.
+function showIntroItem(a) {
+  const g = REL.introItem(a);
+  if (!g) throw invalid('Im Überblick ist kein Einstiegs-Fundstück eingetragen.');
+  if (!REL.itemPublic(a, g)) throw invalid('Der Einstiegs-Gegenstand hat keinen Namen für die Spieler.');
+  const released = [g.id];
+  a.state.entries[g.id] = { ...(a.state.entries[g.id] || {}), inventar: true };
+  for (const h of REL.itemSections(a, g.id)) {
+    if (typeof h.f.spielertext !== 'string' || !h.f.spielertext.trim()) continue;
+    a.state.entries[h.id] = { ...(a.state.entries[h.id] || {}), handout: true };
+    released.push(h.id);
+  }
+  setShown(a, { modus: 'fund', fund: g.id });
+  return { state: a.state, released };
 }
 
 // ---------- Sitzungen ----------
@@ -488,6 +517,13 @@ async function api(req, res, parts) {
     return send(res, 200, REL.playerItems(a));
   }
 
+  // Spielerfenster „Titel“ und Präsentationswunsch der Spielleitung: nur öffentliche Titelfelder und Ansicht
+  if (parts[0] === 'spieler' && parts[1] === 'anzeige' && m === 'GET') {
+    const a = store.get(parts[2]);
+    if (!a) return send(res, 404, { error: 'Abenteuer nicht gefunden' });
+    return send(res, 200, REL.playerShow(a));
+  }
+
   if (parts[0] !== 'adventures') return send(res, 404, { error: 'Unbekannt' });
 
   if (parts.length === 1) {
@@ -579,6 +615,7 @@ async function api(req, res, parts) {
 
   if (parts[2] === 'state') {
     if (m === 'PATCH') { const b = await readBody(req); return send(res, 200, mutate(req, id, 'state', a => patchState(a, b))); }
+    if (m === 'POST' && parts[3] === 'einladung') return send(res, 200, mutate(req, id, 'state', a => showIntroItem(a)));
     if (m === 'POST' && parts[3] === 'reset') {
       return send(res, 200, mutate(req, id, 'state', a => {
         store.writeBackup(`${a.id}-spielstand-${new Date().toISOString().replace(/[:.]/g, '-')}.json`, { title: a.title, state: a.state, sessions: a.sessions });

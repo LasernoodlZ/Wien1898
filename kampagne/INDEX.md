@@ -71,10 +71,11 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Georg Weiss](texte/nsc.md#nsc-georg) · `nsc-georg`
 - [Johannas Schleierträger](texte/nsc.md#nsc-wesen) · `nsc-wesen`
 
-## Hinweise · 49
+## Hinweise · 52
 
 [Alle Hinweise lesen](texte/hinweis.md)
 
+- [L00 · Einladung der Familie Leitner](texte/hinweis.md#hw-einladung-leitner) · `hw-einladung-leitner`
 - [L01 · Bericht der Eltern zur Todesnacht](texte/hinweis.md#hw-l01) · `hw-l01`
 - [L02 · Ein gutes Geschwisterverhältnis](texte/hinweis.md#hw-l02) · `hw-l02`
 - [L03 · Der Arzt war in der Todesnacht da](texte/hinweis.md#hw-l03) · `hw-l03`
@@ -110,16 +111,18 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [S09 · Grete beobachtet die Abfahrt](texte/hinweis.md#hw-s09) · `hw-s09`
 - [H01 · Bestimmung des Fundstücks](texte/hinweis.md#hw-h01) · `hw-h01`
 - [H02 · Das passende Exemplar](texte/hinweis.md#hw-h02) · `hw-h02`
+- [H03 · Herkunftsnotiz zur Träne](texte/hinweis.md#hw-h03) · `hw-h03`
 - [F01 · Die vorsichtige Expertin](texte/hinweis.md#hw-f01) · `hw-f01`
-- [F02 · Ihr Preis ist Johannas Aufenthaltsort](texte/hinweis.md#hw-f02) · `hw-f02`
-- [F03 · Konkrete Anleitung nach Offenlegung des Ortes](texte/hinweis.md#hw-f03) · `hw-f03`
+- [F02 · Sie fragt nach Johannas Aufenthaltsort](texte/hinweis.md#hw-f02) · `hw-f02`
+- [F03 · Anwendungsunterlagen bei angenommener Hilfe](texte/hinweis.md#hw-f03) · `hw-f03`
 - [F04 · Unabhängige Ritualquelle in der Bibliothek](texte/hinweis.md#hw-f04) · `hw-f04`
 - [F05 · Technischer Vergleich der Fangexemplare](texte/hinweis.md#hw-f05) · `hw-f05`
 - [F06 · Versuchsunterlagen zu den Geschwistern](texte/hinweis.md#hw-f06) · `hw-f06`
 - [F07 · Clara und der öffentliche Titel](texte/hinweis.md#hw-f07) · `hw-f07`
 - [F08 · Georgs eindeutige Loyalität](texte/hinweis.md#hw-f08) · `hw-f08`
 - [F09 · Karte zur Bibliothek](texte/hinweis.md#hw-f09) · `hw-f09`
-- [G01 · Marianne kennt das Haus im genannten Dorf](texte/hinweis.md#hw-g01) · `hw-g01`
+- [F10 · Die geschwärzte Abschrift](texte/hinweis.md#hw-f10) · `hw-f10`
+- [G01 · Marianne verbindet Lindenhain mit dem Familienhaus](texte/hinweis.md#hw-g01) · `hw-g01`
 - [G02 · Bestätigung durch den Kutscher](texte/hinweis.md#hw-g02) · `hw-g02`
 - [G03 · Johanna erinnert sich an den Schlag](texte/hinweis.md#hw-g03) · `hw-g03`
 - [G04 · Das Wesen will bleiben und überleben](texte/hinweis.md#hw-g04) · `hw-g04`
@@ -149,7 +152,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Ein Nachtgeflecht kann das Wesen binden](texte/erkenntnis.md#er-fang) · `er-fang`
 - [Heller kann das natürliche Material bestimmen](texte/erkenntnis.md#er-heller) · `er-heller`
 - [Eine mögliche Sichtung Johannas bei St. Severin](texte/erkenntnis.md#er-route) · `er-route`
-- [Eine junge Frau fuhr in das genannte Dorf](texte/erkenntnis.md#er-land) · `er-land`
+- [Eine junge Frau fuhr nach Lindenhain außerhalb der Stadt](texte/erkenntnis.md#er-land) · `er-land`
 - [Falkenrieds Fangexemplar dient einem Transfer](texte/erkenntnis.md#er-transfer) · `er-transfer`
 - [Reiter untersuchte Emil in der Todesnacht](texte/erkenntnis.md#er-arzt) · `er-arzt`
 - [Die Besuchskarte vermittelt Falkenrieds Adresse](texte/erkenntnis.md#er-kontakt) · `er-kontakt`
@@ -157,17 +160,18 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Johanna hatte konkrete Zukunftspläne](texte/erkenntnis.md#er-plaene) · `er-plaene`
 - [Clara ist Prof. Dr. von Falkenried](texte/erkenntnis.md#er-identitaet) · `er-identitaet`
 - [Georg vertraut der Professorin vorbehaltlos](texte/erkenntnis.md#er-loyal) · `er-loyal`
-- [Die Professorin verlangt Johannas Aufenthaltsort](texte/erkenntnis.md#er-gegenleistung) · `er-gegenleistung`
+- [Die Professorin fragt nach Johannas Aufenthaltsort](texte/erkenntnis.md#er-gegenleistung) · `er-gegenleistung`
 - [Ein Verweis führt zum alten Bibliotheksbestand](texte/erkenntnis.md#er-bibliothek) · `er-bibliothek`
 - [Ein passendes Konjunktionsfulgurit ist beschaffbar](texte/erkenntnis.md#er-material) · `er-material`
 - [Johanna berichtet von Emils Rettungsversuch und ihrem Schlag](texte/erkenntnis.md#er-tat) · `er-tat`
 - [Beide müssen dem Loslassen zustimmen](texte/erkenntnis.md#er-loslassen) · `er-loslassen`
-- [Die Familie besitzt im genannten Dorf ein vertrautes Haus](texte/erkenntnis.md#er-haus) · `er-haus`
+- [Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain](texte/erkenntnis.md#er-haus) · `er-haus`
 
-## Gegenstände · 18
+## Gegenstände · 21
 
 [Alle Gegenstände lesen](texte/gegenstand.md)
 
+- [Leitner-Einladung zum Auftrag](texte/gegenstand.md#obj-einladung-leitner) · `obj-einladung-leitner`
 - [Emils Arbeitskalender](texte/gegenstand.md#obj-kal-emil) · `obj-kal-emil`
 - [Bertas Nachricht an Emil](texte/gegenstand.md#obj-berta) · `obj-berta`
 - [Emils Beobachtungsheft](texte/gegenstand.md#obj-heft) · `obj-heft`
@@ -180,10 +184,12 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen](texte/gegenstand.md#obj-schrift) · `obj-schrift`
 - [Nachtgeflecht aus St. Severin](texte/gegenstand.md#obj-nacht-kirche) · `obj-nacht-kirche`
 - [Träne der Gnade bei Heller](texte/gegenstand.md#obj-traene) · `obj-traene`
+- [Herkunftsnotiz zur Träne](texte/gegenstand.md#obj-herkunft) · `obj-herkunft`
 - [Nachtgeflecht aus der Bibliothek](texte/gegenstand.md#obj-nacht-bib) · `obj-nacht-bib`
 - [Falkenrieds Transfer-Nachtgeflecht](texte/gegenstand.md#obj-nacht-prof) · `obj-nacht-prof`
 - [Aufzeichnung zum verbundenen Fangexemplar](texte/gegenstand.md#obj-transfer) · `obj-transfer`
 - [Aufzeichnungen zum Geschwisterversuch](texte/gegenstand.md#obj-versuch) · `obj-versuch`
+- [Geschwärzte Abschrift des Untersuchungsberichts](texte/gegenstand.md#obj-abschrift) · `obj-abschrift`
 - [Privater Brief an Clara](texte/gegenstand.md#obj-brief-clara) · `obj-brief-clara`
 - [Karte zur Bibliotheksablage](texte/gegenstand.md#obj-bibkarte) · `obj-bibkarte`
 

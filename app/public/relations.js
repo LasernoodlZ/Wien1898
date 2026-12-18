@@ -375,9 +375,40 @@
         ...(typeof g.f.spielerbild === 'string' && MEDIA_FILE.test(g.f.spielerbild) ? { bild: g.f.spielerbild } : {}),
         text: pubText(g.f.spielertext),
         abschnitte: itemSections(adv, g.id).filter(h => sectionShown(adv, h))
-          .map(h => ({ id: publicKey(h.id), titel: pubText(h.f.abschnitt), text: pubText(h.f.spielertext) }))
+          .map(h => ({ id: publicKey(h.id), titel: pubText(h.f.abschnitt), text: pubText(h.f.spielertext), ...(h.f.darstellung === 'Papier' ? { papier: true } : {}) }))
       }))
     };
+  }
+
+  // ---------- Präsentation im Spielerfenster ----------
+  // Gegenstand, den „Einladung zeigen“ freigibt (Überblick „Einstieg: Fundstück“, Titel oder Alias)
+  function introItem(adv) {
+    const name = pubText(adv && adv.overview && adv.overview.einstiegfundstueck);
+    if (!name) return null;
+    const hit = resolve(createIndex(adv), name).candidates.find(e => e.type === 'gegenstand');
+    return hit || null;
+  }
+  // Was die Spielleitung im Spielerfenster zeigen lässt: state.anzeige = { modus, fund?, n }
+  function shownView(adv) {
+    const a = adv && adv.state && adv.state.anzeige;
+    if (!a || typeof a !== 'object' || !SCHEMA.ANZEIGE_MODI.includes(a.modus)) return null;
+    return a;
+  }
+  // Was das Spielerfenster für die Präsentation bekommt – ausschließlich diese Felder (Positivliste):
+  // öffentlicher Titel, Untertitel und Spieltag sowie die gewünschte Ansicht. Ein Fundstück wird nur
+  // genannt, wenn es ohnehin freigegeben ist (sonst bleibt die Ansicht bei der Übersicht).
+  function playerShow(adv) {
+    const o = (adv && adv.overview) || {};
+    const titel = {};
+    for (const k of SCHEMA.PUBLIC_OVERVIEW) if (pubText(o[k])) titel[k] = pubText(o[k]);
+    const a = shownView(adv);
+    let anzeige = null;
+    if (a) {
+      anzeige = { modus: a.modus, n: Number.isInteger(a.n) ? a.n : 0 };
+      const g = a.modus === 'fund' && a.fund ? adv.entries.find(e => e.id === a.fund) : null;
+      if (g && itemShown(adv, g)) anzeige.fund = publicKey(g.id);
+    }
+    return { titel, anzeige };
   }
 
   // ---------- Ereignisse ----------
@@ -421,7 +452,7 @@
   const api = {
     phaseIndex, eventReached, eventStatus, eventsOf, eventsDueAt, eventHints,
     markerShown, markerPlaced, markerName, shownMap, playerMap,
-    itemSections, itemPublic, itemShown, sectionShown, playerItems, publicKey,
+    itemSections, itemPublic, itemShown, sectionShown, playerItems, publicKey, introItem, shownView, playerShow,
     norm, aliasesOf, label, sortSiblings, createIndex, resolve, childrenOf, ancestors, descendants, rootPlace,
     st, hintState, understood, clockStand, currentTime, times, timedLines, schedule, locationAt,
     placeOverview, insightSources, insightCheck, prepCheck, PLACE

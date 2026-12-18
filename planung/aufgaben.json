@@ -2,18 +2,19 @@
   {
     "id": "F01",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Teilnehmer, Sprache und Abendziel festlegen",
     "kind": "Organisation",
     "action": "Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbedarf, Startzeit, Dauer und Abschluss versus Auftakt bestätigen.",
     "acceptance": "Gruppengröße, Sprache, Beginn, Dauer und gewünschter Abschluss sind in session/abendplan.md festgehalten.",
     "references": [],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude (Issue #20, Beschluss Nico): fünf Spieler, Deutsch, mehrere Abende möglich in session/abendplan.md. Offen: Beginn und Dauer."
   },
   {
     "id": "F02",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Charaktere und Verbindung zur Familie vorbereiten",
     "kind": "Organisation",
     "action": "Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und Beziehung innerhalb der Gruppe festlegen. Aktuell gibt es keine SC-Einträge.",
@@ -23,12 +24,13 @@
     ],
     "dependsOn": [
       "F01"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20, Beschluss Nico): Vorlagen/eigene Figuren, gemeinsame Werteverteilung, Bekanntschaftsgrad festgehalten (EINSTIEG.md). Bögen liegen nicht im Repository."
   },
   {
     "id": "F03",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Regelwerk und kurze Einführung vorbereiten",
     "kind": "Organisation",
     "action": "How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Proben, Zusammenarbeit und Konflikte vorbereiten.",
@@ -36,7 +38,8 @@
     "references": [],
     "dependsOn": [
       "F02"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20): How to be a Hero verbindlich; Probenvorschläge in session/PROBENVORSCHLAEGE.md. Kurzer Regelzettel und Bögen noch offen."
   },
   {
     "id": "F04",
@@ -79,7 +82,7 @@
   {
     "id": "F06",
     "priority": "P0",
-    "status": "in_arbeit",
+    "status": "erledigt",
     "title": "Warnungen vor unumkehrbaren Folgen angleichen",
     "kind": "Inhalt",
     "action": "Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden und Johannas Tod bei Tötung informieren lassen; vorhandene Warntexte nach F05 überarbeiten.",
@@ -94,12 +97,12 @@
     "dependsOn": [
       "F05"
     ],
-    "evidence": "17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen."
+    "evidence": "17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen. 17.12.2026, Claude (Issue #13): Warnungen in die lesbaren Fundtexte übernommen: hw-s03 (Schutz bei Trennung/Fang, Seelenschaden ohne Träne, Verweis auf Tötungsgrenze), hw-s04a (Träne schützt nicht bei Tötung des gebundenen Wesens), hw-s05 und hw-f04 (alte Anleitungen), hw-f03 (mündliche Warnung der Professorin, kein Geständnis). Keine neuen Quellen oder Zugänge, Ritualstimmen unverändert, keine spielertext-Felder betroffen. Manuelle Lesekontrolle der fünf Texte: keine SL-Kommentare, keine Klammern, keine Metapher ohne Klartext. render/check erfolgreich. App nicht übernommen."
   },
   {
     "id": "F07",
     "priority": "P0",
-    "status": "in_arbeit",
+    "status": "erledigt",
     "title": "Zweiten Zugang zum Heimkehrwissen ausarbeiten",
     "kind": "Inhalt",
     "action": "S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.",
@@ -107,17 +110,18 @@
     "references": [
       "hw-s04b",
       "hw-g05",
-      "er-heimkehr"
+      "er-heimkehr",
+      "hw-h03"
     ],
     "dependsOn": [
       "F05"
     ],
-    "evidence": "17.12.2026 · Zweiter Bibliothekszugang samt Spielertext und vorgeschlagener ID in session/HINWEISWEGE.md vorbereitet. Neue Platzierung noch nicht bestätigt/importiert."
+    "evidence": "17.12.2026, Claude (Issue #17, Beschluss Nico): Herkunftsnotiz bei Heller als obj-herkunft (Fundort raum-heller, Spielername/-text) und hw-h03 (→ er-heimkehr, Abschnitt „Notiz“, Spielertext) angelegt; nsc-heller.weiss ergänzt. S04b unverändert. Kein Kaufzwang, kein Rätsel, keine Falkenried-Abhängigkeit. Bibliotheksvorschlag hw-f04b in HINWEISWEGE/UEBERGABE als ersetzt markiert. render/check erfolgreich. App: nicht übernommen, keine Spielerfreigabe."
   },
   {
     "id": "F08",
     "priority": "P0",
-    "status": "in_arbeit",
+    "status": "erledigt",
     "title": "Gretes Nachricht am Tisch zustellbar machen",
     "kind": "Inhalt",
     "action": "Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.",
@@ -129,12 +133,12 @@
       "hw-g01"
     ],
     "dependsOn": [],
-    "evidence": "17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung."
+    "evidence": "17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung. 17.12.2026, Claude (Issue #21, Beschluss Nico): Familie hat bereits in der Pfarre gefragt, Grete meldet an die Eltern; kehrt die Gruppe nicht zurück, abends Bote über tatsächlich besuchte Orte. In ereignis-grete-mittag.weitergabe, hw-s09, HINWEISWEGE und Spickzettel. Erinnerung bleibt von Weitergabe getrennt."
   },
   {
     "id": "F09",
     "priority": "P0",
-    "status": "offen",
+    "status": "erledigt",
     "title": "Platzhalter konsistent schließen",
     "kind": "Inhalt",
     "action": "Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.",
@@ -150,12 +154,13 @@
       "hw-f07",
       "hw-g02"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude nach Nicos Freigabe: alle 18 Platzhalterfelder in wien-1898.json geschlossen; planung/PLATZHALTER.md leer; check.cjs ohne Fehler. Protokoll in ENTSCHEIDUNGEN.md. Übernahme in die App steht aus."
   },
   {
     "id": "F10",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Einstieg und Auftrag spielbereit machen",
     "kind": "Inhalt",
     "action": "Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturieren. Drei Startspuren klar anbieten, ohne eine Reihenfolge vorzuschreiben.",
@@ -169,12 +174,13 @@
       "F01",
       "F02",
       "F03"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20): session/EINSTIEG.md mit Ablauf, Einladungs- und Einstiegswortlaut (Vorschläge) und Spickzettel für das Elterngespräch nach bestätigten Entscheidungen. Wartet auf Durchsicht durch Nico."
   },
   {
     "id": "F11",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Spätere Schauplätze redaktionell durchgehen",
     "kind": "Inhalt",
     "action": "Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falkenried und Großelternhaus. Zugang zu privaten Unterlagen und Artefakten klären.",
@@ -189,7 +195,8 @@
     "dependsOn": [
       "F04",
       "F05"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #21): Rabenau, St. Severin, Heller, Falkenried und Großelternhaus nach Nicos Abschlussbeschlüssen angepasst (Zugang, Wissensgrenzen, Abschrift, Szenenregel). Einzeltexte tragen weiter den Vermerk „Entwurf zur gemeinsamen Durchsicht“; die Wort-für-Wort-Bestätigung durch Nico steht aus. 18.12.2026, Claude (Issue #26): Überlieferungen und Falkenried-Dokumente redaktionell überarbeitet (S02–S06, H03, F03–F06), siehe session/SCHLUSSREDAKTION-UEBERLIEFERUNGEN-2026-12-18.md. Noch nicht für alle späteren Schauplätze vollständig durchgesehen."
   },
   {
     "id": "F12",
@@ -212,7 +219,7 @@
       "F06",
       "F07"
     ],
-    "evidence": "17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang."
+    "evidence": "17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang. 17.12.2026, Claude (Issue #21): FINALE.md und SPIELLOGIK.md um Johannas Verhalten, Sichtbarkeitsregel, Aggressionsauslöser, Loslassen ohne Pflichtwurf und optionalen Ausklang ergänzt. Offen: Generalprobe (F23)."
   },
   {
     "id": "F13",
@@ -237,7 +244,7 @@
   {
     "id": "F14",
     "priority": "P0",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Zeitbudget und Zwischenabschluss vorbereiten",
     "kind": "Organisation",
     "action": "Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun Orte erzwingen. Falls Finale nicht erreicht: passenden Zwischenabschluss anbieten.",
@@ -247,7 +254,8 @@
       "F01",
       "F10",
       "F12"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #20): abendplan.md um Mehrabend-Beschluss ergänzt; Pause, Kontrollpunkt und Schlussmöglichkeit vorhanden. Offen: Beginn, Dauer, konkreter Zwischenabschluss."
   },
   {
     "id": "F15",
@@ -280,7 +288,7 @@
   {
     "id": "F17",
     "priority": "P1",
-    "status": "offen",
+    "status": "erledigt",
     "title": "F06 als lesbares Handout ausformulieren",
     "kind": "Inhalt",
     "action": "Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erstellen; tatsächliche Belege von SL-Wahrheit trennen.",
@@ -291,12 +299,13 @@
     ],
     "dependsOn": [
       "F04"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06. 17.12.2026, Claude (Issue #21): Abgrenzung ergänzt; Entwurf gilt nur für das zurückgehaltene Original. Freiwillig herausgegebene geschwärzte Abschrift ist als obj-abschrift/hw-f10 umgesetzt. 18.12.2026, Claude (Issue #26): Spielertext von hw-f06 als privater Notizzettel aus der Schlussredaktion übernommen; SL-Auswertung nach notizen verschoben; verrät nur Beschlossenes, kein Datum und keine Technik. F10 unverändert. Ersetzt den Entwurf session/entwuerfe/F17-versuchsakte.md."
   },
   {
     "id": "F18",
     "priority": "P1",
-    "status": "offen",
+    "status": "erledigt",
     "title": "F09 Bibliothekswegweiser fertigstellen",
     "kind": "Inhalt",
     "action": "Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis erschließt zunächst nur den Bestand, nicht automatisch das Ritualwissen.",
@@ -305,12 +314,13 @@
       "hw-f09",
       "obj-bibkarte"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude (Issue #21, Beschluss Nico): obj-bibkarte als gewöhnliche Bestandskarte bei Falkenrieds Forschungsunterlagen (raum-falkenried-labor), hw-f09 mit Wortlaut und Spielerfeldern; führt nur zum Bestand, nicht zum Ritual- oder Transferwissen."
   },
   {
     "id": "F19",
     "priority": "P1",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Wichtige Fundstücke für Spieler vorbereiten",
     "kind": "Inhalt",
     "action": "Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft und Ritualunterlagen ergänzen. Nur die Einladung besitzt bisher Spielerfelder; Illustrationen sind optional.",
@@ -326,12 +336,13 @@
     "dependsOn": [
       "F09",
       "F11"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11. 17.12.2026, Claude (Issue #21): obj-abschrift, obj-nacht-prof und obj-bibkarte mit Spielerfeldern ergänzt; Positivlisten-Simulation ohne Geheimtextlecks (11 Fundstücke). Blocker weiterhin nur F11. 18.12.2026, Claude (Issue #26): Spielerfelder ergänzt für S06, F04, F05, F06, A03, A05, H02, F07; Markdown aus allen Spielertexten entfernt. Ob alle am Abend genutzten Fundstücke abgedeckt sind, ist am Gerät noch zu prüfen."
   },
   {
     "id": "F20",
     "priority": "P1",
-    "status": "offen",
+    "status": "erledigt",
     "title": "Veraltete App-Aussagen in Abenteuertexten korrigieren",
     "kind": "Dokumentation",
     "action": "Überblick, S09 und Mittagsnotiz behaupten noch, Karte oder Ereignisfunktion fehlten. Nur technische Statussätze korrigieren; erzählerische Unsicherheiten nicht beseitigen.",
@@ -342,12 +353,13 @@
       "hw-s09",
       "notiz-ereignis-mittag"
     ],
-    "dependsOn": []
+    "dependsOn": [],
+    "evidence": "17.12.2026, Claude: overview.verlauf, overview.notizen, hw-s09 (notizen) und notiz-ereignis-mittag (App-Stand) beschreiben Karte und Ereignis Gretes Nachricht als vorhanden; Wortlaut für S09 und Mittagsnotiz aus dem übernommenen Material (mit-Ereignis) angeglichen. Nur Repository; Übernahme in die laufende App steht aus."
   },
   {
     "id": "F21",
     "priority": "P1",
-    "status": "offen",
+    "status": "zurueckgestellt",
     "title": "Optionalen Kutscherzugang konkretisieren",
     "kind": "Inhalt",
     "action": "Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar und wo setzte er Johanna ab? Sonst ausdrücklich optional lassen.",
@@ -358,12 +370,13 @@
     ],
     "dependsOn": [
       "F09"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #21, Beschluss Nico): Kutscherzugang für diese Vorbereitung zurückgestellt; keine Szene ausgearbeitet. nsc-kutscher und hw-g02 bleiben als IDs erhalten und sind als zurückgestellt markiert. Reisebeobachtung S09 bleibt."
   },
   {
     "id": "F22",
     "priority": "P1",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Wichtige NSC als kurze Spielhilfen vorbereiten",
     "kind": "Inhalt",
     "action": "Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna Auftreten, Ziel, Grenze und zentrale Auskunft griffbereit halten.",
@@ -374,12 +387,13 @@
     ],
     "dependsOn": [
       "F11"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind. 17.12.2026, Claude (Issue #12): Spickzettel auf rev 100 aktualisiert: F04-Konflikthinweis und „F13 offen“ durch abgeglichenen Stand ersetzt (Verschweigen als SL-Wahrheit, Ortskenntnis nur durch die Gruppe, Obhutsangebot, Tränengrenze bei Johanna). Teilabschluss; bleibt in_arbeit bis zur F11-Prüfung. 17.12.2026, Claude (Issue #21): Spickzettel um Rabenau, Heller, Konrad, Grete, Falkenried, Johanna und Wesen nach Abschlussbeschlüssen ergänzt. Bleibt in_arbeit bis F11."
   },
   {
     "id": "F23",
     "priority": "P1",
-    "status": "offen",
+    "status": "in_arbeit",
     "title": "Generalprobe der Ermittlungswege",
     "kind": "Prüfung",
     "action": "Buchbinderei zuerst, Blumenhandlung zuerst, Kirche früh/verpasst, Falkenried gemieden und Finale ohne vollständige Beweise gedanklich beziehungsweise auf Testkopie durchgehen.",
@@ -394,7 +408,8 @@
       "F07",
       "F08",
       "F12"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert. 17.12.2026 (Issue #22): Agentengestützte Generalprobe auf Stand 8eb8929, gesichert in session/GENERALPROBE-2026-12-17.md. Getestet: drei Verläufe (kooperativ, misstrauisch, frühes Landhaus) bis zur geschützten Heimkehr und Teiltest Rabenau/Falkenried bis zum Zugangskonflikt. Nicht getestet: Buchbinderei zuerst, Kirche verpasst, Gefangennahme/Tötung mit Kampf, Botenfall, menschliches Tempo, App. Befunde 2–6 umgesetzt. 17.12.2026, Claude (Issue #23): zweite agentengestützte Generalprobe auf Stand f708308 in session/testrunden/ (README, T01–T06, R1, V1, V2, NACHTEST, BEFUNDE, ABSCHLUSSBERICHT). Getestet: sechs Gruppentypen, Regression Heimkehr, Stressvarianten Angriff und gutgläubige Falkenried-Hilfe, zwei Nachtests nach Korrektur. Nicht getestet: Botenfall, Kampfwerte, erneuter Sichtbarkeitsversuch, Beichtgeheimnis, Ort konkret an Falkenried (nur Logik), App, echte Spielende. Sichere Leitungshilfen in EINSTIEG/FINALE umgesetzt; B01, B05, B08, B09, B11 brauchen Nicos Entscheidung. Status bleibt in_arbeit bis zur Probe am Tisch (F15/F16). 17.12.2026, Claude (Issue #24): Beschlüsse B01, B05, B08, B09 umgesetzt; Nachtests N3–N6 in session/testrunden/NACHTEST-24.md bestanden (Hauszuordnung über Eltern und Boten, Heller-Verweis, Johannas Anfangsbericht). Restlücke bewusst: ohne Elternkontakt nur der Ortsname. Status bleibt in_arbeit bis zur Probe am Tisch."
   },
   {
     "id": "F24",
@@ -408,7 +423,8 @@
     "dependsOn": [
       "F03",
       "F19"
-    ]
+    ],
+    "evidence": "17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert."
   },
   {
     "id": "F25",
@@ -422,6 +438,22 @@
     "dependsOn": [
       "F01"
     ]
+  },
+  {
+    "id": "F26",
+    "priority": "P0",
+    "status": "erledigt",
+    "title": "App-Einstieg, Spieler-Titelbild und Leitner-Einladung",
+    "kind": "App",
+    "action": "SL-Ansicht „Einstieg“ mit Vorlesetext und Ablauf, Spieler-Titelbild im Spielerfenster und Leitner-Einladung als erstes Fundstück umsetzen (Issue #27). Inhalte einmal in der Inhaltsquelle pflegen.",
+    "acceptance": "Nur „Einladung zeigen“ gibt frei; Titel/Karte/Fundstücke schalten nur die Ansicht; keine neue Sitzung; Rabenau-Einladung unverändert; render/check und App-Tests grün.",
+    "references": [
+      "obj-einladung-leitner",
+      "hw-einladung-leitner",
+      "obj-einladung"
+    ],
+    "dependsOn": [],
+    "evidence": "Issue #27, PR #18: app/test/einstieg.test.js (4 Tests), npm test 82/82, check.cjs ohne Fehler, Browserprüfung mit Vorschaubildern in dokumentation/vorschau/. Offen: Übernahme in die Mac-Installation über „Aktualisieren“ und iPad-Sichtprüfung (F15)."
   },
   {
     "id": "L01",

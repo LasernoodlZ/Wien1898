@@ -6,7 +6,7 @@ Automatisch erzeugt aus aufgaben.json. P0 = vor dem Spiel klären; P1 = spielrel
 
 ## F01 · Teilnehmer, Sprache und Abendziel festlegen
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbedarf, Startzeit, Dauer und Abschluss versus Auftakt bestätigen.
 
@@ -16,9 +16,11 @@ Teilnehmerzahl und Namen außerhalb des öffentlichen Repos klären; Englischbed
 
 **Bezug:** Organisation / allgemeine Vorbereitung
 
+**Nachweis:** 17.12.2026, Claude (Issue #20, Beschluss Nico): fünf Spieler, Deutsch, mehrere Abende möglich in session/abendplan.md. Offen: Beginn und Dauer.
+
 ## F02 · Charaktere und Verbindung zur Familie vorbereiten
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und Beziehung innerhalb der Gruppe festlegen. Aktuell gibt es keine SC-Einträge.
 
@@ -28,9 +30,11 @@ Eigene Figuren oder Vorlagen wählen; Verbindung zu den Leitners, Motivation und
 
 **Bezug:** `overview.gruppe`
 
+**Nachweis:** 17.12.2026, Claude (Issue #20, Beschluss Nico): Vorlagen/eigene Figuren, gemeinsame Werteverteilung, Bekanntschaftsgrad festgehalten (EINSTIEG.md). Bögen liegen nicht im Repository.
+
 ## F03 · Regelwerk und kurze Einführung vorbereiten
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Proben, Zusammenarbeit und Konflikte vorbereiten.
 
@@ -39,6 +43,8 @@ How to be a Hero verbindlich bestätigen; Bögen und kurzen Regelzettel für Pro
 **Abhängigkeiten:** F02
 
 **Bezug:** Organisation / allgemeine Vorbereitung
+
+**Nachweis:** 17.12.2026, Claude (Issue #20): How to be a Hero verbindlich; Probenvorschläge in session/PROBENVORSCHLAEGE.md. Kurzer Regelzettel und Bögen noch offen.
 
 ## F04 · Falkenrieds Versuch zwischen Quellen abgleichen
 
@@ -70,7 +76,7 @@ Bindung, Annahme, Sichtbarkeit, Energieentzug, Kommunikation, Trennung, Gefangen
 
 ## F06 · Warnungen vor unumkehrbaren Folgen angleichen
 
-- [ ] **P0 · Inhalt · in_arbeit**
+- [x] **P0 · Inhalt · erledigt**
 
 Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden und Johannas Tod bei Tötung informieren lassen; vorhandene Warntexte nach F05 überarbeiten.
 
@@ -80,11 +86,11 @@ Alternative erreichbare Quellen verständlich über dauerhaften Seelenschaden un
 
 **Bezug:** `hw-s03`, `hw-s04a`, `hw-f03`, `hw-f04`, `hw-s05`
 
-**Nachweis:** 17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen.
+**Nachweis:** 17.12.2026 · Warnfassungen in session/HINWEISWEGE.md vorbereitet; Schutzgrenze intern in hw-s04a ergänzt. Endgültige Spielertexte noch abzustimmen/übernehmen; keine Überschneidung mit Claudes Satzkorrekturen. 17.12.2026, Claude (Issue #13): Warnungen in die lesbaren Fundtexte übernommen: hw-s03 (Schutz bei Trennung/Fang, Seelenschaden ohne Träne, Verweis auf Tötungsgrenze), hw-s04a (Träne schützt nicht bei Tötung des gebundenen Wesens), hw-s05 und hw-f04 (alte Anleitungen), hw-f03 (mündliche Warnung der Professorin, kein Geständnis). Keine neuen Quellen oder Zugänge, Ritualstimmen unverändert, keine spielertext-Felder betroffen. Manuelle Lesekontrolle der fünf Texte: keine SL-Kommentare, keine Klammern, keine Metapher ohne Klartext. render/check erfolgreich. App nicht übernommen.
 
 ## F07 · Zweiten Zugang zum Heimkehrwissen ausarbeiten
 
-- [ ] **P0 · Inhalt · in_arbeit**
+- [x] **P0 · Inhalt · erledigt**
 
 S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten plausiblen Zugang besprechen, etwa einen Familienüberlieferungstext in der Bibliothek. Kein neues Wissen automatisch zuschreiben.
 
@@ -92,13 +98,13 @@ S04b ist bislang der einzige ausdrückliche Fund vor dem Finale. Einen zweiten p
 
 **Abhängigkeiten:** F05
 
-**Bezug:** `hw-s04b`, `hw-g05`, `er-heimkehr`
+**Bezug:** `hw-s04b`, `hw-g05`, `er-heimkehr`, `hw-h03`
 
-**Nachweis:** 17.12.2026 · Zweiter Bibliothekszugang samt Spielertext und vorgeschlagener ID in session/HINWEISWEGE.md vorbereitet. Neue Platzierung noch nicht bestätigt/importiert.
+**Nachweis:** 17.12.2026, Claude (Issue #17, Beschluss Nico): Herkunftsnotiz bei Heller als obj-herkunft (Fundort raum-heller, Spielername/-text) und hw-h03 (→ er-heimkehr, Abschnitt „Notiz“, Spielertext) angelegt; nsc-heller.weiss ergänzt. S04b unverändert. Kein Kaufzwang, kein Rätsel, keine Falkenried-Abhängigkeit. Bibliotheksvorschlag hw-f04b in HINWEISWEGE/UEBERGABE als ersetzt markiert. render/check erfolgreich. App: nicht übernommen, keine Spielerfreigabe.
 
 ## F08 · Gretes Nachricht am Tisch zustellbar machen
 
-- [ ] **P0 · Inhalt · in_arbeit**
+- [x] **P0 · Inhalt · erledigt**
 
 Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachricht über die Eltern nur bei plausibler Erreichbarkeit. Fall ohne vorherigen Grete-Kontakt berücksichtigen.
 
@@ -108,11 +114,11 @@ Für früh besuchte Kirche einen konkreten späteren Kontakt vorbereiten; Nachri
 
 **Bezug:** `hw-s09`, `ereignis-grete-mittag`, `notiz-ereignis-mittag`, `hw-g01`
 
-**Nachweis:** 17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung.
+**Nachweis:** 17.12.2026 · Zustellmatrix mit und ohne Vorabkontakt vorbereitet. Fall ohne späteren Grete-/Elternkontakt bleibt echte Lücke; keine allwissende Zustellung. 17.12.2026, Claude (Issue #21, Beschluss Nico): Familie hat bereits in der Pfarre gefragt, Grete meldet an die Eltern; kehrt die Gruppe nicht zurück, abends Bote über tatsächlich besuchte Orte. In ereignis-grete-mittag.weitergabe, hw-s09, HINWEISWEGE und Spickzettel. Erinnerung bleibt von Weitergabe getrennt.
 
 ## F09 · Platzhalter konsistent schließen
 
-- [ ] **P0 · Inhalt · offen**
+- [x] **P0 · Inhalt · erledigt**
 
 Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Absetzpunkt und Heller-Etikett festlegen beziehungsweise überflüssige Angaben entfernen. Siehe generierte Platzhalterliste.
 
@@ -122,9 +128,11 @@ Datum und Uhrzeit der Einladung, Adressen, Spielschuld, Dorfname, Fahrzeit, Abse
 
 **Bezug:** `hw-b04`, `hw-a03`, `hw-a05`, `hw-s06`, `hw-s07`, `hw-s09`, `hw-h02`, `hw-f07`, `hw-g02`
 
+**Nachweis:** 17.12.2026, Claude nach Nicos Freigabe: alle 18 Platzhalterfelder in wien-1898.json geschlossen; planung/PLATZHALTER.md leer; check.cjs ohne Fehler. Protokoll in ENTSCHEIDUNGEN.md. Übernahme in die App steht aus.
+
 ## F10 · Einstieg und Auftrag spielbereit machen
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturieren. Drei Startspuren klar anbieten, ohne eine Reihenfolge vorzuschreiben.
 
@@ -134,9 +142,11 @@ Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturie
 
 **Bezug:** `ort-leitner`, `raum-wohnstube`, `overview.aufhaenger`
 
+**Nachweis:** 17.12.2026, Claude (Issue #20): session/EINSTIEG.md mit Ablauf, Einladungs- und Einstiegswortlaut (Vorschläge) und Spickzettel für das Elterngespräch nach bestätigten Entscheidungen. Wartet auf Durchsicht durch Nico.
+
 ## F11 · Spätere Schauplätze redaktionell durchgehen
 
-- [ ] **P0 · Inhalt · offen**
+- [ ] **P0 · Inhalt · in_arbeit**
 
 Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falkenried und Großelternhaus. Zugang zu privaten Unterlagen und Artefakten klären.
 
@@ -145,6 +155,8 @@ Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falken
 **Abhängigkeiten:** F04, F05
 
 **Bezug:** `ort-rabenau`, `ort-kirche`, `ort-heller`, `ort-falkenried`, `ort-land`
+
+**Nachweis:** 17.12.2026, Claude (Issue #21): Rabenau, St. Severin, Heller, Falkenried und Großelternhaus nach Nicos Abschlussbeschlüssen angepasst (Zugang, Wissensgrenzen, Abschrift, Szenenregel). Einzeltexte tragen weiter den Vermerk „Entwurf zur gemeinsamen Durchsicht“; die Wort-für-Wort-Bestätigung durch Nico steht aus. 18.12.2026, Claude (Issue #26): Überlieferungen und Falkenried-Dokumente redaktionell überarbeitet (S02–S06, H03, F03–F06), siehe session/SCHLUSSREDAKTION-UEBERLIEFERUNGEN-2026-12-18.md. Noch nicht für alle späteren Schauplätze vollständig durchgesehen.
 
 ## F12 · Finalbegegnung und drei Ausgänge vorbereiten
 
@@ -158,7 +170,7 @@ Johannas Reaktion, Vermittlung zum Wesen, sichtbare Eskalationssignale und Umgan
 
 **Bezug:** `ort-land`, `nsc-johanna`, `hw-g03`, `hw-g04`, `hw-g05`, `overview.enden`
 
-**Nachweis:** 17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang.
+**Nachweis:** 17.12.2026 · Vollständige Szenenhilfe mit Gespräch, Vermittlung, drei Ausgängen, Aufschub und Nachbereitung in session/FINALE.md. Abhängig von finalen Warntexten und zweitem Heimkehrzugang. 17.12.2026, Claude (Issue #21): FINALE.md und SPIELLOGIK.md um Johannas Verhalten, Sichtbarkeitsregel, Aggressionsauslöser, Loslassen ohne Pflichtwurf und optionalen Ausklang ergänzt. Offen: Generalprobe (F23).
 
 ## F13 · Falkenrieds Eingreifen begrenzen
 
@@ -176,7 +188,7 @@ Bestätigten Auslöser beachten: Falkenried kennt Johannas tatsächlichen Aufent
 
 ## F14 · Zeitbudget und Zwischenabschluss vorbereiten
 
-- [ ] **P0 · Organisation · offen**
+- [ ] **P0 · Organisation · in_arbeit**
 
 Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun Orte erzwingen. Falls Finale nicht erreicht: passenden Zwischenabschluss anbieten.
 
@@ -185,6 +197,8 @@ Einen flexiblen Abendplan für drei bis fünf Stunden erstellen. Nicht alle neun
 **Abhängigkeiten:** F01, F10, F12
 
 **Bezug:** Organisation / allgemeine Vorbereitung
+
+**Nachweis:** 17.12.2026, Claude (Issue #20): abendplan.md um Mehrabend-Beschluss ergänzt; Pause, Kontrollpunkt und Schlussmöglichkeit vorhanden. Offen: Beginn, Dauer, konkreter Zwischenabschluss.
 
 ## F15 · Echten Geräteaufbau testen
 
@@ -212,7 +226,7 @@ Auf einer Testkopie prüfen, dann vor dem Spiel sichern und gewünschten Anfang 
 
 ## F17 · F06 als lesbares Handout ausformulieren
 
-- [ ] **P1 · Inhalt · offen**
+- [x] **P1 · Inhalt · erledigt**
 
 Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erstellen; tatsächliche Belege von SL-Wahrheit trennen.
 
@@ -222,9 +236,11 @@ Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erst
 
 **Bezug:** `hw-f06`, `obj-versuch`
 
+**Nachweis:** 17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06. 17.12.2026, Claude (Issue #21): Abgrenzung ergänzt; Entwurf gilt nur für das zurückgehaltene Original. Freiwillig herausgegebene geschwärzte Abschrift ist als obj-abschrift/hw-f10 umgesetzt. 18.12.2026, Claude (Issue #26): Spielertext von hw-f06 als privater Notizzettel aus der Schlussredaktion übernommen; SL-Auswertung nach notizen verschoben; verrät nur Beschlossenes, kein Datum und keine Technik. F10 unverändert. Ersetzt den Entwurf session/entwuerfe/F17-versuchsakte.md.
+
 ## F18 · F09 Bibliothekswegweiser fertigstellen
 
-- [ ] **P1 · Inhalt · offen**
+- [x] **P1 · Inhalt · erledigt**
 
 Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis erschließt zunächst nur den Bestand, nicht automatisch das Ritualwissen.
 
@@ -234,9 +250,11 @@ Wortlaut, Fundposition und Gestaltung festlegen. Karte beziehungsweise Verweis e
 
 **Bezug:** `hw-f09`, `obj-bibkarte`
 
+**Nachweis:** 17.12.2026, Claude (Issue #21, Beschluss Nico): obj-bibkarte als gewöhnliche Bestandskarte bei Falkenrieds Forschungsunterlagen (raum-falkenried-labor), hw-f09 mit Wortlaut und Spielerfeldern; führt nur zum Bestand, nicht zum Ritual- oder Transferwissen.
+
 ## F19 · Wichtige Fundstücke für Spieler vorbereiten
 
-- [ ] **P1 · Inhalt · offen**
+- [ ] **P1 · Inhalt · in_arbeit**
 
 Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft und Ritualunterlagen ergänzen. Nur die Einladung besitzt bisher Spielerfelder; Illustrationen sind optional.
 
@@ -246,9 +264,11 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 
 **Bezug:** `obj-kal-emil`, `obj-berta`, `obj-heft`, `obj-kal-hanna`, `obj-alt`, `obj-nacht-kirche`
 
+**Nachweis:** 17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11. 17.12.2026, Claude (Issue #21): obj-abschrift, obj-nacht-prof und obj-bibkarte mit Spielerfeldern ergänzt; Positivlisten-Simulation ohne Geheimtextlecks (11 Fundstücke). Blocker weiterhin nur F11. 18.12.2026, Claude (Issue #26): Spielerfelder ergänzt für S06, F04, F05, F06, A03, A05, H02, F07; Markdown aus allen Spielertexten entfernt. Ob alle am Abend genutzten Fundstücke abgedeckt sind, ist am Gerät noch zu prüfen.
+
 ## F20 · Veraltete App-Aussagen in Abenteuertexten korrigieren
 
-- [ ] **P1 · Dokumentation · offen**
+- [x] **P1 · Dokumentation · erledigt**
 
 Überblick, S09 und Mittagsnotiz behaupten noch, Karte oder Ereignisfunktion fehlten. Nur technische Statussätze korrigieren; erzählerische Unsicherheiten nicht beseitigen.
 
@@ -258,9 +278,11 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 
 **Bezug:** `overview.verlauf`, `overview.notizen`, `hw-s09`, `notiz-ereignis-mittag`
 
+**Nachweis:** 17.12.2026, Claude: overview.verlauf, overview.notizen, hw-s09 (notizen) und notiz-ereignis-mittag (App-Stand) beschreiben Karte und Ereignis Gretes Nachricht als vorhanden; Wortlaut für S09 und Mittagsnotiz aus dem übernommenen Material (mit-Ereignis) angeglichen. Nur Repository; Übernahme in die laufende App steht aus.
+
 ## F21 · Optionalen Kutscherzugang konkretisieren
 
-- [ ] **P1 · Inhalt · offen**
+- [ ] **P1 · Inhalt · zurueckgestellt**
 
 Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar und wo setzte er Johanna ab? Sonst ausdrücklich optional lassen.
 
@@ -270,9 +292,11 @@ Wenn G02 genutzt wird: Wer ist der Kutscher, wo ist er nach der Fahrt auffindbar
 
 **Bezug:** `hw-g02`, `nsc-kutscher`
 
+**Nachweis:** 17.12.2026, Claude (Issue #21, Beschluss Nico): Kutscherzugang für diese Vorbereitung zurückgestellt; keine Szene ausgearbeitet. nsc-kutscher und hw-g02 bleiben als IDs erhalten und sind als zurückgestellt markiert. Reisebeobachtung S09 bleibt.
+
 ## F22 · Wichtige NSC als kurze Spielhilfen vorbereiten
 
-- [ ] **P1 · Inhalt · offen**
+- [ ] **P1 · Inhalt · in_arbeit**
 
 Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna Auftreten, Ziel, Grenze und zentrale Auskunft griffbereit halten.
 
@@ -282,9 +306,11 @@ Für Eltern, Moser, Berta, Reiter, Konrad, Grete, Heller, Falkenried und Johanna
 
 **Bezug:** `nsc-prof`, `nsc-johanna`
 
+**Nachweis:** 17.12.2026, Claude: session/nsc-spickzettel.md aus Quellstand rev 98 verdichtet. Bleibt in Arbeit, bis F04 und F11 bestätigt sind. 17.12.2026, Claude (Issue #12): Spickzettel auf rev 100 aktualisiert: F04-Konflikthinweis und „F13 offen“ durch abgeglichenen Stand ersetzt (Verschweigen als SL-Wahrheit, Ortskenntnis nur durch die Gruppe, Obhutsangebot, Tränengrenze bei Johanna). Teilabschluss; bleibt in_arbeit bis zur F11-Prüfung. 17.12.2026, Claude (Issue #21): Spickzettel um Rabenau, Heller, Konrad, Grete, Falkenried, Johanna und Wesen nach Abschlussbeschlüssen ergänzt. Bleibt in_arbeit bis F11.
+
 ## F23 · Generalprobe der Ermittlungswege
 
-- [ ] **P1 · Prüfung · offen**
+- [ ] **P1 · Prüfung · in_arbeit**
 
 Buchbinderei zuerst, Blumenhandlung zuerst, Kirche früh/verpasst, Falkenried gemieden und Finale ohne vollständige Beweise gedanklich beziehungsweise auf Testkopie durchgehen.
 
@@ -293,6 +319,8 @@ Buchbinderei zuerst, Blumenhandlung zuerst, Kirche früh/verpasst, Falkenried ge
 **Abhängigkeiten:** F06, F07, F08, F12
 
 **Bezug:** `hw-s04b`, `hw-s09`, `hw-f03`
+
+**Nachweis:** 17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert. 17.12.2026 (Issue #22): Agentengestützte Generalprobe auf Stand 8eb8929, gesichert in session/GENERALPROBE-2026-12-17.md. Getestet: drei Verläufe (kooperativ, misstrauisch, frühes Landhaus) bis zur geschützten Heimkehr und Teiltest Rabenau/Falkenried bis zum Zugangskonflikt. Nicht getestet: Buchbinderei zuerst, Kirche verpasst, Gefangennahme/Tötung mit Kampf, Botenfall, menschliches Tempo, App. Befunde 2–6 umgesetzt. 17.12.2026, Claude (Issue #23): zweite agentengestützte Generalprobe auf Stand f708308 in session/testrunden/ (README, T01–T06, R1, V1, V2, NACHTEST, BEFUNDE, ABSCHLUSSBERICHT). Getestet: sechs Gruppentypen, Regression Heimkehr, Stressvarianten Angriff und gutgläubige Falkenried-Hilfe, zwei Nachtests nach Korrektur. Nicht getestet: Botenfall, Kampfwerte, erneuter Sichtbarkeitsversuch, Beichtgeheimnis, Ort konkret an Falkenried (nur Logik), App, echte Spielende. Sichere Leitungshilfen in EINSTIEG/FINALE umgesetzt; B01, B05, B08, B09, B11 brauchen Nicos Entscheidung. Status bleibt in_arbeit bis zur Probe am Tisch (F15/F16). 17.12.2026, Claude (Issue #24): Beschlüsse B01, B05, B08, B09 umgesetzt; Nachtests N3–N6 in session/testrunden/NACHTEST-24.md bestanden (Hauszuordnung über Eltern und Boten, Heller-Verweis, Johannas Anfangsbericht). Restlücke bewusst: ohne Elternkontakt nur der Ortsname. Status bleibt in_arbeit bis zur Probe am Tisch.
 
 ## F24 · Ausweichmaterial bereitlegen
 
@@ -306,6 +334,8 @@ Wichtige Texte, Regelzettel und Ritualanleitung außerhalb der App lesbar halten
 
 **Bezug:** Organisation / allgemeine Vorbereitung
 
+**Nachweis:** 17.12.2026, Claude (Issue #16): technischer Prüfbericht und Übernahmepaket in dokumentation/PRUEFBERICHT-2026-12-17-claude.md. Kein Geräte-/Gruppentest; Status unverändert.
+
 ## F25 · Ton und Grenzen der Gruppe absprechen
 
 - [ ] **P1 · Organisation · offen**
@@ -317,6 +347,20 @@ Familientod, Fremdeinfluss, Körperhorror und mögliche tragische Folgen vorab k
 **Abhängigkeiten:** F01
 
 **Bezug:** Organisation / allgemeine Vorbereitung
+
+## F26 · App-Einstieg, Spieler-Titelbild und Leitner-Einladung
+
+- [x] **P0 · App · erledigt**
+
+SL-Ansicht „Einstieg“ mit Vorlesetext und Ablauf, Spieler-Titelbild im Spielerfenster und Leitner-Einladung als erstes Fundstück umsetzen (Issue #27). Inhalte einmal in der Inhaltsquelle pflegen.
+
+**Fertig, wenn:** Nur „Einladung zeigen“ gibt frei; Titel/Karte/Fundstücke schalten nur die Ansicht; keine neue Sitzung; Rabenau-Einladung unverändert; render/check und App-Tests grün.
+
+**Abhängigkeiten:** keine
+
+**Bezug:** `obj-einladung-leitner`, `hw-einladung-leitner`, `obj-einladung`
+
+**Nachweis:** Issue #27, PR #18: app/test/einstieg.test.js (4 Tests), npm test 82/82, check.cjs ohne Fehler, Browserprüfung mit Vorschaubildern in dokumentation/vorschau/. Offen: Übernahme in die Mac-Installation über „Aktualisieren“ und iPad-Sichtprüfung (F15).
 
 ## L01 · Weitere Illustrationen ergänzen
 

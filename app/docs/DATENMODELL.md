@@ -258,6 +258,16 @@ Bedienung für die Spielleitung:
 - Ist der Gegenstand noch verborgen, bietet die Rückfrage an, ihn mit freizugeben. Ohne öffentlichen Namen wird nichts freigegeben.
 - Speichern läuft über die bestehende Spielstand-Schnittstelle; Fehler werden gemeldet und zurückgenommen.
 
+### Einstieg und Titelbild (Issue #27)
+
+- **Inhalt (Überblick):** `einstiegtext` (Vorlesetext, nur SL), `einstiegablauf` (Ablauf und Spielimpuls, nur SL), `einstiegfundstueck` (Titel des Gegenstands für „Einladung zeigen“), `spielertitel`, `spieleruntertitel`, `spielerdatum` (öffentlich, `SCHEMA.PUBLIC_OVERVIEW`). Markdown-Überschriften: „Einstieg Vorlesetext“, „Einstieg Ablauf“, „Einstieg Fundstück“, „Spielertitel“, „Spieler-Untertitel“, „Spieler-Datum“.
+- **Hinweis-Feld `darstellung`:** `Papier` zeigt den Abschnitt im Spielerfenster als helle Briefkarte (Payload-Feld `papier: true`).
+- **Spielstand `state.anzeige = { modus: 'titel'|'karte'|'fund', fund?, n }`:** Präsentationswunsch der Spielleitung, gesetzt über `PATCH …/state` mit `{ anzeige: { modus, fund? } }` (`null` löscht). `n` zählt jede Anweisung. Reine Ansicht: ändert keine Freigabe.
+- **`POST /api/adventures/:id/state/einladung`:** setzt `inventar: true` für den Einstiegs-Gegenstand und `handout: true` für seine Abschnitte mit Spielertext, sonst nichts, und wünscht `fund` mit diesem Gegenstand. Antwort nennt `released`.
+- **`GET /api/spieler/anzeige/:abenteuer`:** Positivliste `{ titel: { spielertitel?, spieleruntertitel?, spielerdatum? }, anzeige: { modus, n, fund? } | null }`; `fund` ist der öffentliche Schlüssel und erscheint nur, wenn der Gegenstand freigegeben ist. Kein Vorlesetext, keine Notizen, kein Überblick.
+- **Spielerfenster:** führt eine Anweisung einmal aus (`n` in `localStorage`), danach wählen die Spieler frei; Neuladen bleibt in der gewählten Ansicht.
+- **SL-Ansicht `#/a/:id/einstieg`:** nur Darstellung; „Zur Sitzung“ führt zur gewählten Sitzung und legt keine an. Tests: `test/einstieg.test.js`.
+
 ### Bilder
 
 - `POST /api/medien`: rohe Bilddaten. Erkannt wird das Format am Dateianfang, nicht an der Angabe des Browsers. Erlaubt sind PNG, JPG, WebP und GIF bis 40 MB. SVG ist ausgeschlossen, weil es Skripte enthalten kann.

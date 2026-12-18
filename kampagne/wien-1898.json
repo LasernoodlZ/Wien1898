@@ -2,8 +2,8 @@
   "title": "Wien 1898 · Der Fall Leitner",
   "id": "98fe981f00e5",
   "created": "2026-12-15T14:15:10.050Z",
-  "updated": "2026-12-17T00:46:31.883Z",
-  "rev": 99,
+  "updated": "2026-12-18T18:30:00.000Z",
+  "rev": 105,
   "entries": [
     {
       "id": "ort-leitner",
@@ -28,11 +28,12 @@
       "parent": "ort-leitner",
       "order": 1,
       "f": {
-        "beschreibung": "Die Eltern empfangen die befreundete Gruppe. Die Stube vermittelt die Leere nach Emils Tod. Der Zustand ist kein zusätzliches kriminaltechnisches Rätsel. Die Eltern waren bei der Tat nicht anwesend."
+        "beschreibung": "Die Eltern empfangen die befreundete Gruppe. Die Stube vermittelt die Leere nach Emils Tod. Der Zustand ist kein zusätzliches kriminaltechnisches Rätsel. Die Eltern waren bei der Tat nicht anwesend.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nKeine Probe nötig: Eltern erzählen offen. Optional Soziales + Einfühlungsvermögen für ein ruhigeres Gespräch."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-emil",
@@ -41,11 +42,12 @@
       "parent": "ort-leitner",
       "order": 2,
       "f": {
-        "beschreibung": "Einbandentwürfe und persönliche Arbeitsunterlagen. Arbeitskalender und Bertas Nachricht öffnen Buchbinderei und Blumenhandlung. Hier liegt keine Rabenau-Einladung."
+        "beschreibung": "Einbandentwürfe und persönliche Arbeitsunterlagen. Arbeitskalender und Bertas Nachricht öffnen Buchbinderei und Blumenhandlung. Hier liegt keine Rabenau-Einladung.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOhne Probe: Kalender und Bertas Brief werden gefunden. Optional Wissen + Wahrnehmung: schneller."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-johanna",
@@ -109,11 +111,12 @@
       "parent": "ort-buch",
       "order": 7,
       "f": {
-        "beschreibung": "Hinterer Schreib- und Lagerbereich mit Emils privaten Papieren, Beobachtungsheft und Einladung. Moser schützt die Unterlagen der Kunden."
+        "beschreibung": "Hinterer Schreib- und Lagerbereich mit Emils privaten Papieren, Beobachtungsheft und Einladung. Moser schützt die Unterlagen der Kunden.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Überzeugen bei Moser: Erfolg = Einsicht allein; Fehlschlag = Moser bleibt dabei oder fragt erst bei den Leitners. Einladung umdrehen ohne Probe."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-blumen",
@@ -151,11 +154,12 @@
       "parent": "ort-blumen",
       "order": 10,
       "f": {
-        "beschreibung": "Bindetisch und Wasserstelle, dahinter kühles Lager und winziger Hof. Im schmalen Holzschrank befinden sich persönliche Fächer."
+        "beschreibung": "Bindetisch und Wasserstelle, dahinter kühles Lager und winziger Hof. Im schmalen Holzschrank befinden sich persönliche Fächer.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Einfühlungsvermögen bei Berta: Erfolg = sie bietet Hannas Fach selbst an; Fehlschlag = Herr Kern erlaubt den Zugang."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-reiter",
@@ -193,11 +197,12 @@
       "parent": "ort-reiter",
       "order": 13,
       "f": {
-        "beschreibung": "Vertrauliches Gespräch und verschlossene Patientenunterlagen. Keine frei ausliegenden Akten."
+        "beschreibung": "Vertrauliches Gespräch und verschlossene Patientenunterlagen. Keine frei ausliegenden Akten.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOptional Soziales + Überzeugen: Erfolg = Reiter liest aus dem Patientenvermerk (R02). Optional Wissen + Medizin: eigene Einordnung von R01, kein neuer Befund."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-rabenau",
@@ -236,11 +241,12 @@
       "parent": "ort-rabenau",
       "order": 16,
       "f": {
-        "beschreibung": "Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen."
+        "beschreibung": "Abendessen und ausgewählter Gesellschaftskreis; im Anschluss Kartenspiel. Rabenau möchte helfen und die Diskretion seiner Gäste schützen. Emil war geschätzter Gast; Johanna war nie bei der Abendgesellschaft.",
+        "proben": "Vorschläge (unverbindlich), Details in session/PROBENVORSCHLAEGE.md. Aufrichtiges, diskretes Gespräch öffnet Schulden, Angebot und Falkenrieds Adresse ohne Probe.\n\nOptional Soziales + Überzeugen oder Etikette: Rabenau spricht offener und ausführlicher. Deutlich misslungen (Bloßstellung, Drohung): Gespräch endet; die Kirchenspur führt unabhängig zu Falkenried (S06)."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "raum-rabenau-papiere",
@@ -249,11 +255,12 @@
       "parent": "ort-rabenau",
       "order": 17,
       "f": {
-        "beschreibung": "Geschäftliche und persönliche Korrespondenz. Nicht frei zugänglich; Einsicht nach Vertrauen, Verhandlung oder eigenem Vorgehen."
+        "beschreibung": "Geschäftliche und persönliche Korrespondenz. Nicht frei zugänglich; Einsicht nach Vertrauen, Verhandlung oder eigenem Vorgehen.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nHeimlich: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Eder ertappt die Gruppe. A05 auch über S06."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-kirche",
@@ -304,11 +311,12 @@
       "parent": "ort-kirche",
       "order": 21,
       "f": {
-        "beschreibung": "Enge trockene Sammlung von Kirchenbüchern, Briefen, Nachlässen und älteren Berichten. Grete kennt die Bestände."
+        "beschreibung": "Enge trockene Sammlung von Kirchenbüchern, Briefen, Nachlässen und älteren Berichten. Grete kennt die Bestände.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOhne Probe lesbar. Optional Wissen + Geschichte, Theologie oder alte Schriften: schneller gefunden und gelesen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-kirchvorplatz",
@@ -317,11 +325,11 @@
       "parent": "ort-kirche",
       "order": 22,
       "f": {
-        "beschreibung": "Umfeld des späteren Abfahrtsbeobachtens. Ein Kutscher ist ein optionaler weiterer Ermittlungsansatz, keine immer anwesende Auskunftsperson."
+        "beschreibung": "Umfeld des späteren Abfahrtsbeobachtens. Der Kutscher als Zeuge ist zurückgestellt (F21); keine Kutscher-Szene vorbereitet."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "ort-heller",
@@ -346,11 +354,12 @@
       "parent": "ort-heller",
       "order": 24,
       "f": {
-        "beschreibung": "Handbeschriftete Schilder, Lupen, Waage und Literatur. Heller erklärt ungewöhnliche Naturformen, wenn echtes Interesse besteht."
+        "beschreibung": "Handbeschriftete Schilder, Lupen, Waage und Literatur. Heller erklärt ungewöhnliche Naturformen, wenn echtes Interesse besteht.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nOhne Probe: H01 und H03. Optional Wissen + Naturkunde; Soziales + Feilschen für den Preis (H02). Kauf für H03 nicht nötig."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "ort-falkenried",
@@ -360,13 +369,13 @@
       "order": 25,
       "f": {
         "kurz": "Eine kundige Forscherin mit eigener Agenda und zugänglicheren oder verborgenen Quellen.",
-        "beschreibung": "Ältere Familienvilla mit ummauertem Garten, teilweise für Forschung umgebaut. Prof. Dr. von Falkenried ist aufmerksam und gesellschaftlich sicher. Sie gesteht einer zufälligen Ermittlergruppe weder Schuld noch Versuchszusammenhänge. Sie möchte die Gruppe beobachten und glaubt, bei einem Scheitern selbst eingreifen zu können.\n\nKonkrete Hilfe im Gespräch erst gegen den Aufenthaltsort Johannas: Sie begründet dies mit der Vorbereitung und Einschätzung der Situation. Das ist ihre soziale Bedingung, keine zusätzliche kosmische Ritualvoraussetzung. Unabhängige Quellen in Kirche und Bibliothek bleiben möglich. Wer weit genug ins Haus gelangt, kann theoretisch die ganze Wahrheit finden. Noch nicht formulierte Dokumente dürfen nicht als fertig ausgearbeitete Hinweise behandelt werden.\n\n**Weiterführende Spuren für die Spielleitung:** [[Hellers Naturalienhandlung]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.",
+        "beschreibung": "Ältere Familienvilla mit ummauertem Garten, teilweise für Forschung umgebaut. Prof. Dr. von Falkenried ist aufmerksam und gesellschaftlich sicher. Sie gesteht einer zufälligen Ermittlergruppe weder Schuld noch Versuchszusammenhänge. Sie möchte die Gruppe beobachten und glaubt, bei einem Scheitern selbst eingreifen zu können.\n\nKonkrete Hilfe im Gespräch: Sie fragt nach Johannas Aufenthaltsort und begründet das mit Vorbereitung und Einschätzung der Situation. Nimmt die Gruppe ihre Hilfe an, gibt sie Anhänger und Anwendungsunterlagen auch ohne Ortsangabe mit (Beschluss Nico, 17.12.2026 (Issue #23)). Für die Glasröhre verweist sie auf Hellers Naturalienhandlung (Beschluss Nico, 17.12.2026 (Issue #24)). Keine kosmische Ritualvoraussetzung. Unabhängige Quellen in Kirche und Bibliothek bleiben möglich. Wer weit genug ins Haus gelangt, kann theoretisch die ganze Wahrheit finden. Noch nicht formulierte Dokumente dürfen nicht als fertig ausgearbeitete Hinweise behandelt werden.\n\n**Weiterführende Spuren für die Spielleitung:** [[Hellers Naturalienhandlung]]. Die jeweiligen Fund- und Gesprächsbedingungen gelten weiterhin; diese Übersicht ist keine Spielerfreigabe.",
         "notizen": "Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.\n\nAnkunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.",
         "vorlesen": "Hinter einer Mauer liegt ein Garten mit älteren Bäumen. Ein Kiesweg führt zu einer großzügigen Villa, deren Fassade stellenweise vom Efeu verdeckt wird. Seitlich schließt sich ein schlichterer Anbau mit hohen Fenstern an. An der Eingangstür nennt ein kleines Schild Prof. Dr. von Falkenried."
       },
       "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "raum-falkenried-empfang",
@@ -375,11 +384,12 @@
       "parent": "ort-falkenried",
       "order": 26,
       "f": {
-        "beschreibung": "Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch."
+        "beschreibung": "Empfang, Bücher, Familienporträts und Andenken. Hier lenkt die Professorin das Gespräch.\n\nEmpfang (Beschluss 17.12.2026): Ohne Anlass verweist das Haus auf einen Termin in einigen Tagen. Wird der Fall Emil/Johanna erwähnt, empfängt sie die Gruppe sofort.",
+        "proben": "Vorschläge (unverbindlich), Details in session/PROBENVORSCHLAEGE.md. Geschwärzte Abschrift (F10) ohne Probe auf gezielte Fragen.\n\nOptional Soziales + Menschenkenntnis: Die Figur merkt, dass sie beschönigt und mehr weiß. Nachhaken bleibt höflich-bestimmt abgewiesen; keine Offenlegung durch eine einzelne Probe. Kein Geständnis."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "raum-falkenried-bib",
@@ -388,11 +398,12 @@
       "parent": "ort-falkenried",
       "order": 27,
       "f": {
-        "beschreibung": "Fachliteratur und Familienbestand. Altes originales Nachtgeflecht, Ritualüberlieferung und Karte zur passenden Ablage. Zugang durch soziales Vorgehen, Erkundung oder andere plausible Ideen."
+        "beschreibung": "Fachliteratur und Familienbestand. Altes originales Nachtgeflecht, Ritualüberlieferung und Karte zur passenden Ablage. Zugang durch soziales Vorgehen, Erkundung oder andere plausible Ideen.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nErlaubt ohne Probe, sonst Handeln + Schleichen. Optional Wissen + Wahrnehmung für Kontext zur Karte F09."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-falkenried-labor",
@@ -401,11 +412,12 @@
       "parent": "ort-falkenried",
       "order": 28,
       "f": {
-        "beschreibung": "Vorbereitung und Untersuchungsräume, technische Aufzeichnungen und Transferinfrastruktur. Zutritt und Fundbedingungen situativ."
+        "beschreibung": "Vorbereitung und Untersuchungsräume, technische Aufzeichnungen und Transferinfrastruktur. Zutritt und Fundbedingungen situativ.",
+        "proben": "Vorschläge (unverbindlich, Issue #20), Details in session/PROBENVORSCHLAEGE.md. Wichtige Informationen ohne Probe bei sinnvollem Vorgehen; Fehlschlag verzögert, blockiert nicht.\n\nNur bei Zugang: Handeln + Schleichen oder Fingerfertigkeit. Fehlschlag: Georg oder Ida bemerken etwas."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:15:23.753Z"
     },
     {
       "id": "raum-falkenried-privat",
@@ -428,14 +440,14 @@
       "order": 30,
       "f": {
         "kurz": "Johannas später Rückzugsort und bevorzugter Finalschauplatz.",
-        "beschreibung": "Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.\n\nJohanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Dorfname und Fahrzeit bleiben offen.",
-        "notizen": "Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.\n\nAnkunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.",
+        "beschreibung": "Kleines geerbtes Haus von Mariannes Eltern im nahen Umland, kein luxuriöses neu erworbenes Sommerhaus. Küche, Stube, zwei Schlafkammern und Obstgarten, alte Möbel und Kindheitserinnerungen.\n\nJohanna ist am Spielmorgen noch nicht hier. Der Ort wird erst durch ihre spätere Bewegung konkret. Auf direkte Fragen zu Familienbesitz antworten die Eltern ehrlich. Keine künstliche Unsichtbarkeit des Hauses; der bevorzugte späte Besuch entsteht durch die Spur. Ortsangabe: Lindenhain außerhalb der Stadt, im Wienerwald, etwa zwei Kutschenstunden von Wien (Beschluss F09, 17.12.2026). Das Haus liegt abgelegen; ein Dorf ist kein zusätzlicher Schauplatz (Beschluss Nico, 17.12.2026 (Issue #24)).",
+        "notizen": "Arbeitsstand aus dem Chat vom 16.12.2026. Namen und räumliche Details teilweise Arbeitsentwürfe; keine historischen Adressen festgelegt.\n\nAnkunftsbeschreibung: neuer Gestaltungsvorschlag zum Vorlesen. Sichtbare Architektur und Ausstattung sind atmosphärische Entwürfe; keine zusätzlichen Hinweise oder Tatsachen zum Tathergang. Bei erneutem Besuch nach Bedarf kürzen. Die Buchbinderei-Beschreibung setzt Moser bei der Arbeit voraus.\n\nFrühe Ankunft (Generalprobe 17.12.2026, Issue #22): Nach der tatsächlich gesetzten Weltzeit prüfen, ob Johanna schon hier ist; nicht jede frühe Ankunft automatisch leer machen. Vor ihrer Ankunft ist das Haus unbewohnt und zeigt keine Spur von ihr. Tür und Zugang flexibel behandeln, ohne neue Hinweisquelle. Ein leeres Haus ist keine Sichtung und schließt den Ort nicht aus. Wartet die Gruppe oder überschneidet sich die Anreise, kann Johanna später eintreffen. Szenenhilfe: session/FINALE.md, Abschnitt „Frühe Ankunft“.",
         "tageszeiten": "morgens: Johanna ist noch nicht hier.\nmittags: Arbeitsentwurf: Sie bricht nach ihren gescheiterten Kontaktversuchen mit einer Kutsche auf.\nnachmittags: Arbeitsentwurf: Johanna erreicht das Haus.\nabends: Bevorzugter Finalort, sofern die Gruppe der Spur folgt. Falkenried kann nur eingreifen, wenn die Gruppe ihr Johannas tatsächlichen Aufenthaltsort mitgeteilt hat; dann ist ihr Angebot möglich, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Ohne Mitteilung kennt sie den Ort nicht.",
-        "vorlesen": "Etwas abseits des Dorfes steht ein kleines Haus mit verputzten Wänden und hölzernen Fensterläden. Ein niedriger Zaun umgibt den Garten; hinter dem Haus wachsen alte Obstbäume. Der schmale Weg endet an einer schlichten Haustür. Von hier aus könnt ihr nicht erkennen, ob jemand im Inneren ist."
+        "vorlesen": "Abgelegen steht ein kleines Haus mit verputzten Wänden und hölzernen Fensterläden. Ein niedriger Zaun umgibt den Garten; hinter dem Haus wachsen alte Obstbäume. Der schmale Weg endet an einer schlichten Haustür. Von hier aus könnt ihr nicht erkennen, ob jemand im Inneren ist."
       },
       "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "raum-land-stube",
@@ -444,11 +456,12 @@
       "parent": "ort-land",
       "order": 31,
       "f": {
-        "beschreibung": "Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf."
+        "beschreibung": "Finale Begegnung, emotionales Gespräch über Johanna, freiwillige Lösung, Gefangennahme oder andere Spielerideen. Kein erzwungener Kampf. Angriffe des Wesens erst beim Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen. Optionaler Ausklang bei den Leitners siehe session/FINALE.md.",
+        "proben": "**Vereinbarte Szenenregel (Nico, 17.12.2026), keine allgemeine How-to-be-a-Hero-Regel:** Ob eine Figur das Wesen sieht, wird je Figur einzeln gewürfelt, Grundchance 70 %. Nach Erfolg bleibt es für diese Figur sichtbar. Erneute Versuche sind erlaubt. Eine passende Fähigkeit darf berücksichtigt werden; ein fester Bonus oder eine Verrechnung ist nicht beschlossen. Die Aufmerksamkeit des Wesens spielt für die Wahrnehmung eine Rolle, es kann gezieltes Ansprechen oder Suchen aber nicht bewusst vollständig abblocken.\n\nVorschläge (unverbindlich): Optional Soziales + Einfühlungsvermögen, damit Johanna früher über den Abend spricht. Keine Probe ersetzt das beiderseitige freiwillige Loslassen. Details in session/PROBENVORSCHLAEGE.md."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "nsc-leopold",
@@ -463,11 +476,12 @@
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "weiss": "[[L01 · Bericht der Eltern zur Todesnacht]]\nBedingung: Den Auftrag und die Ereignisse erfragen.\nLeopold: „Wir waren an dem Abend bei Bekannten eingeladen. Emil und Johanna blieben zu Hause. Als wir zurückkamen, fanden wir ihn in der Wohnstube. Wir haben nach Johanna gerufen und das Haus durchsucht. Sie war fort.“\n\nMarianne: „Ich kann euch nicht sagen, was zwischen ihnen geschehen ist. Ich war nicht dabei.“\n\n[[L03 · Der Arzt war in der Todesnacht da]]\nBedingung: Nach den ersten Schritten nach dem Auffinden fragen.\n„Wir haben sofort nach Doktor Reiter schicken lassen. Er kam noch am Abend. Ich weiß kaum noch, was er uns alles gesagt hat. Er kennt unsere Kinder seit Jahren. Vielleicht kann er euch besser erklären, was geschehen ist.“"
+        "weiss": "[[L01 · Bericht der Eltern zur Todesnacht]]\nBedingung: Den Auftrag und die Ereignisse erfragen.\nLeopold: „Wir waren an dem Abend bei Bekannten eingeladen. Emil und Johanna blieben zu Hause. Als wir zurückkamen, fanden wir ihn in der Wohnstube. Wir haben nach Johanna gerufen und das Haus durchsucht. Sie war fort.“\n\nMarianne: „Ich kann euch nicht sagen, was zwischen ihnen geschehen ist. Ich war nicht dabei.“\n\n[[L03 · Der Arzt war in der Todesnacht da]]\nBedingung: Nach den ersten Schritten nach dem Auffinden fragen.\n„Wir haben sofort nach Doktor Reiter schicken lassen. Er kam noch am Abend. Ich weiß kaum noch, was er uns alles gesagt hat. Er kennt unsere Kinder seit Jahren. Vielleicht kann er euch besser erklären, was geschehen ist.“",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #24): Warum die Eltern nicht selbst im Familienhaus suchten, siehe nsc-marianne (gilt für beide)."
       },
       "v": 1,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "nsc-marianne",
@@ -482,11 +496,12 @@
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "weiss": "[[L02 · Ein gutes Geschwisterverhältnis]]\nBedingung: Nach dem Verhältnis der Geschwister und früheren Streitigkeiten fragen.\n„Natürlich haben sie sich auch einmal gestritten. Emil konnte hartnäckig sein, und Hanna wusste sich zu wehren. Aber sie haben einander vertraut. Wenn sie etwas bedrückte, war er meist der Erste, mit dem sie sprach.“\n\n[[G01 · Marianne kennt das Haus im genannten Dorf]]\nBedingung: Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Familienbesitz fragen.\n„Dort steht das Haus meiner Eltern. Es gehört inzwischen uns. Hanna kennt es seit ihrer Kindheit. Wenn sie einen Ort gesucht hat, an dem sie sich verbergen und trotzdem zu Hause fühlen kann …“"
+        "weiss": "[[L02 · Ein gutes Geschwisterverhältnis]]\nBedingung: Nach dem Verhältnis der Geschwister und früheren Streitigkeiten fragen.\n„Natürlich haben sie sich auch einmal gestritten. Emil konnte hartnäckig sein, und Hanna wusste sich zu wehren. Aber sie haben einander vertraut. Wenn sie etwas bedrückte, war er meist der Erste, mit dem sie sprach.“\n\n[[G01 · Marianne verbindet Lindenhain mit dem Familienhaus]]\nBedingung: Gretes Zielangabe „Lindenhain“ nennen oder direkt sinnvoll nach Familienbesitz fragen.\n„Dort steht das Haus meiner Eltern. Es gehört inzwischen uns. Hanna kennt es seit ihrer Kindheit. Wenn sie einen Ort gesucht hat, an dem sie sich verbergen und trotzdem zu Hause fühlen kann …“",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Die Eltern haben bereits in der Pfarre St. Severin nach Johanna gefragt. Gretes Nachricht erreicht sie ab Mittag; kehrt die Gruppe nicht zurück, schicken sie am Abend einen Boten über die Orte, die die Gruppe tatsächlich besucht hat.\n\nBeschluss Nico, 17.12.2026 (Issue #24) (SL-Hintergrund, beide Eltern): Das selten genutzte Familienhaus kam ihnen bei ihren anderen Sorgen zunächst nicht in den Sinn. Zugleich wissen sie nicht, ob sie bereit sind, Johanna gegenüberzutreten; die mögliche Begegnung macht ihnen Angst. Erste Erklärung bei passender Frage, die zweite erst bei einfühlsamem Nachfragen. Kein Monolog, kein verheimlichter Aufenthaltsort, keine neue Sichtung oder Tatkenntnis."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "nsc-emil",
@@ -523,12 +538,15 @@
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
         "aliase": "Hanna",
-        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
-        "weiss": "[[G03 · Johanna erinnert sich an den Schlag]]\nBedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen.\n„Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“\n\n[[G04 · Das Wesen will bleiben und überleben]]\nBedingung: Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.\nJohanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“\n\n[[G05 · Loslassen statt Vernichtung]]\nBedingung: Über Johanna Verständnis, Sicherheit und eine freiwillige Alternative vermitteln.\nMögliche Annäherung im Gespräch, kein festes Kennwort: „Du musst nicht sterben. Aber du kannst nicht bei ihr bleiben, ohne ihr weiter zu nehmen. Wir wollen, dass ihr beide leben könnt.“\n\nJohanna muss selbst loslassen wollen. Über sie muss auch das Wesen eine Rückkehr als Überleben verstehen und freiwillig zustimmen."
+        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
+        "weiss": "[[G03 · Johanna erinnert sich an den Schlag]]\nBedingung: Sie finden, ihre Angst ernst nehmen und nach der Konfrontation fragen.\n„Er sah plötzlich etwas. Er wollte mich davon losmachen. Dann war da diese Angst, und ich hatte den Gegenstand in der Hand. Ich weiß, dass ich zugeschlagen habe. Ich wollte ihn nicht töten.“\n\n[[G04 · Das Wesen will bleiben und überleben]]\nBedingung: Johanna als Vermittlerin ansprechen. Sichtbarkeit nach der Szenenregel der Stube (je Figur 70 %).\nJohanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“\n\n[[G05 · Loslassen statt Vernichtung]]\nBedingung: Über Johanna Verständnis, Sicherheit und eine freiwillige Alternative vermitteln.\nMögliche Annäherung im Gespräch, kein festes Kennwort: „Du musst nicht sterben. Aber du kannst nicht bei ihr bleiben, ohne ihr weiter zu nehmen. Wir wollen, dass ihr beide leben könnt.“\n\nJohanna muss selbst loslassen wollen. Über sie muss auch das Wesen eine Rückkehr als Überleben verstehen und freiwillig zustimmen.",
+        "sprechweise": "Misstrauisch; ratlos über ihren eigenen Zustand.",
+        "erscheinung": "Erschöpft. Hält deutlich Abstand, ist stark verängstigt und paranoid; achtet ständig auf Türen und Fenster und blickt wiederholt zu einer scheinbar leeren Stelle, wo sie das Wesen sieht. Bekannte Gesichter schaffen kein sofortiges Vertrauen.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Bei Vertrauen kann sie sagen, dass sie die Bindung lösen möchte, aber Angst um sich und um das Wesen hat. Die sichere Durchführung kennt sie nicht. Freiwilliges beiderseitiges Loslassen ist durch Verständnis und Gespräch erreichbar, ohne zwingenden sozialen Erfolgswurf.\n\nBeschluss Nico, 17.12.2026 (Issue #24): Fragt man sie, wie das Wesen zu ihr kam, kann sie die Untersuchung bei Falkenried nennen und die zunächst tröstliche Nähe beschreiben. Sie versteht selbst nicht, was dabei mit ihr geschah. Kein Versuchsdatum, keine Technik, kein Wissen über Transfer oder Falkenrieds Absichten. Die Annahme der Zuwendung ohne Folgenkenntnis bleibt."
       },
-      "v": 5,
+      "v": 6,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "nsc-moser",
@@ -653,17 +671,18 @@
       "f": {
         "ort": "raum-rabenau-salon",
         "rolle": "Kaufmann und Gastgeber",
-        "will": "Helfen, ohne den privaten Kreis öffentlich bloßzustellen.",
-        "geheimnis": "Weiß von Spielverlusten und Begegnung mit der Professorin, nicht von der gesamten übernatürlichen Versuchswahrheit.",
+        "will": "Gesellschaftlicher Einfluss durch einen ausgesuchten privaten Gästekreis: interessante Kontakte und Ansehen zählen, keine breite Mitgliederwerbung. Diskretion und Ruf sind ihm wichtig. Er möchte helfen, ohne den Kreis bloßzustellen.",
+        "geheimnis": "Emil war ein geschätzter Gast, kein enger Freund. Johanna war nie bei der Abendgesellschaft. Rabenau weiß von Emils Spielverlusten und vom bezahlten Forschungsangebot der Professorin: Emil erzählte ihm erst später davon und freute sich, so seine Spielschulden begleichen zu können. Versuchseinzelheiten und die übernatürliche Wahrheit kennt er nicht.",
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
         "zeitplan": "morgens: Entwurf: außer Haus im Kontor.\nvormittags: Entwurf: außer Haus im Kontor.\nmittags: Entwurf: im Kontor.\nabends: [[Salon Rabenau]]",
-        "weiss": "[[A02 · Rabenau über Emils Ehrgeiz]]\nBedingung: Persönliches Gespräch, besonders abends; Diskretion glaubhaft machen.\n„Er wollte zeigen, dass er hierhergehörte. Ein junger Mann mit einem eigenen Geschäft, guten Ideen und zu wenig Geduld. Beim Spiel hat er sich ausgerechnet, ein guter Abend könne die schlechten ausgleichen. Das tut er selten.“\n\n[[A04 · Das Angebot der Professorin]]\nBedingung: Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.\n„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“"
+        "weiss": "[[A02 · Rabenau über Emils Ehrgeiz]]\nBedingung: Aufrichtiges, diskretes Gespräch über Emil, besonders abends. Soziale Proben unterstützen; kein Pflichtwurf.\n„Er wollte zeigen, dass er hierhergehörte. Ein junger Mann mit einem eigenen Geschäft, guten Ideen und zu wenig Geduld. Beim Spiel hat er sich ausgerechnet, ein guter Abend könne die schlechten ausgleichen. Das tut er selten.“\n\n[[A04 · Das Angebot der Professorin]]\nBedingung: Aufrichtiges, diskretes Gespräch; nach Emils Begegnung mit von Falkenried fragen. Soziale Proben unterstützen; kein Pflichtwurf.\n„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er freute sich, damit seine Spielschulden begleichen zu können.“\n\n[[A05 · Die Besuchskarte]]\nBedingung: Rabenau nach der Professorin fragen, sobald Vertrauen besteht: Er nennt die Adresse oder zeigt die Karte. Alternativ Korrespondenz einsehen; keine Pflichtsuche.\nRabenau nennt ihre Adresse (Wien XIII., Gloriettegasse 21) bzw. zeigt ihre Besuchskarte. Keine Pflichtsuche in seinen Privatunterlagen.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Aufrichtiges, diskretes Gespräch genügt für Schulden (A02/A03) und Angebot (A04); soziale Proben unterstützen nur. Keine Teilnahme oder Beobachtung Johannas in seinem Haus erfinden."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T16:00:00.000Z"
     },
     {
       "id": "nsc-eder",
@@ -698,11 +717,12 @@
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "weiss": "[[S01 · Konrads Gespräche mit Johanna]]\nBedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nicht um Emils geschützte Beichte.\n„Sie beschrieb eine Nähe, die ihr guttat und sie zugleich veränderte. Ich fragte sie, ob sie noch frei entscheiden könne und ob diese Nähe sie schwäche. Danach hatte ich das Gefühl, sie glaube, ich wolle ihr etwas nehmen. Sie kam nicht mehr.“\n\n[[S07 · Konrad empfiehlt Heller]]\nBedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.\n„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“\n\n[[S08 · Konrads unsichere Sichtung]]\nBedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.\n„Heute Morgen stand eine junge Frau eine Weile abseits. Ein Mantel, den ich an Johanna nicht kannte. Ich war gerade im Gespräch und dachte erst später, sie könnte es gewesen sein. Als ich wieder hinsah, war sie fort.“"
+        "weiss": "[[S01 · Konrads Gespräche mit Johanna]]\nBedingung: Berechtigte Sorge begründen. Es geht um gewöhnliche Gespräche, nicht um Emils geschützte Beichte.\n„Sie beschrieb eine Nähe, die ihr guttat und sie zugleich veränderte. Ich fragte sie, ob sie noch frei entscheiden könne und ob diese Nähe sie schwäche. Danach hatte ich das Gefühl, sie glaube, ich wolle ihr etwas nehmen. Sie kam nicht mehr.“\n\n[[S07 · Konrad empfiehlt Heller]]\nBedingung: Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.\n„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“\n\n[[S08 · Konrads unsichere Sichtung]]\nBedingung: Nach einer späteren Rückkehr Johannas oder heutigen Besuchern fragen.\n„Heute Morgen stand eine junge Frau eine Weile abseits. Ein Mantel, den ich an Johanna nicht kannte. Ich war gerade im Gespräch und dachte erst später, sie könnte es gewesen sein. Als ich wieder hinsah, war sie fort.“",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Ein aufrichtiges Gespräch über die vermisste Johanna genügt, damit er bei den alten Unterlagen hilft. Soziale Proben unterstützen; kein Pflichtwurf. Die Familie hat bereits in der Pfarre nach Johanna gefragt."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "nsc-grete",
@@ -718,11 +738,12 @@
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
         "aliase": "Grete Hofer, Grete",
-        "weiss": "[[S09 · Grete beobachtet die Abfahrt]]\nBedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.\n**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin"
+        "weiss": "[[S09 · Grete beobachtet die Abfahrt]]\nBedingung: Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.\n**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain außerhalb der Stadt bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain außerhalb der Stadt gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Die Familie hat bereits in der Pfarre nach Johanna gefragt; Grete meldet ihre Beobachtung ab Mittag an die Eltern."
       },
-      "v": 2,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "nsc-heller",
@@ -733,16 +754,17 @@
       "f": {
         "ort": "raum-heller",
         "rolle": "61, Naturalienhändler",
-        "will": "Sachkundig beraten und verkaufen.",
+        "will": "Sachkundig beraten und verkaufen. Bietet das Stück zunächst zum Kauf an; bei glaubwürdigem Anliegen ist eine Leihgabe gegen Pfand möglich.",
         "geheimnis": "Kennt weder die Wirkung der Träne noch die Professorin direkt. Kontaktmann bleibt unbenannt; Quelle wird nicht preisgegeben.",
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "weiss": "[[H01 · Bestimmung des Fundstücks]]\nBedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.\n„Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“"
+        "weiss": "[[H01 · Bestimmung des Fundstücks]]\nBedingung: Zeichnung oder Beschreibung zeigen und nach einem passenden Stück fragen.\n„Eine natürliche Glasröhre. Außen noch Sand und raue Kruste, innen sehen Sie die geschmolzene Wand. Für diese Stücke findet man auch den Namen Konjunktionsfulgurit. Ich habe ein passendes Exemplar hier.“\n\n[[H03 · Herkunftsnotiz zur Träne]]\nBedingung: Glasröhre betrachten oder besprechen; kein Kauf nötig.\nHeller zeigt die alte Herkunftsnotiz aus einem Nachlass bereitwillig und hält ihren Inhalt für überlieferten Volksglauben. Kein Magiewissen.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #24): Falkenried besorgt bei ihm regelmäßig Materialien (SL-Hintergrund). Hellers Wissen erweitert sich dadurch nicht: keine Kenntnis ihrer Forschung, der Versuche oder magischer Wirkungen. Offener Textpunkt: „kennt die Professorin nicht direkt“ (geheimnis, ort-heller). Ob er sie als Kundin kennt oder sie über andere einkaufen lässt, ist nicht festgelegt."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "nsc-kutscher",
@@ -752,17 +774,18 @@
       "order": 47,
       "f": {
         "ort": "raum-kirchvorplatz",
-        "rolle": "Optionaler Zeuge; Name und Auffindbarkeit offen",
+        "rolle": "Zurückgestellt (F21, Beschluss 17.12.2026): keine Quelle und keine Szene für diese Vorbereitung",
         "will": "Seiner Arbeit nachgehen.",
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "zeitplan": "morgens: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nvormittags: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nmittags: Fahrt nach [Ortschaft], nicht stationär am Vorplatz.\nnachmittags: Aufenthaltsort und Rückkehr offen; nur nach plausibler Suche verfügbar.\nabends: Aufenthaltsort offen.",
-        "weiss": "[[G02 · Bestätigung durch den Kutscher]]\nBedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.\n„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“"
+        "zeitplan": "morgens: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nvormittags: Noch keine bereits geschehene Fahrt zu berichten; genauer Aufenthaltsort offen.\nmittags: Fahrt nach Lindenhain, nicht stationär am Vorplatz.\nnachmittags: Aufenthaltsort und Rückkehr offen; nur nach plausibler Suche verfügbar.\nabends: Aufenthaltsort offen.",
+        "weiss": "[[G02 · Bestätigung durch den Kutscher]]\nBedingung: Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.\n„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Optionaler Kutscherzugang zurückgestellt. Nicht als notwendige Quelle darstellen, keine Kutscher-Szene ausarbeiten. Gretes Reisebeobachtung (S09) und die Fahrt selbst bleiben bestehen."
       },
-      "v": 2,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "nsc-prof",
@@ -779,12 +802,13 @@
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
         "aliase": "Clara, Clara von Falkenried",
-        "weiss": "[[F01 · Die vorsichtige Expertin]]\nBedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworten.\n„Ich wäre vorsichtig, aus diesen Berichten bereits eine Erklärung abzuleiten. Doch es gibt ältere Beschreibungen von Erscheinungen, die nur einzelne Menschen wahrnehmen. Wenn Ihre Beobachtungen zutreffen, wäre es unklug, die Verbindung gewaltsam zu lösen.“\n\n[[F02 · Ihr Preis ist Johannas Aufenthaltsort]]\nBedingung: Um konkrete Hilfe oder ein Fangverfahren bitten.\n„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“",
-        "notizen": "\n\nBeschluss vom 17.12.2026: Johannas konkreter Aufenthaltsort ist Falkenried nur bekannt, wenn die Gruppe ihn ihr mitgeteilt hat. Ohne Mitteilung kennt sie ihn nicht und erscheint nicht automatisch am Großelternhaus. Nach Mitteilung kann sie anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Plausible Anreise beachten. Weder App-Karte noch Spielerfreigabe noch Gretes Nachricht an die Gruppe sind eine Mitteilung an sie."
+        "weiss": "[[F01 · Die vorsichtige Expertin]]\nBedingung: Mit nachvollziehbaren Beobachtungen vorsprechen und Fragen beantworten.\n„Ich wäre vorsichtig, aus diesen Berichten bereits eine Erklärung abzuleiten. Doch es gibt ältere Beschreibungen von Erscheinungen, die nur einzelne Menschen wahrnehmen. Wenn Ihre Beobachtungen zutreffen, wäre es unklug, die Verbindung gewaltsam zu lösen.“\n\n[[F02 · Sie fragt nach Johannas Aufenthaltsort]]\nBedingung: Um konkrete Hilfe bitten oder ihr Hilfsangebot besprechen. Die Frage nach dem Ort ist keine Bedingung für die Herausgabe (F03).\n„Wo ist Johanna jetzt? Ist sie allein? Können Sie ungestört mit ihr sprechen? Je mehr ich über ihre Lage weiß, desto besser kann ich Ihnen beistehen.“",
+        "notizen": "\n\nBeschluss vom 17.12.2026: Johannas konkreter Aufenthaltsort ist Falkenried nur bekannt, wenn die Gruppe ihn ihr mitgeteilt hat. Ohne Mitteilung kennt sie ihn nicht und erscheint nicht automatisch am Großelternhaus. Nach Mitteilung kann sie anbieten, Johanna in ihre Obhut zu nehmen und ihr zu helfen. Plausible Anreise beachten. Weder App-Karte noch Spielerfreigabe noch Gretes Nachricht an die Gruppe sind eine Mitteilung an sie.\n\nBeschluss Nico, 17.12.2026 (Issue #21): Empfang zunächst nur mit Verweis auf einen Termin in einigen Tagen; wer den Fall Emil/Johanna erwähnt, wird sofort empfangen. Sie beschönigt die Untersuchung und hält die Originalnotizen zurück (eigenes Vorgehen nötig). Nur auf gezielte Fragen nach ihrer Beziehung zu den Geschwistern oder der Untersuchung zeigt sie die vorbereitete geschwärzte Abschrift (F10) und lässt sie mitnehmen; Begründung: vertrauliche persönliche Angaben, sinngemäß ärztliche Verschwiegenheit (ihre Behauptung). Bei Nachhaken höflich, aber bestimmt; eine einzelne soziale Probe öffnet nichts weiter. Sie bietet ihr Verfahren als Hilfe für Johanna an und spricht dabei nicht von Fang, Gefangenschaft oder Transfer. Nimmt die Gruppe an, gibt sie die Anwendungsunterlagen mit (F03). Falkenried kannte Johanna vor der Untersuchung nur aus Emils Erzählungen.\n\nBeschluss Nico, 17.12.2026 (Issue #23): Nimmt die Gruppe ihre Hilfe an, gibt sie Verfahren, Anwendungsunterlagen und den Anhänger mit (F03). Sie fragt nach Johannas Aufenthaltsort (F02), macht die Herausgabe aber nicht von dessen Mitteilung abhängig. Unverändert: Ortskenntnis nur nach Mitteilung, kein Auftritt am Haus ohne sie, Obhutsangebot mit plausibler Anreise, keine freiwillige Erklärung von Fang oder Transfer, sachliche Warnungen bleiben.\n\nBeschluss Nico, 17.12.2026 (Issue #24): Für die Glasröhre verweist sie auf Hellers Naturalienhandlung und beschreibt das benötigte Stück. SL-Hintergrund: Sie besorgt dort regelmäßig Materialien und muss diese Lieferbeziehung nicht offenlegen. Keine eigene Schutzröhre, keine Gratisgabe.",
+        "sprechweise": "Höflich, kontrolliert, bestimmt; sehr interessiert daran, was die Gruppe weiß."
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "nsc-ida",
@@ -836,16 +860,16 @@
         "ort": "raum-land-stube",
         "rolle": "Neutrales Individuum einer fremden Spezies",
         "will": "Überleben und seinen Wirt schützen.",
-        "geheimnis": "Keine böse Gesamtabsicht. Bindung als höchster Wert; greift bei absichtlicher äußerer Trennung an, sofern keine Absicherung dies während des Rituals verhindert.",
+        "geheimnis": "Keine böse Gesamtabsicht. Bindung als höchster Wert. Körperlich anwesend und kann auch Menschen verletzen, die es nicht sehen. Bedrohung oder Aggression entsteht erst durch den Versuch, die Bindung gewaltsam oder gegen Johannas Willen zu kappen; bloße Anwesenheit, Fragen oder Johannas Angst lösen keinen Angriff aus. Während eines abgesicherten Rituals kann es nicht angreifen.",
         "status": "aktiv",
         "haltung": "neutral",
         "hebel": "Ein glaubwürdig begründetes Anliegen und erkennbares Bemühen um Johanna. Keine vorgeschriebene Formulierung oder einzelne Pflichtprobe.",
-        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche in das noch unbenannte Dorf.\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
+        "zeitplan": "morgens: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nvormittags: Umfeld von St. Severin nach vergeblichem Hilfeversuch; noch nicht im Großelternhaus.\nmittags: Entwurf: Abfahrt mit einer Kutsche nach Lindenhain (etwa zwei Kutschenstunden).\nnachmittags: [[Stube im Großelternhaus]]\nabends: [[Stube im Großelternhaus]]",
         "weiss": "Kein zusätzliches frei verfügbares Hinweiswissen ausgearbeitet. Nicht automatisch Kenntnis anderer Quellen voraussetzen."
       },
-      "v": 2,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "er-start",
@@ -1130,16 +1154,16 @@
     {
       "id": "er-land",
       "type": "erkenntnis",
-      "title": "Eine junge Frau fuhr in das genannte Dorf",
+      "title": "Eine junge Frau fuhr nach Lindenhain außerhalb der Stadt",
       "parent": null,
       "order": 72,
       "f": {
-        "aussage": "Grete beobachtete die Abfahrt einer jungen Frau nach [Ortschaft]. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.",
-        "wozu": "[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu diesem Dorf fragen. Erst [[Die Familie besitzt im genannten Dorf ein vertrautes Haus]] konkretisiert den Rückzugsort."
+        "aussage": "Grete beobachtete die Abfahrt einer jungen Frau nach Lindenhain. Ein später gefundener Kutscher kann seine Fahrt dorthin bestätigen. Die Identität muss im Gespräch plausibel abgeglichen werden.",
+        "wozu": "[[Leopold Leitner]] oder [[Marianne Leitner]] nach einem Bezug zu Lindenhain fragen. Erst [[Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain]] konkretisiert den Rückzugsort."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "er-transfer",
@@ -1156,6 +1180,22 @@
       "updated": "2026-12-16T09:07:27.147Z"
     },
     {
+      "id": "obj-einladung-leitner",
+      "type": "gegenstand",
+      "title": "Leitner-Einladung zum Auftrag",
+      "parent": null,
+      "order": 73,
+      "f": {
+        "beschreibung": "Die Einladung zum Auftrag am Morgen des 17. Oktober 1898. Jede der fünf Figuren erhält sie persönlich überbracht. Nicht zu verwechseln mit der früheren Rabenau-Einladung an Emil ([[Rabenau-Einladung an Emil]]).",
+        "spielername": "Einladung der Familie Leitner",
+        "spielertext": "Eine persönlich überbrachte Einladung von Marianne und Leopold Leitner.",
+        "notizen": "Wortlaut von Nico angenommen und zur Umsetzung in der App beauftragt (Issue #27, 18.12.2026). Erster erzählerischer Gegenstand: keine Fallauflösung, kein Tod, kein Verschwinden, keine Verbindung zu Rabenau, kein versteckter Zusatzhinweis. Wird in der Ansicht „Einstieg“ mit „Einladung zeigen“ freigegeben."
+      },
+      "v": 1,
+      "created": "2026-12-18T18:30:00.000Z",
+      "updated": "2026-12-18T18:30:00.000Z"
+    },
+    {
       "id": "obj-kal-emil",
       "type": "gegenstand",
       "title": "Emils Arbeitskalender",
@@ -1163,11 +1203,14 @@
       "order": 74,
       "f": {
         "fundort": "raum-emil",
-        "beschreibung": "Zwischen Arbeitsnotizen und Einbandentwürfen."
+        "beschreibung": "Zwischen Arbeitsnotizen und Einbandentwürfen.",
+        "spielername": "Emils Arbeitskalender",
+        "spielertext": "Ein abgegriffener Kalender zwischen Arbeitsnotizen und Einbandentwürfen.",
+        "notizen": "Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T02:19:32.809Z"
     },
     {
       "id": "obj-berta",
@@ -1177,11 +1220,14 @@
       "order": 75,
       "f": {
         "fundort": "raum-emil",
-        "beschreibung": "Kurze private Nachricht, die Sorge um Hanna ausdrückt."
+        "beschreibung": "Kurze private Nachricht, die Sorge um Hanna ausdrückt.",
+        "spielername": "Brief an Emil",
+        "spielertext": "Ein kurzer, handgeschriebener Brief an Emil.",
+        "notizen": "Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T02:19:32.809Z"
     },
     {
       "id": "obj-heft",
@@ -1191,11 +1237,14 @@
       "order": 76,
       "f": {
         "fundort": "raum-buch-schreib",
-        "beschreibung": "Private, datierte Notizen. D steht für den Spieltag, D−2 für die Todesnacht. Relative Datierung ist eine SL-Arbeitshilfe, keine Beschriftung der Welt."
+        "beschreibung": "Private, datierte Notizen vom 9. bis 14. Oktober 1898. Spieltag ist Montag, 17. Oktober 1898; die Todesnacht Samstag, 15. Oktober.",
+        "spielername": "Emils Notizheft",
+        "spielertext": "Ein kleines Heft mit privaten Notizen in Emils Handschrift.",
+        "notizen": "Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "obj-einladung",
@@ -1223,11 +1272,14 @@
       "order": 78,
       "f": {
         "fundort": "raum-blumen-hinten",
-        "beschreibung": "Im persönlichen Fach des Holzschranks, zwischen Schürze und Kleinigkeiten. Arbeitsorganisation, Zukunftspläne und Gesprächstermine."
+        "beschreibung": "Im persönlichen Fach des Holzschranks, zwischen Schürze und Kleinigkeiten. Arbeitsorganisation, Zukunftspläne und Gesprächstermine.",
+        "spielername": "Johannas Taschenkalender",
+        "spielertext": "Ein kleiner, viel benutzter Taschenkalender.",
+        "notizen": "Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T02:19:32.809Z"
     },
     {
       "id": "obj-akte",
@@ -1265,11 +1317,11 @@
       "order": 81,
       "f": {
         "fundort": "raum-rabenau-papiere",
-        "beschreibung": "Öffentlicher Titel und Korrespondenzadresse; konkrete Adresse noch offen."
+        "beschreibung": "Öffentlicher Titel und Korrespondenzadresse; Adresse Wien XIII., Gloriettegasse 21 (Beschluss F09, 17.12.2026)."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T02:15:35.335Z"
     },
     {
       "id": "obj-alt",
@@ -1279,11 +1331,14 @@
       "order": 82,
       "f": {
         "fundort": "raum-register",
-        "beschreibung": "Alte Abhandlung mit Zeichnung einer natürlichen Glasröhre sowie Abschnitten zu Bindung, Schutz, Heimkehr und Gefangennahme. Exaktes Alter und Herkunft noch offen."
+        "beschreibung": "Alte Abhandlung mit Zeichnung einer natürlichen Glasröhre sowie Abschnitten zu Bindung, Schutz, Heimkehr und Gefangennahme. Exaktes Alter und Herkunft noch offen.",
+        "spielername": "Alte Abhandlung aus St. Severin",
+        "spielertext": "Eine alte, handgeschriebene Abhandlung mit der Zeichnung einer röhrenförmigen Glasbildung.",
+        "notizen": "Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T02:19:32.809Z"
     },
     {
       "id": "obj-schrift",
@@ -1309,11 +1364,13 @@
         "fundort": "raum-register",
         "beschreibung": "Altes Original eines schlafschützenden Anhängers. Lokales mobiles Gefängnis, keine Verbindung zu Falkenrieds Infrastruktur. Genauer Fundbehälter und endgültiges Aussehen offen.",
         "regeln": "Zwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.\n\n**Erste Stimme**\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\n**Zweite Stimme**\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\n**Erste Stimme**\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\n**Zweite Stimme**\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\n**Gemeinsam**\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
-        "notizen": "Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln."
+        "notizen": "Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.",
+        "spielername": "Altes Nachtgeflecht",
+        "spielertext": "Ein alter, schlafschützender Anhänger aus der Registratur von St. Severin."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T02:19:32.809Z"
     },
     {
       "id": "obj-traene",
@@ -1323,12 +1380,29 @@
       "order": 85,
       "f": {
         "fundort": "raum-heller",
-        "beschreibung": "Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Preis noch offen.",
+        "beschreibung": "Natürliche Glasröhre: raue sandige Außenseite, glatter glasiger Innenraum. Wissenschaftlicher Name: Konjunktionsfulgurit. Hellers Etikett: Nr. 1147 · 4 fl. 50 kr. (Beschluss F09, 17.12.2026).",
         "regeln": "Im gleichen Raum wie Johanna auf dem Boden, eine beliebige Öffnung nach unten. Kein Körperkontakt und kein freier Erdboden nötig. Leitet überschüssige Energie ab. Kein Verbrauch oder Zerbrechen festgelegt.\n\nBeschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T02:15:35.335Z"
+    },
+    {
+      "id": "obj-herkunft",
+      "type": "gegenstand",
+      "title": "Herkunftsnotiz zur Träne",
+      "parent": null,
+      "order": 167,
+      "f": {
+        "fundort": "raum-heller",
+        "beschreibung": "Alte handschriftliche Notiz aus einem Nachlass, die bei Hellers Träne liegt. Heller hält ihren Inhalt für überlieferten Volksglauben und kennt keine übernatürliche Wirkung.",
+        "spielername": "Alte Herkunftsnotiz",
+        "spielertext": "Ein vergilbter Zettel in alter Handschrift, der bei der Glasröhre lag.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #17, F07): zweiter erreichbarer Zugang zum Heimkehrwissen bei Heller statt in Falkenrieds Bibliothek. Leicht zugänglich beim Betrachten oder Besprechen der Glasröhre; kein Kauf, kein Geheimwort, kein Suchrätsel. Kein Hinweis auf Falkenrieds Schuld oder Transfertechnik. Zweiter Fundort, nicht automatisch ein unabhängiger historischer Autor."
+      },
+      "v": 1,
+      "created": "2026-12-17T02:16:57.884Z",
+      "updated": "2026-12-17T02:16:57.884Z"
     },
     {
       "id": "obj-nacht-bib",
@@ -1354,13 +1428,15 @@
       "order": 87,
       "f": {
         "fundort": "nsc-prof",
-        "beschreibung": "Verändertes Exemplar. Wird nach Preisgabe von Johannas Aufenthaltsort als Hilfe angeboten.",
+        "beschreibung": "Verändertes Exemplar. Wird als Hilfe angeboten und bei Annahme mit den Anwendungsunterlagen mitgegeben, unabhängig davon, ob die Gruppe Johannas Aufenthaltsort nennt (Beschluss Issue #23). Sie nennt es ein Verfahren, um Johanna zu helfen, und spricht nicht von Fang, Gefangenschaft oder Transfer; tatsächliche Wirkung siehe Regeln (SL) und F05.",
         "regeln": "Gleiche Ausführung und Schutzwarnungen wie beim alten Ritual. Bei Erfolg Transfer des Schleierträgers in Falkenrieds vorbereitete Infrastruktur.\n\nZwei Menschen mit bestehender Beziehung sprechen den Text gemeinsam. Die Träne der Gnade liegt zur Absicherung im gleichen Raum am Boden, eine beliebige Öffnung nach unten. Mit Absicherung kann der Schleierträger während des Entbindungsprozesses nicht angreifen. Ohne sie greift er bevorzugt die beiden Sprechenden an. Gelingt ungeschütztes Einschließen, schädigt der Rückstoß Johannas Seele dauerhaft. Dauer und Unterbrechungen bleiben SL-Entscheidung.\n\n**Erste Stimme**\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\n**Zweite Stimme**\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\n**Erste Stimme**\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\n**Zweite Stimme**\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\n**Gemeinsam**\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
-        "notizen": "Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln."
+        "notizen": "Regelfeld enthält SL-Wissen. Nur tatsächlich gelesene Anleitung oder erteilte Unterweisung als Spielerwissen behandeln.\n\nBeschluss Nico, 17.12.2026 (Issue #21): Spielerfelder nennen nur den angegebenen Zweck. Transferwirkung bleibt SL-Wahrheit, ermittelbar über F05.",
+        "spielername": "Anhänger der Professorin",
+        "spielertext": "Ein fein geflochtener Anhänger, den die Professorin als Hilfe für Johanna mitgibt, mit ihren Anwendungsunterlagen."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T16:30:00.000Z"
     },
     {
       "id": "obj-transfer",
@@ -1384,11 +1460,29 @@
       "order": 89,
       "f": {
         "fundort": "raum-falkenried-labor",
-        "beschreibung": "Private Aufzeichnungen zum Geschwisterversuch. Inhaltlicher Kenntnisstand nach dem dokumentierten Beschluss vom 16.12.2026 geklärt: Falkenried bemerkte die fortbestehende Bindung, verschwieg sie und entließ die Geschwister zur Beobachtung. Belege siehe [[F06 · Versuchsunterlagen zu den Geschwistern]]. Datum, Versuchsanordnung, technische Einzelheiten und endgültiger Handout-Wortlaut bleiben offen."
+        "beschreibung": "Private Aufzeichnungen zum Geschwisterversuch. Inhaltlicher Kenntnisstand nach dem dokumentierten Beschluss vom 16.12.2026 geklärt: Falkenried bemerkte die fortbestehende Bindung, verschwieg sie und entließ die Geschwister zur Beobachtung. Belege siehe [[F06 · Versuchsunterlagen zu den Geschwistern]]. Datum, Versuchsanordnung, technische Einzelheiten und endgültiger Handout-Wortlaut bleiben offen.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Die Professorin gibt nur eine geschwärzte Abschrift heraus (obj-abschrift, F10). Dieses Original bleibt zurückgehalten und erfordert eigenes Vorgehen."
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T13:33:33.570Z"
+    },
+    {
+      "id": "obj-abschrift",
+      "type": "gegenstand",
+      "title": "Geschwärzte Abschrift des Untersuchungsberichts",
+      "parent": null,
+      "order": 169,
+      "f": {
+        "fundort": "nsc-prof",
+        "beschreibung": "Von der Professorin vorbereitete Abschrift ihres Berichts über die Untersuchung der Geschwister, mit blickdichten Schwärzungen. Belegt die gemeinsame Untersuchung und zeigt sichtbar, dass Inhalte zurückgehalten werden. Verrät weder fortbestehende Bindung noch mangelnde Aufklärung oder Verharmlosung. Original: obj-versuch.",
+        "spielername": "Geschwärzter Untersuchungsbericht",
+        "spielertext": "Eine saubere Abschrift auf gutem Papier. Mehrere Stellen sind mit dicken schwarzen Balken unkenntlich gemacht.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Abschrift und Original getrennt halten: Die Wahrheit steht nur in hw-f06/obj-versuch (SL). Die Schwärzungen sind echte Balkenzeichen ohne hinterlegten Text; nichts lässt sich markieren oder kopieren. Begründung der Professorin: vertrauliche persönliche Angaben, sinngemäß ärztliche Verschwiegenheit (ihre Behauptung, keine juristische Feststellung)."
+      },
+      "v": 1,
+      "created": "2026-12-17T13:33:33.570Z",
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "obj-brief-clara",
@@ -1411,12 +1505,35 @@
       "parent": null,
       "order": 91,
       "f": {
-        "fundort": "raum-falkenried-empfang",
-        "beschreibung": "Karte/Verweis zur Bibliothek als unabhängige Spur zum alten Fangexemplar. Genaue Gestaltung und Fundposition sind noch offen. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben."
+        "fundort": "raum-falkenried-labor",
+        "beschreibung": "Gewöhnliche Bestands- bzw. Karteikarte zwischen Falkenrieds Forschungsunterlagen. Führt zum Bestand mit dem alten Nachtgeflecht in der Bibliothek; verrät selbst weder Ritual- noch Transferwahrheit. Eine Wahrnehmungsprobe kann nach SL-Entscheidung Kontext geben.",
+        "spielername": "Karteikarte",
+        "spielertext": "Eine gewöhnliche Karteikarte aus einem Bestandsverzeichnis."
+      },
+      "v": 2,
+      "created": "2026-12-16T09:07:27.147Z",
+      "updated": "2026-12-17T13:33:33.570Z"
+    },
+    {
+      "id": "hw-einladung-leitner",
+      "type": "hinweis",
+      "title": "L00 · Einladung der Familie Leitner",
+      "parent": null,
+      "order": 91,
+      "f": {
+        "art": "echt",
+        "fundort": "obj-einladung-leitner",
+        "erkenntnis": "er-start",
+        "bedingung": "Wird am Morgen jeder Figur persönlich überbracht; in der App mit „Einladung zeigen“ in der Ansicht „Einstieg“.",
+        "inhalt": "Liebe Freunde,\n\nbitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.\n\nEine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.\n\nWir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.\n\nIn herzlicher Verbundenheit\nMarianne und Leopold Leitner",
+        "abschnitt": "Brief",
+        "spielertext": "Liebe Freunde,\n\nbitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.\n\nEine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.\n\nWir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.\n\nIn herzlicher Verbundenheit\nMarianne und Leopold Leitner",
+        "darstellung": "Papier",
+        "notizen": "Exakter Wortlaut aus Issue #27 (Nico, 18.12.2026); ersetzt den früheren Vorschlag „Lieber Freund …“ aus session/EINSTIEG.md. Ordnet den Brief nur dem vorhandenen Auftrag zu ([[Der Auftrag und die Ausgangslage]]); er enthält selbst keine Fallinformation und begründet keine neue Erkenntnis oder Probe."
       },
       "v": 1,
-      "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "created": "2026-12-18T18:30:00.000Z",
+      "updated": "2026-12-18T18:30:00.000Z"
     },
     {
       "id": "hw-l01",
@@ -1484,11 +1601,13 @@
         "erkenntnis": "er-werkstatt",
         "bedingung": "Mit Einverständnis der Eltern Emils Zimmer und die Arbeitsunterlagen ansehen.",
         "inhalt": "„Mit Moser die ausstehenden Zahlungen durchgehen. Rechnungsbuch liegt hinten in der Werkstatt.“",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge."
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.",
+        "abschnitt": "Notiz",
+        "spielertext": "Mit Moser die ausstehenden Zahlungen durchgehen. Rechnungsbuch liegt hinten in der Werkstatt."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T02:19:32.809Z"
     },
     {
       "id": "hw-l04b",
@@ -1502,11 +1621,13 @@
         "erkenntnis": "er-blumen",
         "bedingung": "Die private Nachricht in Emils Zimmer lesen.",
         "inhalt": "Lieber Emil,\n\nkönntest du einmal bei uns vorbeikommen? Ich mache mir um Hanna Sorgen. Sie bemüht sich sehr, aber sie ist in letzter Zeit oft so erschöpft.\n\nBitte sprich zunächst mit mir. Ich möchte nicht, dass sie glaubt, wir würden hinter ihrem Rücken über sie reden.\n\nBerta",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nFalls die Gruppe Berta nicht zuordnen kann, können die Eltern sie als Kollegin aus der Blumenhandlung identifizieren. Das ist vorhandene Familienkenntnis, kein zusätzlicher Geheimhinweis."
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nFalls die Gruppe Berta nicht zuordnen kann, können die Eltern sie als Kollegin aus der Blumenhandlung identifizieren. Das ist vorhandene Familienkenntnis, kein zusätzlicher Geheimhinweis.\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.",
+        "abschnitt": "Brief",
+        "spielertext": "Lieber Emil,\n\nkönntest du einmal bei uns vorbeikommen? Ich mache mir um Hanna Sorgen. Sie bemüht sich sehr, aber sie ist in letzter Zeit oft so erschöpft.\n\nBitte sprich zunächst mit mir. Ich möchte nicht, dass sie glaubt, wir würden hinter ihrem Rücken über sie reden.\n\nBerta"
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T02:19:32.809Z"
     },
     {
       "id": "hw-b01",
@@ -1555,12 +1676,14 @@
         "fundort": "obj-heft",
         "erkenntnis": "er-beobachtung",
         "bedingung": "Moser durch einen glaubwürdigen Familienauftrag oder ein überzeugendes Anliegen zur Einsicht bewegen.",
-        "inhalt": "**D−8**\nHanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.\n\n**D−6**\nNach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.\n\n**D−4**\nHeute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.\n\n**D−3**\nSie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nRelative Datumszeichen vor dem Handout durch Kalenderdaten ersetzen. Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens."
+        "inhalt": "**9. Oktober 1898**\nHanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.\n\n**11. Oktober 1898**\nNach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.\n\n**13. Oktober 1898**\nHeute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.\n\n**14. Oktober 1898**\nSie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nKalenderdaten eingesetzt (vormals relative Zeichen D−8 bis D−3). Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.\n\nSpielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.\n\n18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert.",
+        "abschnitt": "Einträge",
+        "spielertext": "9. Oktober 1898\nHanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.\n\n11. Oktober 1898\nNach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.\n\n13. Oktober 1898\nHeute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.\n\n14. Oktober 1898\nSie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-b04",
@@ -1573,14 +1696,14 @@
         "fundort": "obj-einladung",
         "erkenntnis": "er-rabenau",
         "bedingung": "Die privaten Unterlagen im Schreibzimmer einsehen.",
-        "inhalt": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].\n\nMit verbindlichen Grüßen\nTheodor Rabenau\n[Adresse]",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatum liegt zurück. Keine zusätzliche Mahnung und kein unmittelbar bevorstehender Termin, der die Gruppe sofort nach Rabenau drängt.",
+        "inhalt": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag, den 29. September 1898, wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatum liegt zurück. Keine zusätzliche Mahnung und kein unmittelbar bevorstehender Termin, der die Gruppe sofort nach Rabenau drängt.\n\nDatiert auf Donnerstag, 29. September 1898, halb acht Uhr abends (Beschluss Issue #19). Vergangener Termin, liegt vor dem Forschungsangebot und den ersten Veränderungen.",
         "abschnitt": "Vorderseite",
-        "spielertext": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am [vergangenes Datum] wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um [Uhrzeit].\n\nMit verbindlichen Grüßen\nTheodor Rabenau\n[Adresse]"
+        "spielertext": "Lieber Herr Leitner,\n\nich würde mich freuen, Sie am Donnerstag, den 29. September 1898, wieder in meinem Hause begrüßen zu dürfen. Wir erwarten Sie zum gemeinsamen Abendessen um halb acht Uhr.\n\nMit verbindlichen Grüßen\nTheodor Rabenau\nWien IV., Wohllebengasse 9"
       },
-      "v": 3,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T22:27:19.009Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "hw-b05",
@@ -1685,12 +1808,14 @@
         "fundort": "obj-kal-hanna",
         "erkenntnis": "er-kirche",
         "bedingung": "Mit Berta oder Kern die begründete Suche besprechen und Zugang zu Hannas persönlichem Fach erhalten.",
-        "inhalt": "**D−15:** Vormittags im Geschäft. Nachmittags übernimmt Berta.\n**D−13:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.\n**D−11:** Entwürfe für kleinen eigenen Stand weiterrechnen.\n**D−9:** Lieferung annehmen. Rosa hilft beim Austragen.\n**D−7:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.\n**D−6:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.\n**D−5:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.\n**D−4:** Konrad Auer – abgesagt.\n**D−3:** Im Geschäft. Bestellung vorbereiten.\n**D−2:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter."
+        "inhalt": "**2. Oktober 1898:** Vormittags im Geschäft. Nachmittags übernimmt Berta.\n**4. Oktober 1898:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.\n**6. Oktober 1898:** Entwürfe für kleinen eigenen Stand weiterrechnen.\n**8. Oktober 1898:** Lieferung annehmen. Rosa hilft beim Austragen.\n**10. Oktober 1898:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.\n**11. Oktober 1898:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.\n**12. Oktober 1898:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.\n**13. Oktober 1898:** Konrad Auer – abgesagt.\n**14. Oktober 1898:** Im Geschäft. Bestellung vorbereiten.\n**15. Oktober 1898:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.\n\nDatumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.\n\nSpielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.\n\n18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert.",
+        "abschnitt": "Kalendereinträge",
+        "spielertext": "2. Oktober 1898: Vormittags im Geschäft. Nachmittags übernimmt Berta.\n4. Oktober 1898: Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.\n6. Oktober 1898: Entwürfe für kleinen eigenen Stand weiterrechnen.\n8. Oktober 1898: Lieferung annehmen. Rosa hilft beim Austragen.\n10. Oktober 1898: Nachmittags Dr. Reiter. Mit Berta abgesprochen.\n11. Oktober 1898: Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.\n12. Oktober 1898: Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.\n13. Oktober 1898: Konrad Auer – abgesagt.\n14. Oktober 1898: Im Geschäft. Bestellung vorbereiten.\n15. Oktober 1898: Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-k05",
@@ -1739,12 +1864,12 @@
         "fundort": "obj-akte",
         "erkenntnis": "er-veraenderung",
         "bedingung": "Reiter entscheidet nach überzeugender Begründung, was er berichten oder zeigen kann. Keine frei zugängliche Akte.",
-        "inhalt": "**Patientenvermerk – Johanna Leitner, D−7**\n\nZunehmende Ermüdung und nachlassender Antrieb. Vertraute Tätigkeiten werden als anstrengender empfunden. Im Gespräch aufmerksam und geordnet. Äußert selbst Sorge über die Veränderung ihres Befindens. Ursache bislang ungeklärt.\n\n**Mögliche mündliche Ergänzung:** „Sie wusste, dass sich etwas verändert hatte, und konnte es beschreiben. Sie kam nicht, weil andere sie geschickt hatten. Sie wollte selbst eine Erklärung.“",
-        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge."
+        "inhalt": "**Patientenvermerk – Johanna Leitner, 10. Oktober 1898**\n\nZunehmende Ermüdung und nachlassender Antrieb. Vertraute Tätigkeiten werden als anstrengender empfunden. Im Gespräch aufmerksam und geordnet. Äußert selbst Sorge über die Veränderung ihres Befindens. Ursache bislang ungeklärt.\n\n**Mögliche mündliche Ergänzung:** „Sie wusste, dass sich etwas verändert hatte, und konnte es beschreiben. Sie kam nicht, weil andere sie geschickt hatten. Sie wollte selbst eine Erklärung.“",
+        "notizen": "Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge. Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T11:14:20.309Z"
     },
     {
       "id": "hw-a01",
@@ -1774,13 +1899,13 @@
         "art": "echt",
         "fundort": "nsc-rabenau",
         "erkenntnis": "er-geld",
-        "bedingung": "Persönliches Gespräch, besonders abends; Diskretion glaubhaft machen.",
+        "bedingung": "Aufrichtiges, diskretes Gespräch über Emil, besonders abends. Soziale Proben unterstützen; kein Pflichtwurf.",
         "inhalt": "„Er wollte zeigen, dass er hierhergehörte. Ein junger Mann mit einem eigenen Geschäft, guten Ideen und zu wenig Geduld. Beim Spiel hat er sich ausgerechnet, ein guter Abend könne die schlechten ausgleichen. Das tut er selten.“",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "hw-a03",
@@ -1793,12 +1918,14 @@
         "fundort": "obj-schuld",
         "erkenntnis": "er-geld",
         "bedingung": "Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen gelangen.",
-        "inhalt": "Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von [Betrag].\n\nAusgleich bis [Datum].\n\n[Unterschrift Emil Leitner]",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBetrag, Datierung und genaue Rechtsform offen. Keine historische Vertragsbehauptung."
+        "inhalt": "Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von 1.000 Gulden.\n\nAusgleich bis Monatsende.\n\nE. Leitner",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBetrag 1.000 Gulden (Nico, 17.12.2026), etwa zwei Jahreseinkommen eines Handwerkers; fällig bis Monatsende. Genaue Rechtsform offen. Keine historische Vertragsbehauptung.\n\nSpielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.",
+        "abschnitt": "Schuldschein",
+        "spielertext": "Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von 1.000 Gulden.\n\nAusgleich bis Monatsende.\n\nE. Leitner"
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-a04",
@@ -1810,13 +1937,13 @@
         "art": "echt",
         "fundort": "nsc-rabenau",
         "erkenntnis": "er-angebot",
-        "bedingung": "Nach Emils Begegnung mit von Falkenried fragen; ausreichendes Vertrauen.",
-        "inhalt": "„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er hielt es für eine Gelegenheit.“",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nRabenau kann weder den genauen Versuch noch dessen Folgen erklären."
+        "bedingung": "Aufrichtiges, diskretes Gespräch; nach Emils Begegnung mit von Falkenried fragen. Soziale Proben unterstützen; kein Pflichtwurf.",
+        "inhalt": "„Er sprach viel von seiner Schwester. Wie gut sie einander verstanden und was sie beide vorhatten. Das schien die Professorin besonders zu interessieren. Später erzählte er mir, sie habe ihnen eine vergütete Teilnahme an einer Untersuchung angeboten. Er freute sich, damit seine Spielschulden begleichen zu können.“",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nRabenau kann weder den genauen Versuch noch dessen Folgen erklären.\n\nBeschluss Nico, 17.12.2026 (Issue #21): Emil berichtete Rabenau erst später vom Angebot. Falkenried kannte Johanna vorher nur aus Emils Erzählungen."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "hw-a05",
@@ -1828,13 +1955,15 @@
         "art": "echt",
         "fundort": "obj-karte",
         "erkenntnis": "er-kontakt",
-        "bedingung": "Nach Kontaktmöglichkeit fragen oder entsprechende Korrespondenz einsehen.",
-        "inhalt": "Prof. Dr. von Falkenried\n[Korrespondenzadresse in Wien]\nBesuche nach Vereinbarung.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nÖffentlicher Titel ohne Clara. Noch keine reale Adresse festlegen."
+        "bedingung": "Rabenau nach der Professorin fragen, sobald Vertrauen besteht: Er nennt die Adresse oder zeigt die Karte. Alternativ Korrespondenz einsehen; keine Pflichtsuche.",
+        "inhalt": "Prof. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\nBesuche nach Vereinbarung.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nÖffentlicher Titel ohne Clara. Adresse fiktiv (F09).\n\nSpielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.",
+        "abschnitt": "Besuchskarte",
+        "spielertext": "Prof. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\nBesuche nach Vereinbarung."
       },
-      "v": 2,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-s01",
@@ -1864,13 +1993,15 @@
         "art": "echt",
         "fundort": "obj-alt",
         "erkenntnis": "er-band",
-        "bedingung": "Grete oder Konrad um passende Überlieferungen bitten und die Abhandlung lesen.",
-        "inhalt": "Wo der Gast Aufnahme findet, bleibt er bei dem, der ihm geantwortet hat. Seine Nähe mag Trost sein, doch der Mensch wird müde und verliert die Freude an dem, was ihm einst lieb war.\n\nWer das Band von außen zerreißen will, ruft die Abwehr des Gastes hervor.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nAlte Überlieferung als Teilwissen; Annahme der Bindung ist nötig, bloßes Sehen nicht."
+        "bedingung": "Grete oder Konrad um passende Überlieferungen bitten (aufrichtiges Gespräch über Johanna genügt) und die Abhandlung lesen.",
+        "inhalt": "Wer den nächtlichen Gast bei sich aufnimmt, mag in seiner Nähe Trost finden. Doch mit den Tagen wird ihm schwer, was ihm einst leicht von der Hand ging, und fern, woran sein Herz sich freute.\n\nNicht der bloße Anblick bindet ihn an den Fremden. Erst wenn der Mensch dessen Nähe annimmt, entsteht das Band.\n\nDarum hüte sich, wer helfen will, vor unbedachtem Eifer. Wer das Band mit Gewalt oder gegen den Willen des Menschen zerreißt, weckt die Abwehr des Gastes.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nAlte Überlieferung als Teilwissen; Annahme der Bindung ist nötig, bloßes Sehen nicht.\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Eine Abweichung von der Vorlage: Statt „gegen ihren Willen“ heißt es „mit Gewalt oder gegen den Willen des Menschen“, entsprechend dem Aggressionsauslöser in SPIELLOGIK.",
+        "abschnitt": "Vom nächtlichen Gast",
+        "spielertext": "Wer den nächtlichen Gast bei sich aufnimmt, mag in seiner Nähe Trost finden. Doch mit den Tagen wird ihm schwer, was ihm einst leicht von der Hand ging, und fern, woran sein Herz sich freute.\n\nNicht der bloße Anblick bindet ihn an den Fremden. Erst wenn der Mensch dessen Nähe annimmt, entsteht das Band.\n\nDarum hüte sich, wer helfen will, vor unbedachtem Eifer. Wer das Band mit Gewalt oder gegen den Willen des Menschen zerreißt, weckt die Abwehr des Gastes."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-s03",
@@ -1883,12 +2014,14 @@
         "fundort": "obj-alt",
         "erkenntnis": "er-traene",
         "bedingung": "Den Schutzabschnitt mit der Zeichnung der Glasröhre lesen.",
-        "inhalt": "Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei. Lege zuvor eine Träne der Gnade zu Boden, ihren offenen Mund nach unten, damit der Mensch an seiner Seele unversehrt bleibe.\n\nSie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nSchutzfunktion in spielbarer Klarheit. Bei Handoutgestaltung Zeichnung noch ergänzen."
+        "inhalt": "Bevor das Band gelöst werde, lege man eine Träne der Gnade bereit: eine hohle Röhre aus Glas, mit rauer Schale und glattem Innern.\n\nSie liege im selben Gemach wie der Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Welche von beiden es sei, ist ohne Belang.\n\nSo sei der Mensch an seiner Seele bewahrt, wenn der Gast entlassen oder in ein Geflecht gebunden wird. Wer das Band ohne diesen Schutz löst, setzt die Seele einer Verwundung aus, die bleiben kann.\n\nDoch hüte man sich, der Träne mehr zuzutrauen, als ihr gegeben ist: Wird der Gast erschlagen, solange er noch gebunden ist, vermag sie den Menschen nicht zu retten.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nSchutzfunktion in spielbarer Klarheit. Bei Handoutgestaltung Zeichnung noch ergänzen.\n\nWarnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.",
+        "abschnitt": "Von der Träne der Gnade",
+        "spielertext": "Bevor das Band gelöst werde, lege man eine Träne der Gnade bereit: eine hohle Röhre aus Glas, mit rauer Schale und glattem Innern.\n\nSie liege im selben Gemach wie der Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Welche von beiden es sei, ist ohne Belang.\n\nSo sei der Mensch an seiner Seele bewahrt, wenn der Gast entlassen oder in ein Geflecht gebunden wird. Wer das Band ohne diesen Schutz löst, setzt die Seele einer Verwundung aus, die bleiben kann.\n\nDoch hüte man sich, der Träne mehr zuzutrauen, als ihr gegeben ist: Wird der Gast erschlagen, solange er noch gebunden ist, vermag sie den Menschen nicht zu retten."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-s04a",
@@ -1901,12 +2034,14 @@
         "fundort": "obj-alt",
         "erkenntnis": "er-tod",
         "bedingung": "Die Warnung in der alten Abhandlung lesen.",
-        "inhalt": "Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBeschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze muss in der endgültigen Spielerfassung ausdrücklich erkennbar sein; Formulierungsvorschläge stehen in session/HINWEISWEGE.md des Repositorys."
+        "inhalt": "Wer den Gast erschlägt, solange dessen Band zum Menschen besteht, wendet sein Schwert gegen beide.\n\nDenn alles, was der Gast genommen hat, kehrt auf einmal zurück. Der Leib vermag es nicht zu tragen; er vergeht im Licht.\n\nDarum sei es unmissverständlich vermerkt: Mit dem gebundenen Gast stirbt auch der Mensch. Selbst die bereitgelegte Träne der Gnade kann ihn davor nicht bewahren.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBeschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna gebundene Wesen getötet wird. Johanna stirbt durch den vollständigen Energierückfluss auch bei korrekt bereitgelegter Träne. Keine zusätzliche Regel für die spätere Tötung eines bereits getrennten oder gefangenen Wesens festgelegt. Die Grenze steht seit 17.12.2026 ausdrücklich im Fundtext (Issue #13).\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.",
+        "abschnitt": "Warnung",
+        "spielertext": "Wer den Gast erschlägt, solange dessen Band zum Menschen besteht, wendet sein Schwert gegen beide.\n\nDenn alles, was der Gast genommen hat, kehrt auf einmal zurück. Der Leib vermag es nicht zu tragen; er vergeht im Licht.\n\nDarum sei es unmissverständlich vermerkt: Mit dem gebundenen Gast stirbt auch der Mensch. Selbst die bereitgelegte Träne der Gnade kann ihn davor nicht bewahren."
       },
-      "v": 2,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-s04b",
@@ -1919,12 +2054,14 @@
         "fundort": "obj-alt",
         "erkenntnis": "er-heimkehr",
         "bedingung": "Den Abschnitt über das Loslassen lesen.",
-        "inhalt": "Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam. Doch lege die Träne bereit, damit das Ende des Bandes den Menschen nicht verwunde.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nKein zusätzliches Portal nötig. Loslassen muss beiderseitig sein."
+        "inhalt": "Nicht jeder Gast muss gefangen werden, und nicht jedes Band endet durch Gewalt.\n\nWill der Mensch den Gast nicht länger bei sich halten und lässt auch der Gast aus eigenem Willen von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam.\n\nKeiner kann den Willen des anderen ersetzen. Beide müssen loslassen.\n\nDoch lege man zuvor die Träne bereit, wie es beschrieben steht, damit die Seele des Menschen beim Scheiden unversehrt bleibe.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nKein zusätzliches Portal nötig. Loslassen muss beiderseitig sein.\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.",
+        "abschnitt": "Vom freiwilligen Scheiden",
+        "spielertext": "Nicht jeder Gast muss gefangen werden, und nicht jedes Band endet durch Gewalt.\n\nWill der Mensch den Gast nicht länger bei sich halten und lässt auch der Gast aus eigenem Willen von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam.\n\nKeiner kann den Willen des anderen ersetzen. Beide müssen loslassen.\n\nDoch lege man zuvor die Träne bereit, wie es beschrieben steht, damit die Seele des Menschen beim Scheiden unversehrt bleibe."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-s05",
@@ -1937,12 +2074,14 @@
         "fundort": "obj-nacht-kirche",
         "erkenntnis": "er-fang",
         "bedingung": "Im Bestand auf das Original und die zugehörige Ritualüberlieferung stoßen; Zugang plausibel begründen.",
-        "inhalt": "**Ausführung der alten Anleitung**\n\nZwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten.\n\n**Begleittext – Entwurf**\n\nWo zwei einander nahestehen, mögen sie dem wandernden Gast gemeinsam eine andere Bleibe bereiten. So bewahrt der Anhänger ihren Schlaf. Was in ihm Aufnahme findet, bleibt an ihn gebunden.\n\n**Wortlaut**\n\n**Erste Stimme**\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\n**Zweite Stimme**\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\n**Erste Stimme**\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\n**Zweite Stimme**\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\n**Gemeinsam**\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nOriginal = mobiles lokales Gefängnis. Fundbehälter und genaue Gestaltung offen. Wichtige Regeln stehen beim Gegenstand; Schutzwarnung zusätzlich S03.\n\nDie bekannte Ausführung ist jetzt auch im Spielertext ausdrücklich erklärt und steht nicht nur im SL-Regelfeld des Gegenstands. Noch kein zusätzlicher Fundort oder Ersatz für verlorenes Quellenwissen."
+        "inhalt": "Vom Nachtgeflecht\n\nZwei Menschen, die einander bereits verbunden sind, mögen dem Gast gemeinsam eine andere Bleibe bereiten. Sie sprechen die erste und die zweite Stimme im Wechsel; den Schluss sprechen sie zusammen.\n\nDas Nachtgeflecht nimmt den Gast auf und hält ihn am Anhänger fest. Auch wer es fortträgt, trägt den Gast mit sich.\n\nBevor sie das Band lösen, liege die Träne der Gnade im selben Gemach wie der gebundene Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Ohne diesen Schutz bleibt beim Einschließen eine Verwundung seiner Seele zurück.\n\nWer aber den noch gebundenen Gast erschlägt, tötet auch den Menschen. Davor schützt keine Träne.\n\nDie beiden Stimmen\n\nErste Stimme\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\nZweite Stimme\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\nErste Stimme\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\nZweite Stimme\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\nGemeinsam\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nOriginal = mobiles lokales Gefängnis. Fundbehälter und genaue Gestaltung offen. Wichtige Regeln stehen beim Gegenstand; Schutzwarnung zusätzlich S03.\n\nDie bekannte Ausführung ist jetzt auch im Spielertext ausdrücklich erklärt und steht nicht nur im SL-Regelfeld des Gegenstands. Noch kein zusätzlicher Fundort oder Ersatz für verlorenes Quellenwissen.\n\nWarnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.\n\nSpielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Ritualwortlaut zeichengleich mit der bisherigen Fassung (maschinell verglichen).",
+        "abschnitt": "Vom Nachtgeflecht",
+        "spielertext": "Vom Nachtgeflecht\n\nZwei Menschen, die einander bereits verbunden sind, mögen dem Gast gemeinsam eine andere Bleibe bereiten. Sie sprechen die erste und die zweite Stimme im Wechsel; den Schluss sprechen sie zusammen.\n\nDas Nachtgeflecht nimmt den Gast auf und hält ihn am Anhänger fest. Auch wer es fortträgt, trägt den Gast mit sich.\n\nBevor sie das Band lösen, liege die Träne der Gnade im selben Gemach wie der gebundene Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Ohne diesen Schutz bleibt beim Einschließen eine Verwundung seiner Seele zurück.\n\nWer aber den noch gebundenen Gast erschlägt, tötet auch den Menschen. Davor schützt keine Träne.\n\nDie beiden Stimmen\n\nErste Stimme\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\nZweite Stimme\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\nErste Stimme\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\nZweite Stimme\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\nGemeinsam\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen."
       },
-      "v": 2,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-s06",
@@ -1955,12 +2094,14 @@
         "fundort": "obj-schrift",
         "erkenntnis": "er-expertin",
         "bedingung": "Die modernere Schrift zwischen den alten Beständen lesen.",
-        "inhalt": "**Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen**\nProf. Dr. von Falkenried\n[Korrespondenzadresse]\n\nDie als „Tränen der Gnade“ bezeichneten Gegenstände sind röhrenförmige natürliche Glasbildungen. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre überlieferte Verwendung verdient eine gesonderte Prüfung.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nFachliche Ansprechperson; kein Schuldeingeständnis. Zeichnung kann Heller gezeigt werden."
+        "inhalt": "Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen\nProf. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\n\nUnter dem Namen »Tränen der Gnade« werden röhrenförmige natürliche Glasbildungen beschrieben. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre äußere Beschaffenheit und die überlieferte Verwendung verdienen eine gesonderte Untersuchung.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nFachliche Ansprechperson; kein Schuldeingeständnis. Zeichnung kann Heller gezeigt werden.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Spielerfelder neu am vorhandenen Gegenstand obj-schrift.",
+        "spielertext": "Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen\nProf. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\n\nUnter dem Namen »Tränen der Gnade« werden röhrenförmige natürliche Glasbildungen beschrieben. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre äußere Beschaffenheit und die überlieferte Verwendung verdienen eine gesonderte Untersuchung.",
+        "abschnitt": "Naturkundliche Bemerkungen"
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-s07",
@@ -1973,12 +2114,12 @@
         "fundort": "nsc-konrad",
         "erkenntnis": "er-heller",
         "bedingung": "Nach Bestimmung oder Beschaffung des abgebildeten Fundstücks fragen.",
-        "inhalt": "„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in [Straße].“",
+        "inhalt": "„Ernst Heller hat uns bei der Ordnung einer Naturaliensammlung aus einem Nachlass geholfen. Wenn jemand sagen kann, was diese Zeichnung zeigt, dann wohl er. Seine Handlung ist in der Burggasse 38, nicht weit vom Hofmuseum.“",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T00:44:00.462Z"
     },
     {
       "id": "hw-s08",
@@ -2009,12 +2150,12 @@
         "fundort": "nsc-grete",
         "erkenntnis": "er-land",
         "bedingung": "Erst nach der Abfahrt, sobald die SL den Zeitstrahl auf mittags stellt. Dann Beobachtung zur Weitergabe anbieten; erst nach tatsächlicher Mitteilung als erzählt markieren.",
-        "inhalt": "**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach [Ortschaft] bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach [Ortschaft] gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin",
-        "notizen": "Festgelegt: neue Beobachtung ab der von der SL eingestellten Mittagsphase. Gretes Nachricht ist ein zweiter Übermittlungsweg desselben Hinweises, kein unabhängiger zusätzlicher Beleg.\n\nIst die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezogen und hat nach Johanna gefragt, lässt Grete die Nachricht durch einen Boten zur Familie Leitner bringen. Die Eltern leiten sie an einen bekannten oder vereinbarten Aufenthaltsort weiter; andernfalls bleibt sie zunächst dort. Kennt niemand den Aufenthaltsort der Gruppe, wählt die SL eine plausible spätere Begegnung oder Zustellung. Kein sofortiger allwissender Bote.\n\nDer App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. Die Appfunktion ist noch nicht umgesetzt."
+        "inhalt": "**Gretes Beobachtung**\n\n„Die junge Frau war noch einmal hier in der Nähe. Ich hörte, wie sie den Kutscher fragte, ob er sie nach Lindenhain außerhalb der Stadt bringen könne. Dann ist sie eingestiegen.“\n\n**Nachricht, falls die Gruppe bereits weitergezogen ist**\n\nAn die Familie Leitner: Die junge Frau, nach der gefragt wurde, ist um die Mittagszeit mit einer Kutsche nach Lindenhain außerhalb der Stadt gefahren. Ich kann nicht sicher sagen, ob es Johanna war. Bitte richtet es auch denjenigen aus, die bei uns nach ihr gesucht haben.\n\nGrete Hofer, St. Severin",
+        "notizen": "Festgelegt: neue Beobachtung ab der von der SL eingestellten Mittagsphase. Gretes Nachricht ist ein zweiter Übermittlungsweg desselben Hinweises, kein unabhängiger zusätzlicher Beleg.\n\nIst die Gruppe vor Ort, spricht Grete sie direkt an. Ist sie bereits weitergezogen und hat nach Johanna gefragt, lässt Grete die Nachricht durch einen Boten zur Familie Leitner bringen. Die Eltern leiten sie an einen bekannten oder vereinbarten Aufenthaltsort weiter; andernfalls bleibt sie zunächst dort. Kennt niemand den Aufenthaltsort der Gruppe, wählt die SL eine plausible spätere Begegnung oder Zustellung. Kein sofortiger allwissender Bote.\n\nDer App-Hinweis soll der SL ab Mittag aufpoppen, unabhängig vom aktuellen Schauplatz. Er ist keine automatische Zustellung an Figuren und kein automatisches Wissen der Professorin. In der App als Ereignis [[Gretes Nachricht]] umgesetzt.\n\nBeschluss Nico, 17.12.2026 (Issue #21): Zustellung abgesichert: Die Familie hat bereits in der Pfarre gefragt; Grete meldet an die Eltern. Kehrt die Gruppe nicht zurück, erreicht sie am Abend ein Bote der Eltern über tatsächlich besuchte Orte. Ersetzt die frühere Lücke ohne vorherigen Grete-Kontakt.\n\nBeschluss Nico, 17.12.2026 (Issue #24): Gretes Zielangabe lautet „nach Lindenhain außerhalb der Stadt“. Lindenhain ist Orts- und Richtungsangabe, kein Dorf als zusätzlicher Schauplatz. Die Gruppe führt sie mit dem Wissen der Eltern über das Familienhaus zusammen (G01). Keine Dorfbewohner, kein Gasthaus und keine Fußspur als neue Quelle."
       },
-      "v": 4,
+      "v": 7,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "hw-h01",
@@ -2044,13 +2185,35 @@
         "art": "echt",
         "fundort": "obj-traene",
         "erkenntnis": "er-material",
-        "bedingung": "Passendes Stück ansehen und erwerben oder auf andere plausible Weise bekommen.",
-        "inhalt": "**Sammlungsschild – Entwurf**\n\nKonjunktionsfulgurit\nRöhrenförmige natürliche Glasbildung\n[Inventarnummer] · [Preis]",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nGegenstand ist beschaffbar. Das Etikett selbst erklärt keine Magie; die Verwendung stammt aus anderen Quellen. Lieferkette muss nicht ermittelt werden."
+        "bedingung": "Passendes Stück ansehen und kaufen. Bei glaubwürdigem Anliegen auch als Leihgabe gegen Pfand (Höhe nach SL).",
+        "inhalt": "**Sammlungsschild – Entwurf**\n\nKonjunktionsfulgurit\nRöhrenförmige natürliche Glasbildung\nNr. 1147 · 4 fl. 50 kr.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nGegenstand ist beschaffbar. Das Etikett selbst erklärt keine Magie; die Verwendung stammt aus anderen Quellen. Lieferkette muss nicht ermittelt werden.\n\nBeschluss Nico, 17.12.2026 (Issue #21): Kauf zum Etikettpreis oder Leihgabe gegen Pfand. Herkunftsnotiz H03 bleibt unabhängig vom Kauf zugänglich.\n\nSpielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.",
+        "abschnitt": "Sammlungsschild",
+        "spielertext": "Konjunktionsfulgurit\nRöhrenförmige natürliche Glasbildung\nNr. 1147 · 4 fl. 50 kr."
       },
-      "v": 2,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-18T01:15:01.006Z"
+    },
+    {
+      "id": "hw-h03",
+      "type": "hinweis",
+      "title": "H03 · Herkunftsnotiz zur Träne",
+      "parent": null,
+      "order": 168,
+      "f": {
+        "art": "echt",
+        "fundort": "obj-herkunft",
+        "erkenntnis": "er-heimkehr",
+        "bedingung": "Die Glasröhre bei Heller betrachten oder mit ihm besprechen. Heller zeigt die beiliegende Notiz bereitwillig; Kauf der Röhre nicht nötig.",
+        "inhalt": "Man hielt den Anhänger für unerlässlich. Doch der Mensch wollte den Gast nicht länger bei sich halten, und auch der Gast ließ aus eigenem Willen von ihm ab.\n\nSo kehrte er heim, ohne dass man ihn einschloss. Die Träne war zuvor bereitgelegt worden, damit dem Menschen beim Scheiden kein Schaden an der Seele geschehe.\n\nNicht das Geflecht hatte die Heimkehr bewirkt. Es war das beiderseitige Loslassen.",
+        "abschnitt": "Notiz",
+        "spielertext": "Man hielt den Anhänger für unerlässlich. Doch der Mensch wollte den Gast nicht länger bei sich halten, und auch der Gast ließ aus eigenem Willen von ihm ab.\n\nSo kehrte er heim, ohne dass man ihn einschloss. Die Träne war zuvor bereitgelegt worden, damit dem Menschen beim Scheiden kein Schaden an der Seele geschehe.\n\nNicht das Geflecht hatte die Heimkehr bewirkt. Es war das beiderseitige Loslassen.",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #17). Freigegebene Textgrundlage, redaktionell geglättet (\"auch dieser\" → \"auch der Gast\"). Beiderseitige Freiwilligkeit und Schutzvorbereitung bleiben eindeutig; die Träne erzwingt keine Heimkehr. Grundsatz gilt weiter: Wird das noch gebundene Wesen getötet, stirbt Johanna auch mit Träne. Heller trägt die Notiz nicht als Expertenwissen vor. S04b bleibt der Kirchenzugang. Ersetzt den Bibliotheksvorschlag hw-f04b (nie angelegt).\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. H03 war als Textgrundlage freigegeben (Issue #17); die Neufassung lässt „gläsern“ beim Anhänger weg und betont das beiderseitige Loslassen. Aussage unverändert."
+      },
+      "v": 1,
+      "created": "2026-12-17T02:16:57.884Z",
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-f01",
@@ -2073,38 +2236,40 @@
     {
       "id": "hw-f02",
       "type": "hinweis",
-      "title": "F02 · Ihr Preis ist Johannas Aufenthaltsort",
+      "title": "F02 · Sie fragt nach Johannas Aufenthaltsort",
       "parent": null,
       "order": 128,
       "f": {
         "art": "echt",
         "fundort": "nsc-prof",
         "erkenntnis": "er-gegenleistung",
-        "bedingung": "Um konkrete Hilfe oder ein Fangverfahren bitten.",
-        "inhalt": "„Bevor ich Ihnen etwas mitgebe, muss ich wissen, wo Sie es einsetzen wollen. Ist sie allein? Können Sie ungestört mit ihr sprechen? Sie verlangen von mir, Verantwortung für ein Verfahren zu übernehmen, dessen Umstände Sie mir verschweigen.“",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nWahre Absicht nur SL: Kontrolle, Zugang und Beobachtung. Ort ist ihre Bedingung, keine Ritualregel. Das allein beweist den Transfer noch nicht."
+        "bedingung": "Um konkrete Hilfe bitten oder ihr Hilfsangebot besprechen. Die Frage nach dem Ort ist keine Bedingung für die Herausgabe (F03).",
+        "inhalt": "„Wo ist Johanna jetzt? Ist sie allein? Können Sie ungestört mit ihr sprechen? Je mehr ich über ihre Lage weiß, desto besser kann ich Ihnen beistehen.“",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBeschluss Nico, 17.12.2026 (Issue #23): Sie fragt nach Johannas Aufenthaltsort, macht die Herausgabe von Verfahren, Anwendungsunterlagen und Anhänger aber nicht von dessen Mitteilung abhängig. Ersetzt die frühere Bedingung „Ihr Preis ist Johannas Aufenthaltsort“. Den Ort kennt sie nur, wenn die Gruppe ihn mitteilt; nur dann kann sie Hilfe und Obhut am Ort anbieten.\n\nWahre Absicht nur SL: Kontrolle, Zugang und Beobachtung. Die Frage ist keine Ritualregel und beweist den Transfer nicht."
       },
       "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T16:30:00.000Z"
     },
     {
       "id": "hw-f03",
       "type": "hinweis",
-      "title": "F03 · Konkrete Anleitung nach Offenlegung des Ortes",
+      "title": "F03 · Anwendungsunterlagen bei angenommener Hilfe",
       "parent": null,
       "order": 129,
       "f": {
         "art": "echt",
         "fundort": "obj-nacht-prof",
         "erkenntnis": "er-fang",
-        "bedingung": "Johannas tatsächlichen Aufenthaltsort mitteilen; danach Gespräch mit der Professorin und Aushändigung ihres Exemplars. Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.",
-        "inhalt": "„Zwei Menschen, zwischen denen bereits eine Beziehung besteht, müssen den Text gemeinsam sprechen. Legen Sie die Glasröhre vorher im selben Raum auf den Boden, eine Öffnung nach unten. Ohne diese Absicherung riskieren Sie eine Verletzung, die den Körper überdauert. Und töten Sie das Wesen nicht, solange es gebunden ist.“\n\n**Erste Stimme**\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\n**Zweite Stimme**\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\n**Erste Stimme**\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\n**Zweite Stimme**\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\n**Gemeinsam**\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nProfessorin offenbart nicht freiwillig, dass ihr Exemplar in ihre Infrastruktur überträgt. Ihre Warnungen sind sachlich brauchbar.\n\nKombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein durch Diebstahl erworbener Anhänger allein ist keine automatisch mitgelieferte Anleitung."
+        "bedingung": "Im Gespräch ihre Hilfe annehmen: Sie gibt Anhänger, Anwendungsunterlagen und mündliche Unterweisung mit. Die Mitteilung von Johannas Aufenthaltsort ist keine Voraussetzung (Beschluss Nico, 17.12.2026 (Issue #23)). Der bloße Fund des Anhängers offenbart ihre mündlichen Warnungen nicht.",
+        "inhalt": "Zur Anwendung\n\nDas Verfahren soll Johanna helfen. Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel. Den Schluss sprechen Sie gemeinsam.\n\nLegen Sie zuvor die Glasröhre im selben Raum wie Johanna auf den Boden, eine der beiden Öffnungen nach unten. Welche Öffnung Sie wählen, ist gleichgültig. Ohne diese Vorbereitung riskieren Sie einen bleibenden Schaden an ihrer Seele.\n\nTöten Sie das Wesen keinesfalls, solange es noch an Johanna gebunden ist. Dann stirbt sie mit ihm, auch wenn die Röhre richtig bereitliegt.\n\nDas passende Stück erhalten Sie bei Ernst Heller in der Burggasse 38. Fragen Sie nach einem Konjunktionsfulgurit: einer natürlichen Glasröhre, außen rau und innen glasig.\n\nDie beiden Stimmen\n\nErste Stimme\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\nZweite Stimme\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\nErste Stimme\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\nZweite Stimme\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\nGemeinsam\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nProfessorin offenbart nicht freiwillig, dass ihr Exemplar in ihre Infrastruktur überträgt. Ihre Warnungen sind sachlich brauchbar.\n\nKombinierte Quelle: das ausgegebene Artefakt samt mündlicher Unterweisung. Ein durch Diebstahl erworbener Anhänger allein ist keine automatisch mitgelieferte Anleitung.\n\nMündliche Warnung am 17.12.2026 auf die vorbereitete Fassung aus session/HINWEISWEGE.md gebracht (Issue #13). Sachliche Unterweisung, kein Eingeständnis von Schuld oder Transfer.\n\nBeschluss Nico, 17.12.2026 (Issue #23): Herausgabe bei Annahme der Hilfe, unabhängig von der Ortsmitteilung. Keine neue Ritualvoraussetzung. Die Warnungen bleiben unverändert.\n\nBeschluss Nico, 17.12.2026 (Issue #24): Zur mündlichen Unterweisung gehört der Verweis auf Hellers Naturalienhandlung mit kurzer Beschreibung des Stücks (natürliche Glasröhre, außen rau, innen glasig). Kauf oder Leihe gegen Pfand und die Herkunftsnotiz H03 bei Heller bleiben unverändert.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Der Heller-Verweis (Beschluss #24) steht jetzt auch schriftlich in den Unterlagen; Adresse Burggasse 38 aus S07. Ritualwortlaut identisch mit S05.",
+        "abschnitt": "Anwendungsunterlagen",
+        "spielertext": "Zur Anwendung\n\nDas Verfahren soll Johanna helfen. Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel. Den Schluss sprechen Sie gemeinsam.\n\nLegen Sie zuvor die Glasröhre im selben Raum wie Johanna auf den Boden, eine der beiden Öffnungen nach unten. Welche Öffnung Sie wählen, ist gleichgültig. Ohne diese Vorbereitung riskieren Sie einen bleibenden Schaden an ihrer Seele.\n\nTöten Sie das Wesen keinesfalls, solange es noch an Johanna gebunden ist. Dann stirbt sie mit ihm, auch wenn die Röhre richtig bereitliegt.\n\nDas passende Stück erhalten Sie bei Ernst Heller in der Burggasse 38. Fragen Sie nach einem Konjunktionsfulgurit: einer natürlichen Glasröhre, außen rau und innen glasig.\n\nDie beiden Stimmen\n\nErste Stimme\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\nZweite Stimme\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\nErste Stimme\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\nZweite Stimme\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\nGemeinsam\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen."
       },
-      "v": 2,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-f04",
@@ -2117,12 +2282,14 @@
         "fundort": "obj-nacht-bib",
         "erkenntnis": "er-fang",
         "bedingung": "Zugang zur Bibliothek und zur alten Überlieferung erhalten oder selbst erkunden.",
-        "inhalt": "**Alte Anleitung zum Original**\n\nZwei miteinander verbundene Menschen geben dem Gast gemeinsam Aufnahme im Anhänger. Der Gast bleibt bei diesem Geflecht, auch wenn man es fortträgt. Die Träne sei zuvor bereitgelegt, damit die bisher gebundene Seele unversehrt bleibt.\n\n**Erste Stimme**\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\n**Zweite Stimme**\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\n**Erste Stimme**\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\n**Zweite Stimme**\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\n**Gemeinsam**\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nUnabhängiger Weg ohne Standortpreis an Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln."
+        "inhalt": "Vom älteren Geflecht\n\nZwei Menschen, die einander bereits verbunden sind, geben dem Gast mit den beiden Stimmen Aufnahme im Anhänger. Sie wechseln einander ab und sprechen den Schluss gemeinsam.\n\nWas darin Aufnahme findet, bleibt am Anhänger gebunden, auch wenn man ihn fortträgt.\n\nZuvor liege die Träne der Gnade im selben Gemach wie der gebundene Mensch: auf dem Boden, eine der beiden Öffnungen nach unten. Ohne sie bleibt beim Einschließen ein Schaden an seiner Seele zurück.\n\nWer den Gast erschlägt, solange das alte Band besteht, tötet auch den Menschen. Die Träne kann ihn davor nicht bewahren.\n\nDie beiden Stimmen\n\nErste Stimme\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\nZweite Stimme\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\nErste Stimme\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\nZweite Stimme\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\nGemeinsam\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nUnabhängiger Weg ohne Gespräch mit Falkenried. Nicht mit ihrem modifizierten Exemplar verwechseln.\n\nWarnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Ritualwortlaut zeichengleich mit der bisherigen Fassung (maschinell verglichen).",
+        "spielertext": "Vom älteren Geflecht\n\nZwei Menschen, die einander bereits verbunden sind, geben dem Gast mit den beiden Stimmen Aufnahme im Anhänger. Sie wechseln einander ab und sprechen den Schluss gemeinsam.\n\nWas darin Aufnahme findet, bleibt am Anhänger gebunden, auch wenn man ihn fortträgt.\n\nZuvor liege die Träne der Gnade im selben Gemach wie der gebundene Mensch: auf dem Boden, eine der beiden Öffnungen nach unten. Ohne sie bleibt beim Einschließen ein Schaden an seiner Seele zurück.\n\nWer den Gast erschlägt, solange das alte Band besteht, tötet auch den Menschen. Die Träne kann ihn davor nicht bewahren.\n\nDie beiden Stimmen\n\nErste Stimme\n\nWas zwischen uns gewachsen ist,\nsoll diesen Kreis bewahren.\n\nZweite Stimme\n\nWas wir einander anvertrauten,\nsoll seine Grenzen halten.\n\nErste Stimme\n\nDu, der du durch die Nächte gehst\nund eine Antwort suchst:\n\nZweite Stimme\n\nVernimm uns hier und kehre ein.\nHier soll dein Wandern enden.\n\nGemeinsam\n\nEin Lager zwischen Nacht und Traum\nsei dir gegeben.\nHier sei dir Ruhe.\nHier sei dir Raum.\nWas jenseits dieses Kreises liegt,\nsei dir verschlossen.",
+        "abschnitt": "Vom älteren Geflecht"
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-f05",
@@ -2135,12 +2302,14 @@
         "fundort": "obj-transfer",
         "erkenntnis": "er-transfer",
         "bedingung": "An Unterlagen im Forschungsanbau gelangen und sie lesen.",
-        "inhalt": "Das alte Exemplar hält den aufgenommenen Gast örtlich am Anhänger fest. Die verbundene Fassung dient dagegen dem Übergang in die vorbereitete Aufnahme. Der mitgeführte Anhänger ist Zugang, nicht dauernder Verwahrungsort.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nNicht freiwillig ausgehändigtes Geständnis. Sprache und genauer Träger des Dokuments sind Entwurf."
+        "inhalt": "Vergleich der beiden Fassungen\n\nDas ältere Exemplar hält den aufgenommenen Gast am Anhänger fest. Wird das Stück fortgetragen, bleibt der Gast daran gebunden.\n\nBei der verbundenen Fassung ist der Anhänger dagegen nur der Zugang. Die Aufnahme erfolgt in der vorbereiteten Forschungsanlage; am mitgeführten Stück verbleibt der Gast nicht.",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nNicht freiwillig ausgehändigtes Geständnis. Sprache und genauer Träger des Dokuments sind Entwurf.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Spielerfelder neu am vorhandenen Gegenstand obj-transfer; keine Freigabe, kein neuer Fundort.",
+        "spielertext": "Vergleich der beiden Fassungen\n\nDas ältere Exemplar hält den aufgenommenen Gast am Anhänger fest. Wird das Stück fortgetragen, bleibt der Gast daran gebunden.\n\nBei der verbundenen Fassung ist der Anhänger dagegen nur der Zugang. Die Aufnahme erfolgt in der vorbereiteten Forschungsanlage; am mitgeführten Stück verbleibt der Gast nicht.",
+        "abschnitt": "Vergleich der beiden Fassungen"
       },
       "v": 1,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-f06",
@@ -2153,12 +2322,14 @@
         "fundort": "obj-versuch",
         "erkenntnis": "er-angebot",
         "bedingung": "Die einschlägigen privaten Forschungsaufzeichnungen entdecken.",
-        "inhalt": "**Ausformulierter Teil – Vorschlag**\n\nLeitner, Emil und Johanna. Auffallend enge und beständige Geschwisterbeziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen.\n\n**SL-Auswertung der privaten Unterlagen – inhaltlich entschieden, noch kein fertiger Handout-Wortlaut**\n\n- Johanna nahm die Zuwendung freiwillig an, ohne ihre Folgen zu kennen.\n- Falkenried bemerkte die fortbestehende Bindung.\n- Sie verschwieg diesen Befund gegenüber den Geschwistern.\n- Sie stellte die Folgen als Erschöpfung dar.\n- Sie entließ die Geschwister zur Beobachtung und wollte weitere Untersuchungen vornehmen.\n\n**Weiterhin offen:** Versuchsdatum, genaue Anordnung und technische Einzelheiten.\n\nDie private Aktenquelle muss tatsächlich entdeckt werden; kein freiwilliges Geständnis im Gespräch.",
-        "notizen": "Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert."
+        "inhalt": "Leitner, Emil und Johanna\n\nGeschwister. Auffallend enge und beständige Beziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen. Der Bruder nahm das Angebot gegen Vergütung für beide an.\n\nJohanna hat die Zuwendung aus freien Stücken angenommen. Über mögliche Folgen nicht unterrichtet.\n\nNach Abschluss des Versuchs besteht die Bindung fort. Den Geschwistern gegenüber nicht erwähnt. Die Mattigkeit der Schwester als Erschöpfung bezeichnet.\n\nBeide entlassen. Weiter beobachten. Weitere Untersuchungen vorgesehen.",
+        "notizen": "Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert.\n\n17.12.2026, Claude (Issue #14): Handoutentwurf zur Durchsicht in session/entwuerfe/F17-versuchsakte.md. Noch nicht als spielertext übernommen.\n\nSchlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.\n\nSL-Auswertung (bis 18.12.2026 im Inhaltsfeld): Johanna nahm die Zuwendung freiwillig an, ohne ihre Folgen zu kennen. Falkenried bemerkte die fortbestehende Bindung, verschwieg sie, stellte die Folgen als Erschöpfung dar und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchungen. Weiterhin offen: Versuchsdatum, genaue Anordnung, technische Einzelheiten. Nur als privater Fund; kein Geständnis im Gespräch. Die geschwärzte Abschrift F10 bleibt unverändert. Ersetzt den Entwurf session/entwuerfe/F17-versuchsakte.md als Spielertext.",
+        "spielertext": "Leitner, Emil und Johanna\n\nGeschwister. Auffallend enge und beständige Beziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen. Der Bruder nahm das Angebot gegen Vergütung für beide an.\n\nJohanna hat die Zuwendung aus freien Stücken angenommen. Über mögliche Folgen nicht unterrichtet.\n\nNach Abschluss des Versuchs besteht die Bindung fort. Den Geschwistern gegenüber nicht erwähnt. Die Mattigkeit der Schwester als Erschöpfung bezeichnet.\n\nBeide entlassen. Weiter beobachten. Weitere Untersuchungen vorgesehen.",
+        "abschnitt": "Aufzeichnung"
       },
-      "v": 4,
+      "v": 5,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-f07",
@@ -2171,12 +2342,14 @@
         "fundort": "obj-brief-clara",
         "erkenntnis": "er-identitaet",
         "bedingung": "Brief samt zugehörigem Umschlag in privaten Papieren finden.",
-        "inhalt": "**Umschlag**\nAn Prof. Dr. von Falkenried\n[Adresse]\n\n**Briefentwurf**\nLiebe Clara,\n\nder junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine zusätzliche Einnahme. Von seiner Schwester erzählt er mit großer Zuneigung. Ich verstehe, weshalb dich die beiden interessieren. Termine besprich bitte unmittelbar mit ihm.\n\nTheodor",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nIdentifikation über zusammengehörigen Umschlag und Brief. Persönliche Vertrautheit des Absenders bleibt Entwurf."
+        "inhalt": "**Umschlag**\nAn Prof. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\n\n**Briefentwurf**\nLiebe Clara,\n\nder junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine zusätzliche Einnahme. Von seiner Schwester erzählt er mit großer Zuneigung. Ich verstehe, weshalb dich die beiden interessieren. Termine besprich bitte unmittelbar mit ihm.\n\nTheodor",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nIdentifikation über zusammengehörigen Umschlag und Brief. Persönliche Vertrautheit des Absenders bleibt Entwurf.\n\nSpielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.",
+        "abschnitt": "Umschlag und Brief",
+        "spielertext": "Umschlag\nAn Prof. Dr. von Falkenried\nWien XIII., Gloriettegasse 21\n\nBrief\nLiebe Clara,\n\nder junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine zusätzliche Einnahme. Von seiner Schwester erzählt er mit großer Zuneigung. Ich verstehe, weshalb dich die beiden interessieren. Termine besprich bitte unmittelbar mit ihm.\n\nTheodor"
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-f08",
@@ -2206,31 +2379,53 @@
         "art": "echt",
         "fundort": "obj-bibkarte",
         "erkenntnis": "er-bibliothek",
-        "bedingung": "Die Karte finden; eine Wahrnehmungsprobe kann nach Ermessen der SL Kontext liefern.",
-        "inhalt": "Noch kein endgültiger Wortlaut: Die Karte weist auf die Bibliothek und den Bestand mit dem alten Nachtgeflecht und seiner Anleitung.",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nBewusst als offener Textentwurf übernommen. Fundposition und Gestaltung gemeinsam festlegen; keine neue fertige Rätselmechanik erfinden."
+        "bedingung": "Die Karte zwischen Falkenrieds Forschungsunterlagen finden; eine Wahrnehmungsprobe kann nach Ermessen der SL Kontext liefern.",
+        "inhalt": "**Bestandskarte**\n\nNachtgeflecht, älteres Original\nmit zugehöriger Anleitung\nStandort: Bibliothek",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Normale Bestands-/Karteikarte bei den Forschungsunterlagen (Fundort jetzt raum-falkenried-labor statt Empfang). Führt nur zum Bestand, nicht automatisch zum Ritualwissen.\n\n18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert.",
+        "abschnitt": "Karte",
+        "spielertext": "Bestandskarte\n\nNachtgeflecht, älteres Original\nmit zugehöriger Anleitung\nStandort: Bibliothek"
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-18T01:15:01.006Z"
+    },
+    {
+      "id": "hw-f10",
+      "type": "hinweis",
+      "title": "F10 · Die geschwärzte Abschrift",
+      "parent": null,
+      "order": 170,
+      "f": {
+        "art": "echt",
+        "fundort": "obj-abschrift",
+        "erkenntnis": "er-angebot",
+        "bedingung": "Die Professorin gezielt nach ihrer Beziehung zu den Geschwistern oder nach der Untersuchung fragen. Sie zeigt die Abschrift und lässt sie mitnehmen.",
+        "inhalt": "**Untersuchungsbericht – Emil und Johanna Leitner**\n**Leitung: Prof. Dr. Clara von Falkenried**\n\n*Abschrift*\n\nBeide Geschwister erschienen zum vereinbarten Termin. Die Vergütung wurde mit Herrn Leitner besprochen.\n\nGegenstand der Untersuchung: ███████████████████\n\nBeobachtungen während der Durchführung: ███████████████████ ███████████████████\n███████████████████\n\nIm anschließenden Gespräch mit den Geschwistern wurde ███████████████████ ███████████████████.\n\nBeide verließen das Haus nach Abschluss der Untersuchung. Weitere Aufzeichnungen: ███████████████████",
+        "abschnitt": "Bericht",
+        "spielertext": "Untersuchungsbericht – Emil und Johanna Leitner\nLeitung: Prof. Dr. Clara von Falkenried\n\n*Abschrift*\n\nBeide Geschwister erschienen zum vereinbarten Termin. Die Vergütung wurde mit Herrn Leitner besprochen.\n\nGegenstand der Untersuchung: ███████████████████\n\nBeobachtungen während der Durchführung: ███████████████████ ███████████████████\n███████████████████\n\nIm anschließenden Gespräch mit den Geschwistern wurde ███████████████████ ███████████████████.\n\nBeide verließen das Haus nach Abschluss der Untersuchung. Weitere Aufzeichnungen: ███████████████████",
+        "notizen": "Beschluss Nico, 17.12.2026 (Issue #21): Fiktionaler Handouttext nach Nicos Vorschlag, ohne neue Versuchstatsachen. Keine Daten, keine Technik. Die belastenden Originalnotizen (F06) erfordern eigenes Vorgehen der Gruppe.\n\n18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert."
+      },
+      "v": 1,
+      "created": "2026-12-17T13:33:33.570Z",
+      "updated": "2026-12-18T01:15:01.006Z"
     },
     {
       "id": "hw-g01",
       "type": "hinweis",
-      "title": "G01 · Marianne kennt das Haus im genannten Dorf",
+      "title": "G01 · Marianne verbindet Lindenhain mit dem Familienhaus",
       "parent": null,
       "order": 136,
       "f": {
         "art": "echt",
         "fundort": "nsc-marianne",
         "erkenntnis": "er-haus",
-        "bedingung": "Den von Grete gehörten Dorfnamen nennen oder direkt sinnvoll nach Familienbesitz fragen.",
+        "bedingung": "Gretes Zielangabe „Lindenhain“ nennen oder direkt sinnvoll nach Familienbesitz fragen.",
         "inhalt": "„Dort steht das Haus meiner Eltern. Es gehört inzwischen uns. Hanna kennt es seit ihrer Kindheit. Wenn sie einen Ort gesucht hat, an dem sie sich verbergen und trotzdem zu Hause fühlen kann …“",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nKein früher routinemäßiger Hinweis. Ehrliche Antwort auf direkte Fragen bleibt möglich."
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nKein früher routinemäßiger Hinweis. Ehrliche Antwort auf direkte Fragen bleibt möglich.\n\nGeneralprobe 17.12.2026: Eine frühe Fahrt nach dieser Auskunft ist zulässig. Umgang mit leerem Haus und späterer Ankunft siehe ort-land und session/FINALE.md.\n\nBeschluss Nico, 17.12.2026 (Issue #24): G01 verbindet Gretes Zielangabe mit dem abgelegenen Familienhaus. Direkte sinnvolle Fragen nach Familienbesitz bleiben erlaubt. Gruppen ohne Kontakt zu den Eltern erreicht die Zielangabe über den vorhandenen Boten der Eltern (ereignis-grete-mittag); eine weitere Quelle gibt es nicht."
       },
       "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "hw-g02",
@@ -2243,12 +2438,12 @@
         "fundort": "nsc-kutscher",
         "erkenntnis": "er-land",
         "bedingung": "Optional nach der Fahrt den passenden Kutscher finden und nach dem Ziel fragen.",
-        "inhalt": "„Ja, eine junge Frau. Sie wollte nach [Ortschaft]. Am [Absetzpunkt] ist sie ausgestiegen und den Weg weitergegangen.“",
-        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nOptionale Bestätigung, kein notwendiger Flaschenhals. Person, Auffindbarkeit und Absetzpunkt noch offen; nicht als bereits anwesenden Zeugen im Haus behandeln."
+        "inhalt": "„Ja, eine junge Frau. Sie wollte nach Lindenhain. An der Wegkapelle am Dorfrand ist sie ausgestiegen und den Weg weitergegangen.“",
+        "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nOptionale Bestätigung, kein notwendiger Flaschenhals. Absetzpunkt Wegkapelle am Dorfrand von Lindenhain (Beschluss F09, 17.12.2026). Zurückgestellt (F21, Beschluss 17.12.2026): für diese Vorbereitung nicht ausgespielt; nicht als bereits anwesenden Zeugen im Haus behandeln."
       },
-      "v": 1,
+      "v": 4,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "hw-g03",
@@ -2278,13 +2473,13 @@
         "art": "echt",
         "fundort": "nsc-johanna",
         "erkenntnis": "er-band",
-        "bedingung": "Johanna als Vermittlerin ansprechen. Das Wesen wird durch Aufmerksamkeit sichtbar und kann nach SL-Entscheidung sichtbar bleiben.",
+        "bedingung": "Johanna als Vermittlerin ansprechen. Sichtbarkeit nach der Szenenregel der Stube (je Figur 70 %).",
         "inhalt": "Johanna: „Es versteht nicht, weshalb ihr es fortschicken wollt. Es glaubt, dass ihr uns etwas wegnehmen wollt. Es hat Angst. Es will nicht sterben.“",
         "notizen": "Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.\n\nDas Wesen spricht nicht gewöhnlich hörbar; Johanna übersetzt seine Gefühle und umgekehrt ihre Worte in Beziehung und Emotion."
       },
-      "v": 1,
+      "v": 2,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-16T09:07:27.147Z"
+      "updated": "2026-12-17T13:33:33.570Z"
     },
     {
       "id": "hw-g05",
@@ -2311,11 +2506,11 @@
       "parent": null,
       "order": 141,
       "f": {
-        "text": "Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der App einzeln besprechen. Übernahme ist keine pauschale Kanonbestätigung.\n\nSchauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.\n\nSchauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname, Adressen, Kalenderdaten und Geldbeträge offen. F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. F09 Karte noch nicht textfertig.\n\nL05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.\n\nJohanna und ihr Wesen sind vor dem Nachmittag NICHT im Großelternhaus. Ihre Standardzuordnung bezeichnet den Finalort; Zeitplan lesen. G02 ist ein optionaler Ermittlungsansatz außerhalb des Hauses, kein dort wartender Kutscher.\n\nNicht jeder Hinweis ist unabhängig: z.B. B04/B05 dieselbe Einladung und mehrere S-Hinweise dieselbe Überlieferung. Warnungen des Drei-Hinweise-Checks dürfen bestehen bleiben, bis das Netz gemeinsam vervollständigt ist.\n\nLogikprüfung: Zu weit reichende Erkenntnisverknüpfungen getrennt. Fangwissen verrät keinen geheimen Transfer mehr; Karte ist nur ein Wegweiser; Etikett erklärt keine Magie. Vorhandene Ortsverbindungen als App-Verweise ergänzt. Keine zusätzlichen unabhängigen Spuren erfunden. Kritische Engpässe siehe Logikpruefung.md."
+        "text": "Importauftrag vom 16.12.2026: bisherigen vollständigen Hinweisentwurf in der App einzeln besprechen. Übernahme ist keine pauschale Kanonbestätigung.\n\nSchauplätze 1–4 (Leitner, Buchbinderei, Blumenhandlung, Reiter): jüngste Korrekturen eingearbeitet. Tatwaffe und andere Untersuchungsgegenstände entfernt; nur Elternberichte zum Tatort. Einladung mit Clara-Vermerk im Schreibzimmer; starke zusätzliche Blumenspur. Kalender und Beobachtungsheft erweitert. Reiter nur zwei Themen.\n\nSchauplätze ab Rabenau: bisherige Handouts als Entwürfe. Dorfname (Lindenhain), Adressen, Einladungsangaben, Spielschuld (1.000 Gulden) und Hellers Etikett am 17.12.2026 festgelegt (F09). F06: Kenntnis und bewusstes Verschweigen nach dokumentiertem Beschluss vom 16.12.2026 geklärt und am 17.12. in der Repository-Kopie abgeglichen; Handout-Wortlaut, Datum und Versuchstechnik bleiben offen. Hinweis F09 (Bibliothekskarte) noch nicht textfertig.\n\nL05 war eine Korrektur des Tatortzustands, kein auffindbarer Hinweis und wurde deshalb nicht als künstlicher Fund angelegt. Brief und Kalender sind physische Gegenstände; einzelne Inhalte haben eigene Hinweise mit stabilen Kennungen.\n\nJohanna und ihr Wesen sind vor dem Nachmittag NICHT im Großelternhaus. Ihre Standardzuordnung bezeichnet den Finalort; Zeitplan lesen. G02 ist ein optionaler Ermittlungsansatz außerhalb des Hauses, kein dort wartender Kutscher.\n\nNicht jeder Hinweis ist unabhängig: z.B. B04/B05 dieselbe Einladung und mehrere S-Hinweise dieselbe Überlieferung. Warnungen des Drei-Hinweise-Checks dürfen bestehen bleiben, bis das Netz gemeinsam vervollständigt ist.\n\nLogikprüfung: Zu weit reichende Erkenntnisverknüpfungen getrennt. Fangwissen verrät keinen geheimen Transfer mehr; Karte ist nur ein Wegweiser; Etikett erklärt keine Magie. Vorhandene Ortsverbindungen als App-Verweise ergänzt. Keine zusätzlichen unabhängigen Spuren erfunden. Kritische Engpässe siehe Logikpruefung.md."
       },
-      "v": 5,
+      "v": 6,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T02:15:35.335Z"
     },
     {
       "id": "notiz-zeit",
@@ -2324,11 +2519,11 @@
       "parent": null,
       "order": 142,
       "f": {
-        "text": "D−2 abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach [Ortschaft]. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nD abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
+        "text": "Spielinterner Beginn: Montagmorgen, 17. Oktober 1898, Wien (Beschluss 17.12.2026, Issue #19). Nicht mit dem realen Sitzungstermin Freitag, 18.12.2026 verwechseln. Rabenau-Abendgesellschaft laut Einladung: Donnerstag, 29. September 1898, halb acht Uhr. Kein Versuchsdatum festgelegt.\n\nD−2 · Samstag, 15. Oktober 1898, abends: Emil konfrontiert Johanna, sieht den Schleierträger und versucht die Bindung zu kappen. Unter dessen Einfluss erschlägt sie ihn mit einem schweren Gegenstand und flieht. Eltern kommen später zurück; Reiter wird gerufen. Minutenwerte und konkrete Tatwaffe nicht abschließend fixiert.\n\nD−1 · Sonntag, 16. Oktober 1898: Amtliche Erstaufnahme und Entfernung von Leiche/Tatwaffe. Die Exekutive sieht einen klaren Fall und sucht Johanna nicht mit der Dringlichkeit, die die Familie erwartet. Johanna wartet hinter Reiters Praxis, wagt aus Angst und Scham keinen Kontakt und geht. Wer diesen Versuch konkret bezeugen kann, bleibt offen; kein zusätzliches gesichertes Arztwissen.\n\nD · Montag, 17. Oktober 1898, morgens: Eltern rufen die befreundete Gruppe. Drei Spuren: Buchbinderei, Blumenhandlung, Reiter. Johanna versucht bei St. Severin Kontakt; Konrad meint sie unter ungewohntem Mantel zu erkennen, geht nicht nach. Sie zieht sich wieder zurück.\n\nD mittags: Arbeitsentwurf: Grete beobachtet Johannas Kutschenabfahrt nach Lindenhain. Wissen erst danach verfügbar.\n\nD früher Nachmittag: Arbeitsentwurf: Johanna erreicht das ehemalige Haus der Großeltern.\n\nFrühe Ankunft der Gruppe: Haus vor Johannas Eintreffen leer, ohne Sichtung und ohne Ausschluss des Ortes; Überschneidung unterwegs oder späteres Eintreffen möglich (session/FINALE.md).\n\nD abends: bevorzugtes Finale dort. Falkenried kennt Johannas Aufenthaltsort nur nach einer Mitteilung durch die Gruppe. Dann kann sie Hilfe und Obhut anbieten; ohne diese Mitteilung kein Auftreten am Haus. Eine Anreise benötigt plausible Zeit.\n\nRealzeit: 3–5 Stunden; wenn der Fall nicht abgeschlossen ist, folgt eine weitere Sitzung. Keine Pflicht, alle neun Orte zu besuchen."
       },
-      "v": 2,
+      "v": 3,
       "created": "2026-12-16T09:07:27.147Z",
-      "updated": "2026-12-17T00:46:31.883Z"
+      "updated": "2026-12-17T16:00:00.000Z"
     },
     {
       "id": "notiz-wesen",
@@ -2430,16 +2625,16 @@
     {
       "id": "er-gegenleistung",
       "type": "erkenntnis",
-      "title": "Die Professorin verlangt Johannas Aufenthaltsort",
+      "title": "Die Professorin fragt nach Johannas Aufenthaltsort",
       "parent": null,
       "order": 150,
       "f": {
-        "aussage": "Konkrete Hilfe bietet sie erst an, wenn sie den Aufenthaltsort kennt. Sie begründet dies mit verantwortlicher Vorbereitung.",
-        "wozu": "Über ihren Preis entscheiden. Keine Kenntnis von Transfertechnik aus dieser Forderung ableiten."
+        "aussage": "Sie möchte wissen, wo Johanna ist, und begründet das mit Fürsorge und verantwortlicher Vorbereitung. Ihre Hilfe und die Herausgabe der Unterlagen hängen nicht davon ab (Beschluss Nico, 17.12.2026 (Issue #23)).",
+        "wozu": "Entscheiden, ob man ihr den Ort mitteilt. Nur nach Mitteilung kennt sie ihn und kann Hilfe oder Obhut vor Ort anbieten. Keine Kenntnis von Transfertechnik aus dieser Frage ableiten."
       },
       "v": 1,
       "created": "2026-12-16T14:05:19.981Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T16:30:00.000Z"
     },
     {
       "id": "er-bibliothek",
@@ -2500,16 +2695,16 @@
     {
       "id": "er-haus",
       "type": "erkenntnis",
-      "title": "Die Familie besitzt im genannten Dorf ein vertrautes Haus",
+      "title": "Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain",
       "parent": null,
       "order": 155,
       "f": {
         "aussage": "Marianne kennt das geerbte Haus ihrer Eltern und hält es für einen plausiblen Rückzugsort Johannas.",
-        "wozu": "Nach einer Spur ins Dorf das ehemalige Haus der Großeltern prüfen. Der Besitz allein beweist weder Johannas Anwesenheit noch ihre Ankunftszeit. Dieser späte Verweis bleibt bewusst ohne automatische Ortsverknüpfung, damit die Ortsübersicht des Elternhauses ihn nicht schon als regulären Startweg ausweist. Nach Ermittlung manuell zum Finalort wechseln."
+        "wozu": "Nach der Spur nach Lindenhain das ehemalige Haus der Großeltern prüfen. Der Besitz allein beweist weder Johannas Anwesenheit noch ihre Ankunftszeit. Dieser späte Verweis bleibt bewusst ohne automatische Ortsverknüpfung, damit die Ortsübersicht des Elternhauses ihn nicht schon als regulären Startweg ausweist. Nach Ermittlung manuell zum Finalort wechseln."
       },
       "v": 1,
       "created": "2026-12-16T14:05:19.981Z",
-      "updated": "2026-12-16T14:05:19.981Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "notiz-ereignis-mittag",
@@ -2518,11 +2713,11 @@
       "parent": null,
       "order": 156,
       "f": {
-        "text": "**Auslöser:** Die SL setzt in „Sitzung leiten“ die Tageszeit auf mittags. Bei übersprungener Mittagsphase ab nachmittags als noch offenes Ereignis anbieten.\n\n**Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.\n\n**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“\n\n**Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.\n\n**Danach:** [[G01 · Marianne kennt das Haus im genannten Dorf]] kann den Dorfnamen mit dem geerbten Haus verbinden.\n\n**Aktueller App-Stand:** Als Vorbereitungsnotiz importierbar. Automatisches Aufpoppen und Ereignisstatus sind ein Auftrag für Claude, noch keine vorhandene Funktion. Vorschlag für spätere Status: offen, erinnert, weitergegeben; Zurückstellen der Tageszeit darf keine Duplikate erzeugen."
+        "text": "**Auslöser:** Die SL setzt in „Sitzung leiten“ die Tageszeit auf mittags. Bei übersprungener Mittagsphase ab nachmittags als noch offenes Ereignis anbieten.\n\n**Neue Tatsache:** Grete hat die Abfahrt beobachtet. Erst jetzt ist [[S09 · Grete beobachtet die Abfahrt]] verfügbar. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.\n\n**Erinnerung an die SL:** „Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain außerhalb der Stadt abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?“\n\n**Weitergabe:** Vor Ort persönlich. Andernfalls nach vorheriger Suche über einen Boten an die Leitners. Die Eltern können einen bekannten Aufenthaltsort nutzen oder die Nachricht für die Gruppe aufbewahren. Bei unbekanntem Aufenthaltsort spielt die SL eine plausible spätere Übermittlung aus. Der Hinweis ist ab Mittag fällig; die Figuren erhalten ihn erst bei tatsächlicher Weitergabe. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.\n\n**Danach:** [[G01 · Marianne verbindet Lindenhain mit dem Familienhaus]] kann die Zielangabe „Lindenhain“ mit dem geerbten Haus verbinden.\n\n**App-Stand (16.12.2026):** Umgesetzt als Ereignis [[Gretes Nachricht]]. Es erscheint in „Sitzung leiten“ als Erinnerung, sobald die SL mittags einstellt oder die Mittagsphase überspringt. Zustände: fällig, zurückgestellt, mitgeteilt, entfällt; dauerhaft im Spielstand, Zurückstellen der Tageszeit erzeugt keine Wiederholung. S09 wird erst bei „Den Figuren mitgeteilt“ als erzählt markiert."
       },
-      "v": 3,
+      "v": 5,
       "created": "2026-12-16T14:05:19.981Z",
-      "updated": "2026-12-16T16:08:43.830Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "ereignis-grete-mittag",
@@ -2537,14 +2732,14 @@
         "hinweise": [
           "hw-s09"
         ],
-        "erinnerung": "Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach [Ortschaft] abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?",
-        "weitergabe": "**Gruppe ist in St. Severin:** Grete spricht sie direkt an.\n\n**Gruppe ist nach einer vorherigen Suche weitergezogen:** Grete schickt einen Boten an die Familie Leitner. Die Eltern leiten die Nachricht nur an einen bekannten oder vereinbarten Aufenthaltsort weiter oder bewahren sie bis zu einem plausiblen Kontakt auf.\n\nKein allwissender Bote, kein automatisch eintretendes Figurenwissen. Ohne vorherigen Kontakt bleibt Grete zunächst eine spätere ansprechbare Zeugin.",
-        "folgen": "[[G01 · Marianne kennt das Haus im genannten Dorf]] kann nach Mitteilung des Dorfnamens das Haus konkretisieren. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.",
+        "erinnerung": "Grete hat eine mögliche Spur zu Johanna: Eine junge Frau ist nach Lindenhain außerhalb der Stadt abgefahren. Wie erreicht die Nachricht jetzt die Gruppe?",
+        "weitergabe": "**Grundsatz (Beschluss 17.12.2026):** Die Familie Leitner hat bereits in der Pfarre nach Johanna gefragt. Grete meldet ihre Beobachtung deshalb in jedem Fall an die Eltern.\n\n**Gruppe ist in St. Severin:** Grete spricht sie direkt an.\n\n**Gruppe ist anderswo:** Grete schickt einen Boten an die Familie Leitner. Kehrt die Gruppe nicht zu den Leitners zurück, erreicht sie am Abend zum passenden Zeitpunkt ein Bote der Eltern, der sie über tatsächlich besuchte Orte plausibel gefunden hat (etwa durch Nachfragen dort).\n\nKein allwissender Bote: Er findet die Gruppe nur über Orte, an denen sie wirklich war.",
+        "folgen": "[[G01 · Marianne verbindet Lindenhain mit dem Familienhaus]] verbindet die Zielangabe „Lindenhain“ mit dem Familienhaus. Johannas Ankunft im Großelternhaus ist damit noch nicht bestätigt.",
         "notizen": "Redaktionsgrundlage: [[Mittagsereignis · Gretes Nachricht]]. Gretes Nachricht ist ein zweiter Übermittlungsweg desselben Hinweises, kein unabhängiger zusätzlicher Beleg."
       },
-      "v": 1,
+      "v": 3,
       "created": "2026-12-16T14:39:24.638Z",
-      "updated": "2026-12-16T14:39:24.638Z"
+      "updated": "2026-12-17T18:15:20.061Z"
     },
     {
       "id": "karte-wien",
@@ -2687,15 +2882,21 @@
     }
   ],
   "overview": {
-    "regelwerk": "How to be a Hero (favorisiert; Vorbereitung regelneutral)",
-    "gruppe": "3–5 Personen; derzeit 5. Anfänger, erste Sitzung 3–5 Stunden.",
-    "ton": "Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik.",
+    "regelwerk": "How to be a Hero (verbindlich, Beschluss Nico 17.12.2026). Proben über Handeln, Wissen, Soziales; Vorschläge in session/PROBENVORSCHLAEGE.md.",
+    "gruppe": "5 Spieler, Deutsch, Anfänger. Fünf Vorlagen vorhanden, eigene Figuren erlaubt; Werte verteilt die Gruppe gemeinsam. Der Fall darf mehrere Abende dauern; Abschluss am ersten Abend möglich, kein erzwungenes Tempo (Beschluss 17.12.2026).",
+    "ton": "Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik. Herbststimmung als Szenengestaltung: kühler, feuchter Oktobermorgen, gefallenes Laub auf dem Pflaster, gedämpftes Licht, Regenflecken auf Mänteln. Keine Behauptung über das historische Wetter und ohne Auswirkung auf Mechaniken.",
     "zeitabschnitte": "morgens, vormittags, mittags, nachmittags, abends, nachts",
-    "aufhaenger": "Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben; ein voller Zwischentag liegt hinter der Familie.",
+    "aufhaenger": "Montagmorgen, 17. Oktober 1898: Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben (Samstag, 15. Oktober); ein voller Zwischentag liegt hinter der Familie.",
     "wahrheit": "Emil beobachtete seine veränderte Schwester, erkannte in der Konfrontation den Schleierträger und wollte die Bindung kappen. Unter dessen Einfluss schlug Johanna mit übermenschlicher Kraft zu und tötete ihn. Sie floh aus Panik. Das neutrale Wesen will überleben. Emil hatte aufgrund seiner Spielverluste ein bezahltes Forschungsangebot von Prof. Dr. von Falkenried für beide angenommen. Sie wählte die Geschwister wegen ihrer engen Beziehung. Johanna nahm die Zuwendung freiwillig an, ohne die Folgen zu kennen. Falkenried bemerkte die fortbestehende Bindung, verschwieg sie, verharmloste die Folgen als Erschöpfung und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchungen. Versuchsdatum, Anordnung und technische Einzelheiten bleiben offen.",
-    "verlauf": "Start im Elternhaus → drei offene Spuren: Buchbinderei, Blumenhandlung, Reiter. Buchbinderei ermöglicht später Rabenau; Blumenhandlung öffnet St. Severin. Kirche führt unabhängig zu Heller und Falkenried und enthält altes Fangexemplar und Warnungen. Johanna fährt erst mittags ins Umland; späterer Reisehinweis und Eltern verknüpfen das Dorf mit dem Großelternhaus. Finale dort nach Ermittlungsfortschritt; Reihenfolge flexibel.\n\nAb der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. Aufpoppen in der App noch umzusetzen; bis dahin manuell anhand dieser Notiz.",
+    "verlauf": "Start im Elternhaus → drei offene Spuren: Buchbinderei, Blumenhandlung, Reiter. Buchbinderei ermöglicht später Rabenau; Blumenhandlung öffnet St. Severin. Kirche führt unabhängig zu Heller und Falkenried und enthält altes Fangexemplar und Warnungen. Johanna fährt erst mittags ins Umland; späterer Reisehinweis und Eltern verknüpfen das Dorf mit dem Großelternhaus. Finale dort nach Ermittlungsfortschritt; Reihenfolge flexibel.\n\nAb der manuell eingestellten Mittagsphase: [[Mittagsereignis · Gretes Nachricht]] zur Weitergabe an die Gruppe bereitstellen. In der App als Ereignis [[Gretes Nachricht]] umgesetzt: Es erinnert die SL ab Mittag, übermittelt den Figuren aber kein Wissen automatisch.",
     "enden": "1. Freiwillige beidseitige geschützte Trennung: Wesen kehrt durch Loslassen selbst heim, Johanna bleibt unversehrt. Tragik um Emil bleibt.\n2. Gefangennahme: altes Nachtgeflecht = mobiles Gefängnis; Falkenrieds modifiziertes Exemplar = Transfer in ihre Infrastruktur. Mit Träne sicher, ohne sie dauerhafter Seelenschaden: Johanna lebt lange, tief deprimiert und verändert bei erhaltenem Lebenswillen.\n3. Tötung des gebundenen Wesens: vollständiger Energierückfluss, Johanna stirbt in einer Lichtexplosion. Die Träne schützt ausdrücklich nicht vor dieser Tötungsfolge.\nAndere Lösungswege und Zwischenenden entscheidet Nico situativ.",
-    "notizen": "Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf; keine Karte oder automatischen Ereignisse. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet."
+    "notizen": "Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf. Stadtplan mit neun Markierungen und das Mittagsereignis sind in der App vorhanden. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet.",
+    "einstiegtext": "Wien, Montagmorgen, der 17. Oktober 1898.\n\nIn den Straßen steht noch die Feuchtigkeit der vergangenen Nacht. Die ersten Wagen ziehen dunkle Spuren über das Pflaster. Ein Pferd schnaubt, irgendwo schlägt eine Ladentür gegen ihren Rahmen. Aus einer Bäckerei dringt warme Luft auf die Straße; sie riecht nach Brot und dem Holzfeuer im Ofen.\n\nWien ist längst wach.\n\nIn den Kaffeehäusern werden Zeitungen auseinandergefaltet. Man spricht über Geschäfte, über Politik und über Menschen, die gerade nicht am Tisch sitzen. Hinter den Schaufenstern richten Händler ihre Waren aus. In den Werkstätten beginnt die Arbeit, während in den oberen Stockwerken noch jemand versucht, ein paar Minuten Schlaf zu gewinnen.\n\nEs ist eine Stadt, in der ein guter Name Türen öffnen kann. Eine Empfehlung, ein erwiesener Gefallen, eine Bekanntschaft aus besseren Tagen. Wer Hilfe braucht, muss wissen, an wen er sich wenden kann.\n\nIhr habt euch hier ein Leben aufgebaut. Einen Beruf, Menschen, auf die ihr euch verlasst, und Dinge, die euch beschäftigen. Manche von euch kennen einander gut. Andere sind sich bisher nur gelegentlich begegnet. Die Namen und Gesichter sind euch vertraut.\n\nEine Verbindung habt ihr alle gemeinsam: die Familie Leitner.\n\nLeopold, den Tuchhändler, und seine Frau Marianne kennt ihr als Menschen, bei denen ein Besuch selten ohne ein Gespräch und eine Einladung zum Bleiben endet. Auch ihre Kinder, Emil und Johanna, sind euch bekannt. Vielleicht verbindet euch eine Freundschaft. Vielleicht erinnert ihr euch an ein gemeinsames Essen oder eine Unterhaltung, die länger dauerte als geplant.\n\nAn diesem Morgen erreicht euch eine Nachricht aus ihrem Haus.\n\nSie ist persönlich überbracht worden. Der Umschlag ist schlicht, das Papier sorgfältig gefaltet.\n\nNoch bevor ihr ihn öffnet, erkennt ihr, von wem er kommt.",
+    "einstiegablauf": "1. **Gemeinsame Einleitung** vorlesen (oben).\n2. **Einladung zeigen:** Jede Figur erhält die Nachricht der Familie Leitner am Morgen persönlich überbracht. Der Brief erscheint im Spielerfenster; eine individuelle Anrede ist am Tisch frei möglich.\n3. **Kurze Anfangsszenen zu Hause:** je Figur ein, zwei Sätze. Impuls: „Wo erreicht dich diese Nachricht, was tust du gerade – und wie machst du dich auf den Weg?“ Zeit zum Fertigmachen.\n4. **Ankunft bei Marianne und Leopold:** einzeln oder gemeinsam. Marianne begrüßt, Leopold wartet in der Wohnstube. Das Sachgespräch beginnt erst, wenn alle fünf da sind; danach Leopolds fester Einstieg und die Spickzettel.",
+    "einstiegfundstueck": "Leitner-Einladung zum Auftrag",
+    "spielertitel": "Wien 1898",
+    "spieleruntertitel": "Der Fall Leitner",
+    "spielerdatum": "17. Oktober 1898"
   },
   "metaV": 2,
   "format": 2

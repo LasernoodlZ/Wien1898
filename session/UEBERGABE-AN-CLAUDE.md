@@ -18,7 +18,7 @@ Bitte vor eigener Übernahme den aktuellen main-Stand holen. Nicht eine ältere 
 ## Vorbereitet, aber noch nicht bestätigt/importiert
 
 - [HINWEISWEGE](HINWEISWEGE.md) enthält klare Warnformulierungen für S03/S04a und alternative Anleitungen. Bei deinen Satzkorrekturen deren Regelgehalt beachten; Wortlaut nicht doppelt pflegen.
-- Ein zusätzlicher Heimkehrtext in der Bibliothek ist fertig vorgeschlagen, aber noch kein neuer strukturierter Hinweis. Nicht als vorhandenen Fund zählen. Neue vorläufige ID hw-f04b erst bei tatsächlicher Übernahme anlegen.
+- ~~Zusätzlicher Heimkehrtext in der Bibliothek (hw-f04b)~~ ersetzt: Nico hat am 17.12.2026 den zweiten Heimkehrzugang bei Heller beschlossen; umgesetzt als obj-herkunft/hw-h03 (Issue #17).
 - Gretes Zustellwege sind ausgearbeitet; ohne späteren Kontakt zu Grete oder Eltern bleibt eine echte Lücke. Keine allwissenden Boten und keine neue Quelle als bereits vorhanden ausgeben.
 
 ## Nach der Übernahme prüfen
