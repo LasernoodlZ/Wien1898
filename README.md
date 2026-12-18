@@ -27,6 +27,7 @@ Die Aufgaben liegen zusätzlich als [neun GitHub-Arbeitspakete](planung/GITHUB-I
 | App | [app/](app/) | Quellstand der vorhandenen Spielleiter-App einschließlich Tests und historischer Dokumentation |
 | Aufgaben | [aufgaben.json](planung/aufgaben.json) | Maschinenlesbarer Aufgabenstand; daraus wird die Aufgabenübersicht erzeugt |
 | Prüfung | [PRUEFBERICHT.md](dokumentation/PRUEFBERICHT.md) | Quellenabgleich, Konsistenz und technische Prüfungen |
+| Gerätetest | [GERAETETEST-2026-12-17-mac.md](dokumentation/GERAETETEST-2026-12-17-mac.md) | Test auf MacBook und iPad (F15): Einrichtung, Ergebnisse, offene Punkte |
 | Übergabe | [ARBEITSWEISE.md](dokumentation/ARBEITSWEISE.md) | Sicherer Ablauf zwischen Repository und laufender App |
 
 **Inhaltsumfang:** 9 ort, 23 szene, 20 nsc, 34 erkenntnis, 18 gegenstand, 49 hinweis, 4 notiz, 1 ereignis, 1 karte.
