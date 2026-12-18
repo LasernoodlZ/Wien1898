@@ -980,8 +980,16 @@ Art: echt
 Fundort: Emils offene Spielrechnung
 Führt zu: Emil verschwieg Spielverluste
 Bedingung: Rabenau um Einblick bitten oder selbst an seine privaten Unterlagen gelangen.
+Abschnitt: Schuldschein
 
 ## Inhalt
+Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von 1.000 Gulden.
+
+Ausgleich bis Monatsende.
+
+E. Leitner
+
+## Spielertext
 Herr Emil Leitner bestätigt eine noch offene persönliche Verpflichtung aus den vergangenen Spielabenden in Höhe von 1.000 Gulden.
 
 Ausgleich bis Monatsende.
@@ -992,6 +1000,8 @@ E. Leitner
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Betrag 1.000 Gulden (Nico, 17.12.2026), etwa zwei Jahreseinkommen eines Handwerkers; fällig bis Monatsende. Genaue Rechtsform offen. Keine historische Vertragsbehauptung.
+
+Spielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.
 
 # Hinweis: A04 · Das Angebot der Professorin
 ID: hw-a04
@@ -1016,8 +1026,14 @@ Art: echt
 Fundort: Besuchskarte Falkenried
 Führt zu: Die Besuchskarte vermittelt Falkenrieds Adresse
 Bedingung: Rabenau nach der Professorin fragen, sobald Vertrauen besteht: Er nennt die Adresse oder zeigt die Karte. Alternativ Korrespondenz einsehen; keine Pflichtsuche.
+Abschnitt: Besuchskarte
 
 ## Inhalt
+Prof. Dr. von Falkenried
+Wien XIII., Gloriettegasse 21
+Besuche nach Vereinbarung.
+
+## Spielertext
 Prof. Dr. von Falkenried
 Wien XIII., Gloriettegasse 21
 Besuche nach Vereinbarung.
@@ -1026,6 +1042,8 @@ Besuche nach Vereinbarung.
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Öffentlicher Titel ohne Clara. Adresse fiktiv (F09).
+
+Spielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.
 
 # Hinweis: B01 · Moser über die Geschwister
 ID: hw-b01
@@ -1075,16 +1093,16 @@ Heute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte si
 Sie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.
 
 ## Spielertext
-**9. Oktober 1898**
+9. Oktober 1898
 Hanna kam spät zum Abendessen. Im Laden sei viel zu tun gewesen. Sie aß wenig und blieb trotzdem lange sitzen. Als Mutter nach ihren Plänen fragte, verlor sie mitten in der Antwort den Faden.
 
-**11. Oktober 1898**
+11. Oktober 1898
 Nach Ladenschluss nicht unmittelbar nach Hause. Bin ihr ein Stück gefolgt. In der Seitengasse blieb sie stehen und wandte sich um, als hätte jemand sie angesprochen. Konnte niemanden erkennen. Sie lächelte und ging weiter.
 
-**13. Oktober 1898**
+13. Oktober 1898
 Heute noch einmal am Laden gewartet. Sie hat mich nicht gesehen. Abends sagte sie, sie sei spazieren gewesen. Habe nicht weiter gefragt. Berta muss etwas aufgefallen sein. Mit ihr sprechen, wenn Hanna nicht dabei ist.
 
-**14. Oktober 1898**
+14. Oktober 1898
 Sie ist müde und behauptet trotzdem, es gehe ihr gut. Wird ungeduldig, sobald ich nachfrage. Vielleicht merkt sie, dass ich ihr nicht alles glaube. Ich muss mit ihr reden. Diesmal richtig.
 
 ## Notizen
@@ -1093,6 +1111,8 @@ Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Ha
 Kalenderdaten eingesetzt (vormals relative Zeichen D−8 bis D−3). Keine Zeichnung oder Kenntnis des erst in der Todesnacht gesehenen Wesens.
 
 Spielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.
+
+18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert.
 
 # Hinweis: B04 · Vergangene Einladung nach Rabenau
 ID: hw-b04
@@ -1202,29 +1222,39 @@ Bedingung: Im Gespräch ihre Hilfe annehmen: Sie gibt Anhänger, Anwendungsunter
 Abschnitt: Anwendungsunterlagen
 
 ## Inhalt
-„Zwei Menschen, zwischen denen bereits eine Beziehung besteht, müssen den Text gemeinsam sprechen. Legen Sie die Glasröhre vorher im selben Raum auf den Boden, eine Öffnung nach unten. Ohne sie riskieren Sie einen dauerhaften Schaden an Johannas Seele. Töten Sie das Wesen keinesfalls, solange es an sie gebunden ist. Dann stirbt Johanna – auch wenn die Röhre richtig liegt.“
+Zur Anwendung
 
-**Erste Stimme**
+Das Verfahren soll Johanna helfen. Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel. Den Schluss sprechen Sie gemeinsam.
+
+Legen Sie zuvor die Glasröhre im selben Raum wie Johanna auf den Boden, eine der beiden Öffnungen nach unten. Welche Öffnung Sie wählen, ist gleichgültig. Ohne diese Vorbereitung riskieren Sie einen bleibenden Schaden an ihrer Seele.
+
+Töten Sie das Wesen keinesfalls, solange es noch an Johanna gebunden ist. Dann stirbt sie mit ihm, auch wenn die Röhre richtig bereitliegt.
+
+Das passende Stück erhalten Sie bei Ernst Heller in der Burggasse 38. Fragen Sie nach einem Konjunktionsfulgurit: einer natürlichen Glasröhre, außen rau und innen glasig.
+
+Die beiden Stimmen
+
+Erste Stimme
 
 Was zwischen uns gewachsen ist,
 soll diesen Kreis bewahren.
 
-**Zweite Stimme**
+Zweite Stimme
 
 Was wir einander anvertrauten,
 soll seine Grenzen halten.
 
-**Erste Stimme**
+Erste Stimme
 
 Du, der du durch die Nächte gehst
 und eine Antwort suchst:
 
-**Zweite Stimme**
+Zweite Stimme
 
 Vernimm uns hier und kehre ein.
 Hier soll dein Wandern enden.
 
-**Gemeinsam**
+Gemeinsam
 
 Ein Lager zwischen Nacht und Traum
 sei dir gegeben.
@@ -1234,29 +1264,39 @@ Was jenseits dieses Kreises liegt,
 sei dir verschlossen.
 
 ## Spielertext
-Zwei Menschen, zwischen denen bereits eine Beziehung besteht, müssen den Text gemeinsam sprechen. Legen Sie die Glasröhre vorher im selben Raum auf den Boden, eine Öffnung nach unten. Ohne sie riskieren Sie einen dauerhaften Schaden an Johannas Seele. Töten Sie das Wesen keinesfalls, solange es an sie gebunden ist. Dann stirbt Johanna – auch wenn die Röhre richtig liegt.
+Zur Anwendung
 
-**Erste Stimme**
+Das Verfahren soll Johanna helfen. Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel. Den Schluss sprechen Sie gemeinsam.
+
+Legen Sie zuvor die Glasröhre im selben Raum wie Johanna auf den Boden, eine der beiden Öffnungen nach unten. Welche Öffnung Sie wählen, ist gleichgültig. Ohne diese Vorbereitung riskieren Sie einen bleibenden Schaden an ihrer Seele.
+
+Töten Sie das Wesen keinesfalls, solange es noch an Johanna gebunden ist. Dann stirbt sie mit ihm, auch wenn die Röhre richtig bereitliegt.
+
+Das passende Stück erhalten Sie bei Ernst Heller in der Burggasse 38. Fragen Sie nach einem Konjunktionsfulgurit: einer natürlichen Glasröhre, außen rau und innen glasig.
+
+Die beiden Stimmen
+
+Erste Stimme
 
 Was zwischen uns gewachsen ist,
 soll diesen Kreis bewahren.
 
-**Zweite Stimme**
+Zweite Stimme
 
 Was wir einander anvertrauten,
 soll seine Grenzen halten.
 
-**Erste Stimme**
+Erste Stimme
 
 Du, der du durch die Nächte gehst
 und eine Antwort suchst:
 
-**Zweite Stimme**
+Zweite Stimme
 
 Vernimm uns hier und kehre ein.
 Hier soll dein Wandern enden.
 
-**Gemeinsam**
+Gemeinsam
 
 Ein Lager zwischen Nacht und Traum
 sei dir gegeben.
@@ -1278,39 +1318,92 @@ Beschluss Nico, 17.12.2026 (Issue #23): Herausgabe bei Annahme der Hilfe, unabh�
 
 Beschluss Nico, 17.12.2026 (Issue #24): Zur mündlichen Unterweisung gehört der Verweis auf Hellers Naturalienhandlung mit kurzer Beschreibung des Stücks (natürliche Glasröhre, außen rau, innen glasig). Kauf oder Leihe gegen Pfand und die Herkunftsnotiz H03 bei Heller bleiben unverändert.
 
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Der Heller-Verweis (Beschluss #24) steht jetzt auch schriftlich in den Unterlagen; Adresse Burggasse 38 aus S07. Ritualwortlaut identisch mit S05.
+
 # Hinweis: F04 · Unabhängige Ritualquelle in der Bibliothek
 ID: hw-f04
 Art: echt
 Fundort: Nachtgeflecht aus der Bibliothek
 Führt zu: Ein Nachtgeflecht kann das Wesen binden
 Bedingung: Zugang zur Bibliothek und zur alten Überlieferung erhalten oder selbst erkunden.
+Abschnitt: Vom älteren Geflecht
 
 ## Inhalt
-**Alte Anleitung zum Original**
+Vom älteren Geflecht
 
-Zwei miteinander verbundene Menschen geben dem Gast gemeinsam Aufnahme im Anhänger. Der Gast bleibt bei diesem Geflecht, auch wenn man es fortträgt. Die Träne sei zuvor bereitgelegt, damit die bisher gebundene Seele unversehrt bleibt. Ohne sie nimmt die Seele beim Einschließen bleibenden Schaden. Wer aber den noch gebundenen Gast erschlägt, tötet auch den Menschen; davor bewahrt keine Träne.
+Zwei Menschen, die einander bereits verbunden sind, geben dem Gast mit den beiden Stimmen Aufnahme im Anhänger. Sie wechseln einander ab und sprechen den Schluss gemeinsam.
 
-**Erste Stimme**
+Was darin Aufnahme findet, bleibt am Anhänger gebunden, auch wenn man ihn fortträgt.
+
+Zuvor liege die Träne der Gnade im selben Gemach wie der gebundene Mensch: auf dem Boden, eine der beiden Öffnungen nach unten. Ohne sie bleibt beim Einschließen ein Schaden an seiner Seele zurück.
+
+Wer den Gast erschlägt, solange das alte Band besteht, tötet auch den Menschen. Die Träne kann ihn davor nicht bewahren.
+
+Die beiden Stimmen
+
+Erste Stimme
 
 Was zwischen uns gewachsen ist,
 soll diesen Kreis bewahren.
 
-**Zweite Stimme**
+Zweite Stimme
 
 Was wir einander anvertrauten,
 soll seine Grenzen halten.
 
-**Erste Stimme**
+Erste Stimme
 
 Du, der du durch die Nächte gehst
 und eine Antwort suchst:
 
-**Zweite Stimme**
+Zweite Stimme
 
 Vernimm uns hier und kehre ein.
 Hier soll dein Wandern enden.
 
-**Gemeinsam**
+Gemeinsam
+
+Ein Lager zwischen Nacht und Traum
+sei dir gegeben.
+Hier sei dir Ruhe.
+Hier sei dir Raum.
+Was jenseits dieses Kreises liegt,
+sei dir verschlossen.
+
+## Spielertext
+Vom älteren Geflecht
+
+Zwei Menschen, die einander bereits verbunden sind, geben dem Gast mit den beiden Stimmen Aufnahme im Anhänger. Sie wechseln einander ab und sprechen den Schluss gemeinsam.
+
+Was darin Aufnahme findet, bleibt am Anhänger gebunden, auch wenn man ihn fortträgt.
+
+Zuvor liege die Träne der Gnade im selben Gemach wie der gebundene Mensch: auf dem Boden, eine der beiden Öffnungen nach unten. Ohne sie bleibt beim Einschließen ein Schaden an seiner Seele zurück.
+
+Wer den Gast erschlägt, solange das alte Band besteht, tötet auch den Menschen. Die Träne kann ihn davor nicht bewahren.
+
+Die beiden Stimmen
+
+Erste Stimme
+
+Was zwischen uns gewachsen ist,
+soll diesen Kreis bewahren.
+
+Zweite Stimme
+
+Was wir einander anvertrauten,
+soll seine Grenzen halten.
+
+Erste Stimme
+
+Du, der du durch die Nächte gehst
+und eine Antwort suchst:
+
+Zweite Stimme
+
+Vernimm uns hier und kehre ein.
+Hier soll dein Wandern enden.
+
+Gemeinsam
 
 Ein Lager zwischen Nacht und Traum
 sei dir gegeben.
@@ -1326,20 +1419,36 @@ Unabhängiger Weg ohne Gespräch mit Falkenried. Nicht mit ihrem modifizierten E
 
 Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage session/HINWEISWEGE.md): Schutz bei Trennung/Fang, dauerhafter Seelenschaden bei ungeschütztem Einschließen, Tod bei Tötung des noch gebundenen Wesens auch mit Träne.
 
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Ritualwortlaut zeichengleich mit der bisherigen Fassung (maschinell verglichen).
+
 # Hinweis: F05 · Technischer Vergleich der Fangexemplare
 ID: hw-f05
 Art: echt
 Fundort: Aufzeichnung zum verbundenen Fangexemplar
 Führt zu: Falkenrieds Fangexemplar dient einem Transfer
 Bedingung: An Unterlagen im Forschungsanbau gelangen und sie lesen.
+Abschnitt: Vergleich der beiden Fassungen
 
 ## Inhalt
-Das alte Exemplar hält den aufgenommenen Gast örtlich am Anhänger fest. Die verbundene Fassung dient dagegen dem Übergang in die vorbereitete Aufnahme. Der mitgeführte Anhänger ist Zugang, nicht dauernder Verwahrungsort.
+Vergleich der beiden Fassungen
+
+Das ältere Exemplar hält den aufgenommenen Gast am Anhänger fest. Wird das Stück fortgetragen, bleibt der Gast daran gebunden.
+
+Bei der verbundenen Fassung ist der Anhänger dagegen nur der Zugang. Die Aufnahme erfolgt in der vorbereiteten Forschungsanlage; am mitgeführten Stück verbleibt der Gast nicht.
+
+## Spielertext
+Vergleich der beiden Fassungen
+
+Das ältere Exemplar hält den aufgenommenen Gast am Anhänger fest. Wird das Stück fortgetragen, bleibt der Gast daran gebunden.
+
+Bei der verbundenen Fassung ist der Anhänger dagegen nur der Zugang. Die Aufnahme erfolgt in der vorbereiteten Forschungsanlage; am mitgeführten Stück verbleibt der Gast nicht.
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Nicht freiwillig ausgehändigtes Geständnis. Sprache und genauer Träger des Dokuments sind Entwurf.
+
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Spielerfelder neu am vorhandenen Gegenstand obj-transfer; keine Freigabe, kein neuer Fundort.
 
 # Hinweis: F06 · Versuchsunterlagen zu den Geschwistern
 ID: hw-f06
@@ -1347,28 +1456,38 @@ Art: echt
 Fundort: Aufzeichnungen zum Geschwisterversuch
 Führt zu: Falkenried warb das Geschwisterpaar an
 Bedingung: Die einschlägigen privaten Forschungsaufzeichnungen entdecken.
+Abschnitt: Aufzeichnung
 
 ## Inhalt
-**Ausformulierter Teil – Vorschlag**
+Leitner, Emil und Johanna
 
-Leitner, Emil und Johanna. Auffallend enge und beständige Geschwisterbeziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen.
+Geschwister. Auffallend enge und beständige Beziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen. Der Bruder nahm das Angebot gegen Vergütung für beide an.
 
-**SL-Auswertung der privaten Unterlagen – inhaltlich entschieden, noch kein fertiger Handout-Wortlaut**
+Johanna hat die Zuwendung aus freien Stücken angenommen. Über mögliche Folgen nicht unterrichtet.
 
-- Johanna nahm die Zuwendung freiwillig an, ohne ihre Folgen zu kennen.
-- Falkenried bemerkte die fortbestehende Bindung.
-- Sie verschwieg diesen Befund gegenüber den Geschwistern.
-- Sie stellte die Folgen als Erschöpfung dar.
-- Sie entließ die Geschwister zur Beobachtung und wollte weitere Untersuchungen vornehmen.
+Nach Abschluss des Versuchs besteht die Bindung fort. Den Geschwistern gegenüber nicht erwähnt. Die Mattigkeit der Schwester als Erschöpfung bezeichnet.
 
-**Weiterhin offen:** Versuchsdatum, genaue Anordnung und technische Einzelheiten.
+Beide entlassen. Weiter beobachten. Weitere Untersuchungen vorgesehen.
 
-Die private Aktenquelle muss tatsächlich entdeckt werden; kein freiwilliges Geständnis im Gespräch.
+## Spielertext
+Leitner, Emil und Johanna
+
+Geschwister. Auffallend enge und beständige Beziehung. Gemeinsame Teilnahme aufgrund dieser Vertrautheit vorgesehen. Der Bruder nahm das Angebot gegen Vergütung für beide an.
+
+Johanna hat die Zuwendung aus freien Stücken angenommen. Über mögliche Folgen nicht unterrichtet.
+
+Nach Abschluss des Versuchs besteht die Bindung fort. Den Geschwistern gegenüber nicht erwähnt. Die Mattigkeit der Schwester als Erschöpfung bezeichnet.
+
+Beide entlassen. Weiter beobachten. Weitere Untersuchungen vorgesehen.
 
 ## Notizen
 Quellenabgleich vom 17.12.2026: dokumentierten Beschluss vom 16.12.2026 aus app/docs/auftraege/wien-fall-2026-12-16.md in der Repository-Inhaltsquelle wiederhergestellt. Keine neue Entscheidung über Versuchstechnik. Die Liste im Inhalt ist eine SL-Auswertung, keine fertige diegetische Akte. Der endgültige Spielertext bleibt Aufgabe F17. Hauptzuordnung bleibt er-angebot; das Verschweigen hat noch keine eigene Erkenntnis. Die laufende App wurde nicht geändert.
 
 17.12.2026, Claude (Issue #14): Handoutentwurf zur Durchsicht in session/entwuerfe/F17-versuchsakte.md. Noch nicht als spielertext übernommen.
+
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.
+
+SL-Auswertung (bis 18.12.2026 im Inhaltsfeld): Johanna nahm die Zuwendung freiwillig an, ohne ihre Folgen zu kennen. Falkenried bemerkte die fortbestehende Bindung, verschwieg sie, stellte die Folgen als Erschöpfung dar und entließ die Geschwister zur Beobachtung mit dem Ziel weiterer Untersuchungen. Weiterhin offen: Versuchsdatum, genaue Anordnung, technische Einzelheiten. Nur als privater Fund; kein Geständnis im Gespräch. Die geschwärzte Abschrift F10 bleibt unverändert. Ersetzt den Entwurf session/entwuerfe/F17-versuchsakte.md als Spielertext.
 
 # Hinweis: F07 · Clara und der öffentliche Titel
 ID: hw-f07
@@ -1376,6 +1495,7 @@ Art: echt
 Fundort: Privater Brief an Clara
 Führt zu: Clara ist Prof. Dr. von Falkenried
 Bedingung: Brief samt zugehörigem Umschlag in privaten Papieren finden.
+Abschnitt: Umschlag und Brief
 
 ## Inhalt
 **Umschlag**
@@ -1389,10 +1509,24 @@ der junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine
 
 Theodor
 
+## Spielertext
+Umschlag
+An Prof. Dr. von Falkenried
+Wien XIII., Gloriettegasse 21
+
+Brief
+Liebe Clara,
+
+der junge Leitner spricht von deinem Angebot, als böte es ihm mehr als nur eine zusätzliche Einnahme. Von seiner Schwester erzählt er mit großer Zuneigung. Ich verstehe, weshalb dich die beiden interessieren. Termine besprich bitte unmittelbar mit ihm.
+
+Theodor
+
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Identifikation über zusammengehörigen Umschlag und Brief. Persönliche Vertrautheit des Absenders bleibt Entwurf.
+
+Spielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.
 
 # Hinweis: F08 · Georgs eindeutige Loyalität
 ID: hw-f08
@@ -1425,7 +1559,7 @@ mit zugehöriger Anleitung
 Standort: Bibliothek
 
 ## Spielertext
-**Bestandskarte**
+Bestandskarte
 
 Nachtgeflecht, älteres Original
 mit zugehöriger Anleitung
@@ -1433,6 +1567,8 @@ Standort: Bibliothek
 
 ## Notizen
 Beschluss Nico, 17.12.2026 (Issue #21): Normale Bestands-/Karteikarte bei den Forschungsunterlagen (Fundort jetzt raum-falkenried-labor statt Empfang). Führt nur zum Bestand, nicht automatisch zum Ritualwissen.
+
+18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert.
 
 # Hinweis: F10 · Die geschwärzte Abschrift
 ID: hw-f10
@@ -1460,8 +1596,8 @@ Im anschließenden Gespräch mit den Geschwistern wurde ████████
 Beide verließen das Haus nach Abschluss der Untersuchung. Weitere Aufzeichnungen: ███████████████████
 
 ## Spielertext
-**Untersuchungsbericht – Emil und Johanna Leitner**
-**Leitung: Prof. Dr. Clara von Falkenried**
+Untersuchungsbericht – Emil und Johanna Leitner
+Leitung: Prof. Dr. Clara von Falkenried
 
 *Abschrift*
 
@@ -1478,6 +1614,8 @@ Beide verließen das Haus nach Abschluss der Untersuchung. Weitere Aufzeichnunge
 
 ## Notizen
 Beschluss Nico, 17.12.2026 (Issue #21): Fiktionaler Handouttext nach Nicos Vorschlag, ohne neue Versuchstatsachen. Keine Daten, keine Technik. Die belastenden Originalnotizen (F06) erfordern eigenes Vorgehen der Gruppe.
+
+18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert.
 
 # Hinweis: G01 · Marianne verbindet Lindenhain mit dem Familienhaus
 ID: hw-g01
@@ -1581,10 +1719,16 @@ Art: echt
 Fundort: Träne der Gnade bei Heller
 Führt zu: Ein passendes Konjunktionsfulgurit ist beschaffbar
 Bedingung: Passendes Stück ansehen und kaufen. Bei glaubwürdigem Anliegen auch als Leihgabe gegen Pfand (Höhe nach SL).
+Abschnitt: Sammlungsschild
 
 ## Inhalt
 **Sammlungsschild – Entwurf**
 
+Konjunktionsfulgurit
+Röhrenförmige natürliche Glasbildung
+Nr. 1147 · 4 fl. 50 kr.
+
+## Spielertext
 Konjunktionsfulgurit
 Röhrenförmige natürliche Glasbildung
 Nr. 1147 · 4 fl. 50 kr.
@@ -1596,6 +1740,8 @@ Gegenstand ist beschaffbar. Das Etikett selbst erklärt keine Magie; die Verwend
 
 Beschluss Nico, 17.12.2026 (Issue #21): Kauf zum Etikettpreis oder Leihgabe gegen Pfand. Herkunftsnotiz H03 bleibt unabhängig vom Kauf zugänglich.
 
+Spielerfelder am 18.12.2026 von Claude vorbereitet (Issue #26): vorhandener Inhalt ohne Arbeitsüberschriften und Markdown. Keine Freigabe, kein neuer Fundort.
+
 # Hinweis: H03 · Herkunftsnotiz zur Träne
 ID: hw-h03
 Art: echt
@@ -1605,13 +1751,23 @@ Bedingung: Die Glasröhre bei Heller betrachten oder mit ihm besprechen. Heller 
 Abschnitt: Notiz
 
 ## Inhalt
-Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.
+Man hielt den Anhänger für unerlässlich. Doch der Mensch wollte den Gast nicht länger bei sich halten, und auch der Gast ließ aus eigenem Willen von ihm ab.
+
+So kehrte er heim, ohne dass man ihn einschloss. Die Träne war zuvor bereitgelegt worden, damit dem Menschen beim Scheiden kein Schaden an der Seele geschehe.
+
+Nicht das Geflecht hatte die Heimkehr bewirkt. Es war das beiderseitige Loslassen.
 
 ## Spielertext
-Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.
+Man hielt den Anhänger für unerlässlich. Doch der Mensch wollte den Gast nicht länger bei sich halten, und auch der Gast ließ aus eigenem Willen von ihm ab.
+
+So kehrte er heim, ohne dass man ihn einschloss. Die Träne war zuvor bereitgelegt worden, damit dem Menschen beim Scheiden kein Schaden an der Seele geschehe.
+
+Nicht das Geflecht hatte die Heimkehr bewirkt. Es war das beiderseitige Loslassen.
 
 ## Notizen
 Beschluss Nico, 17.12.2026 (Issue #17). Freigegebene Textgrundlage, redaktionell geglättet ("auch dieser" → "auch der Gast"). Beiderseitige Freiwilligkeit und Schutzvorbereitung bleiben eindeutig; die Träne erzwingt keine Heimkehr. Grundsatz gilt weiter: Wird das noch gebundene Wesen getötet, stirbt Johanna auch mit Träne. Heller trägt die Notiz nicht als Expertenwissen vor. S04b bleibt der Kirchenzugang. Ersetzt den Bibliotheksvorschlag hw-f04b (nie angelegt).
+
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. H03 war als Textgrundlage freigegeben (Issue #17); die Neufassung lässt „gläsern“ beim Anhänger weg und betont das beiderseitige Loslassen. Aussage unverändert.
 
 # Hinweis: K01 · Johannas frühere Pläne
 ID: hw-k01
@@ -1673,16 +1829,16 @@ Abschnitt: Kalendereinträge
 **15. Oktober 1898:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.
 
 ## Spielertext
-**2. Oktober 1898:** Vormittags im Geschäft. Nachmittags übernimmt Berta.
-**4. Oktober 1898:** Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.
-**6. Oktober 1898:** Entwürfe für kleinen eigenen Stand weiterrechnen.
-**8. Oktober 1898:** Lieferung annehmen. Rosa hilft beim Austragen.
-**10. Oktober 1898:** Nachmittags Dr. Reiter. Mit Berta abgesprochen.
-**11. Oktober 1898:** Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.
-**12. Oktober 1898:** Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.
-**13. Oktober 1898:** Konrad Auer – abgesagt.
-**14. Oktober 1898:** Im Geschäft. Bestellung vorbereiten.
-**15. Oktober 1898:** Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.
+2. Oktober 1898: Vormittags im Geschäft. Nachmittags übernimmt Berta.
+4. Oktober 1898: Papier und Band nachsehen. Mit Herrn Kern über Einkauf sprechen.
+6. Oktober 1898: Entwürfe für kleinen eigenen Stand weiterrechnen.
+8. Oktober 1898: Lieferung annehmen. Rosa hilft beim Austragen.
+10. Oktober 1898: Nachmittags Dr. Reiter. Mit Berta abgesprochen.
+11. Oktober 1898: Nach Geschäftsschluss: Gespräch mit Pfarrer Konrad Auer, St. Severin.
+12. Oktober 1898: Vormittags Laden. Später nochmals Pfarrhaus – Konrad Auer.
+13. Oktober 1898: Konrad Auer – abgesagt.
+14. Oktober 1898: Im Geschäft. Bestellung vorbereiten.
+15. Oktober 1898: Vormittags Lieferung. Restliche Arbeiten mit Berta durchgehen.
 
 ## Notizen
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
@@ -1690,6 +1846,8 @@ Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Ha
 Datumsabstände sind Arbeitschronologie. Kalender wird weiter benutzt, während gezielt die Pfarrtermine abbrechen. Er belegt auch den früheren Besuch bei Reiter.
 
 Spielertext am 17.12.2026 fertiggestellt (Issue #19). Datierung am 17.12.2026 nach Beschluss Nico/Codex (Issue #19) mechanisch umgerechnet: D = Montag, 17. Oktober 1898.
+
+18.12.2026 (Issue #26): Markdown-Sternchen aus dem Spielertext entfernt; Wortlaut unverändert.
 
 # Hinweis: K05 · Berta über die Gesprächstermine
 ID: hw-k05
@@ -1850,17 +2008,21 @@ Art: echt
 Fundort: Überlieferung vom nächtlichen Gast
 Führt zu: Es besteht eine angenommene Bindung
 Bedingung: Grete oder Konrad um passende Überlieferungen bitten (aufrichtiges Gespräch über Johanna genügt) und die Abhandlung lesen.
-Abschnitt: Vom Gast, der bei den Schlafenden bleibt
+Abschnitt: Vom nächtlichen Gast
 
 ## Inhalt
-Wo der Gast Aufnahme findet, bleibt er bei dem, der ihm geantwortet hat. Seine Nähe mag Trost sein, doch der Mensch wird müde und verliert die Freude an dem, was ihm einst lieb war.
+Wer den nächtlichen Gast bei sich aufnimmt, mag in seiner Nähe Trost finden. Doch mit den Tagen wird ihm schwer, was ihm einst leicht von der Hand ging, und fern, woran sein Herz sich freute.
 
-Wer das Band von außen zerreißen will, ruft die Abwehr des Gastes hervor.
+Nicht der bloße Anblick bindet ihn an den Fremden. Erst wenn der Mensch dessen Nähe annimmt, entsteht das Band.
+
+Darum hüte sich, wer helfen will, vor unbedachtem Eifer. Wer das Band mit Gewalt oder gegen den Willen des Menschen zerreißt, weckt die Abwehr des Gastes.
 
 ## Spielertext
-Wo der Gast Aufnahme findet, bleibt er bei dem, der ihm geantwortet hat. Seine Nähe mag Trost sein, doch der Mensch wird müde und verliert die Freude an dem, was ihm einst lieb war.
+Wer den nächtlichen Gast bei sich aufnimmt, mag in seiner Nähe Trost finden. Doch mit den Tagen wird ihm schwer, was ihm einst leicht von der Hand ging, und fern, woran sein Herz sich freute.
 
-Wer das Band von außen zerreißen will, ruft die Abwehr des Gastes hervor.
+Nicht der bloße Anblick bindet ihn an den Fremden. Erst wenn der Mensch dessen Nähe annimmt, entsteht das Band.
+
+Darum hüte sich, wer helfen will, vor unbedachtem Eifer. Wer das Band mit Gewalt oder gegen den Willen des Menschen zerreißt, weckt die Abwehr des Gastes.
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -1869,27 +2031,33 @@ Alte Überlieferung als Teilwissen; Annahme der Bindung ist nötig, bloßes Sehe
 
 Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Eine Abweichung von der Vorlage: Statt „gegen ihren Willen“ heißt es „mit Gewalt oder gegen den Willen des Menschen“, entsprechend dem Aggressionsauslöser in SPIELLOGIK.
+
 # Hinweis: S03 · Die Träne als Schutz
 ID: hw-s03
 Art: echt
 Fundort: Überlieferung vom nächtlichen Gast
 Führt zu: Die Träne schützt vor dem Rückstoß
 Bedingung: Den Schutzabschnitt mit der Zeichnung der Glasröhre lesen.
-Abschnitt: Von der Träne
+Abschnitt: Von der Träne der Gnade
 
 ## Inhalt
-Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei. Lege zuvor eine Träne der Gnade zu Boden, ihren offenen Mund nach unten, damit der Mensch an seiner Seele unversehrt bleibe.
+Bevor das Band gelöst werde, lege man eine Träne der Gnade bereit: eine hohle Röhre aus Glas, mit rauer Schale und glattem Innern.
 
-Sie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.
+Sie liege im selben Gemach wie der Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Welche von beiden es sei, ist ohne Belang.
 
-Die Träne schützt den Menschen, wenn das Band gelöst und der Gast entlassen oder gefangen wird. Ohne sie kann das Lösen die Seele dauerhaft verletzen. Vor dem Tod des noch gebundenen Gastes aber schützt sie nicht; davon handelt die folgende Warnung.
+So sei der Mensch an seiner Seele bewahrt, wenn der Gast entlassen oder in ein Geflecht gebunden wird. Wer das Band ohne diesen Schutz löst, setzt die Seele einer Verwundung aus, die bleiben kann.
+
+Doch hüte man sich, der Träne mehr zuzutrauen, als ihr gegeben ist: Wird der Gast erschlagen, solange er noch gebunden ist, vermag sie den Menschen nicht zu retten.
 
 ## Spielertext
-Hat der Mensch den Gast angenommen, so reiße sein Band nicht unbedacht entzwei. Lege zuvor eine Träne der Gnade zu Boden, ihren offenen Mund nach unten, damit der Mensch an seiner Seele unversehrt bleibe.
+Bevor das Band gelöst werde, lege man eine Träne der Gnade bereit: eine hohle Röhre aus Glas, mit rauer Schale und glattem Innern.
 
-Sie liege im selben Raum wie der Gebundene. Welches ihrer beiden offenen Enden die Erde berührt, ist ohne Belang.
+Sie liege im selben Gemach wie der Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Welche von beiden es sei, ist ohne Belang.
 
-Die Träne schützt den Menschen, wenn das Band gelöst und der Gast entlassen oder gefangen wird. Ohne sie kann das Lösen die Seele dauerhaft verletzen. Vor dem Tod des noch gebundenen Gastes aber schützt sie nicht; davon handelt die folgende Warnung.
+So sei der Mensch an seiner Seele bewahrt, wenn der Gast entlassen oder in ein Geflecht gebunden wird. Wer das Band ohne diesen Schutz löst, setzt die Seele einer Verwundung aus, die bleiben kann.
+
+Doch hüte man sich, der Träne mehr zuzutrauen, als ihr gegeben ist: Wird der Gast erschlagen, solange er noch gebunden ist, vermag sie den Menschen nicht zu retten.
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -1900,6 +2068,8 @@ Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage
 
 Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.
+
 # Hinweis: S04a · Warnung vor Tötung
 ID: hw-s04a
 Art: echt
@@ -1909,14 +2079,18 @@ Bedingung: Die Warnung in der alten Abhandlung lesen.
 Abschnitt: Warnung
 
 ## Inhalt
-Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.
+Wer den Gast erschlägt, solange dessen Band zum Menschen besteht, wendet sein Schwert gegen beide.
 
-Davor schützt auch die Träne nicht. Wird der Gast getötet, solange er noch an den Menschen gebunden ist, so stirbt der Mensch mit ihm, auch wenn die Träne bereitliegt.
+Denn alles, was der Gast genommen hat, kehrt auf einmal zurück. Der Leib vermag es nicht zu tragen; er vergeht im Licht.
+
+Darum sei es unmissverständlich vermerkt: Mit dem gebundenen Gast stirbt auch der Mensch. Selbst die bereitgelegte Träne der Gnade kann ihn davor nicht bewahren.
 
 ## Spielertext
-Erschlägt man den gebundenen Gast, so kehrt alles Genommene auf einmal zurück. Der lebende Leib vermag es nicht zu tragen und vergeht im Licht.
+Wer den Gast erschlägt, solange dessen Band zum Menschen besteht, wendet sein Schwert gegen beide.
 
-Davor schützt auch die Träne nicht. Wird der Gast getötet, solange er noch an den Menschen gebunden ist, so stirbt der Mensch mit ihm, auch wenn die Träne bereitliegt.
+Denn alles, was der Gast genommen hat, kehrt auf einmal zurück. Der Leib vermag es nicht zu tragen; er vergeht im Licht.
+
+Darum sei es unmissverständlich vermerkt: Mit dem gebundenen Gast stirbt auch der Mensch. Selbst die bereitgelegte Träne der Gnade kann ihn davor nicht bewahren.
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -1925,19 +2099,33 @@ Beschluss vom 17.12.2026: Die Träne schützt nicht, wenn das noch an Johanna ge
 
 Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.
+
 # Hinweis: S04b · Freiwillige Heimkehr
 ID: hw-s04b
 Art: echt
 Fundort: Überlieferung vom nächtlichen Gast
 Führt zu: Freiwilliges beiderseitiges Loslassen ermöglicht Heimkehr
 Bedingung: Den Abschnitt über das Loslassen lesen.
-Abschnitt: Vom Loslassen
+Abschnitt: Vom freiwilligen Scheiden
 
 ## Inhalt
-Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam. Doch lege die Träne bereit, damit das Ende des Bandes den Menschen nicht verwunde.
+Nicht jeder Gast muss gefangen werden, und nicht jedes Band endet durch Gewalt.
+
+Will der Mensch den Gast nicht länger bei sich halten und lässt auch der Gast aus eigenem Willen von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam.
+
+Keiner kann den Willen des anderen ersetzen. Beide müssen loslassen.
+
+Doch lege man zuvor die Träne bereit, wie es beschrieben steht, damit die Seele des Menschen beim Scheiden unversehrt bleibe.
 
 ## Spielertext
-Will der Mensch den Gast nicht länger halten und lässt auch der Gast von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam. Doch lege die Träne bereit, damit das Ende des Bandes den Menschen nicht verwunde.
+Nicht jeder Gast muss gefangen werden, und nicht jedes Band endet durch Gewalt.
+
+Will der Mensch den Gast nicht länger bei sich halten und lässt auch der Gast aus eigenem Willen von ihm ab, so endet sein Aufenthalt. Er kehrt dorthin zurück, woher er kam.
+
+Keiner kann den Willen des anderen ersetzen. Beide müssen loslassen.
+
+Doch lege man zuvor die Träne bereit, wie es beschrieben steht, damit die Seele des Menschen beim Scheiden unversehrt bleibe.
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
@@ -1946,46 +2134,50 @@ Kein zusätzliches Portal nötig. Loslassen muss beiderseitig sein.
 
 Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf.
+
 # Hinweis: S05 · Das alte Nachtgeflecht und sein Spruch
 ID: hw-s05
 Art: echt
 Fundort: Nachtgeflecht aus St. Severin
 Führt zu: Ein Nachtgeflecht kann das Wesen binden
 Bedingung: Im Bestand auf das Original und die zugehörige Ritualüberlieferung stoßen; Zugang plausibel begründen.
-Abschnitt: Anleitung und Wortlaut
+Abschnitt: Vom Nachtgeflecht
 
 ## Inhalt
-**Ausführung der alten Anleitung**
+Vom Nachtgeflecht
 
-Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten. Ohne sie trägt die gebundene Person beim Einschließen einen dauerhaften Schaden an der Seele davon. Den Gast zu töten, solange er noch gebunden ist, tötet auch den Menschen; davor schützt die Träne nicht.
+Zwei Menschen, die einander bereits verbunden sind, mögen dem Gast gemeinsam eine andere Bleibe bereiten. Sie sprechen die erste und die zweite Stimme im Wechsel; den Schluss sprechen sie zusammen.
 
-**Begleittext – Entwurf**
+Das Nachtgeflecht nimmt den Gast auf und hält ihn am Anhänger fest. Auch wer es fortträgt, trägt den Gast mit sich.
 
-Wo zwei einander nahestehen, mögen sie dem wandernden Gast gemeinsam eine andere Bleibe bereiten. So bewahrt der Anhänger ihren Schlaf. Was in ihm Aufnahme findet, bleibt an ihn gebunden.
+Bevor sie das Band lösen, liege die Träne der Gnade im selben Gemach wie der gebundene Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Ohne diesen Schutz bleibt beim Einschließen eine Verwundung seiner Seele zurück.
 
-**Wortlaut**
+Wer aber den noch gebundenen Gast erschlägt, tötet auch den Menschen. Davor schützt keine Träne.
 
-**Erste Stimme**
+Die beiden Stimmen
+
+Erste Stimme
 
 Was zwischen uns gewachsen ist,
 soll diesen Kreis bewahren.
 
-**Zweite Stimme**
+Zweite Stimme
 
 Was wir einander anvertrauten,
 soll seine Grenzen halten.
 
-**Erste Stimme**
+Erste Stimme
 
 Du, der du durch die Nächte gehst
 und eine Antwort suchst:
 
-**Zweite Stimme**
+Zweite Stimme
 
 Vernimm uns hier und kehre ein.
 Hier soll dein Wandern enden.
 
-**Gemeinsam**
+Gemeinsam
 
 Ein Lager zwischen Nacht und Traum
 sei dir gegeben.
@@ -1995,37 +2187,39 @@ Was jenseits dieses Kreises liegt,
 sei dir verschlossen.
 
 ## Spielertext
-**Ausführung der alten Anleitung**
+Vom Nachtgeflecht
 
-Zwei Menschen, zwischen denen bereits eine Beziehung besteht, sprechen die beiden Stimmen im Wechsel und den Schluss gemeinsam. Der Anhänger nimmt den Gast auf und hält ihn bei sich, auch wenn man ihn fortträgt. Vor der Entbindung liegt die Träne im selben Raum wie die gebundene Person auf dem Boden, eine beliebige Öffnung nach unten. Ohne sie trägt die gebundene Person beim Einschließen einen dauerhaften Schaden an der Seele davon. Den Gast zu töten, solange er noch gebunden ist, tötet auch den Menschen; davor schützt die Träne nicht.
+Zwei Menschen, die einander bereits verbunden sind, mögen dem Gast gemeinsam eine andere Bleibe bereiten. Sie sprechen die erste und die zweite Stimme im Wechsel; den Schluss sprechen sie zusammen.
 
-**Begleittext**
+Das Nachtgeflecht nimmt den Gast auf und hält ihn am Anhänger fest. Auch wer es fortträgt, trägt den Gast mit sich.
 
-Wo zwei einander nahestehen, mögen sie dem wandernden Gast gemeinsam eine andere Bleibe bereiten. So bewahrt der Anhänger ihren Schlaf. Was in ihm Aufnahme findet, bleibt an ihn gebunden.
+Bevor sie das Band lösen, liege die Träne der Gnade im selben Gemach wie der gebundene Mensch, auf dem Boden, eine ihrer beiden Öffnungen nach unten. Ohne diesen Schutz bleibt beim Einschließen eine Verwundung seiner Seele zurück.
 
-**Wortlaut**
+Wer aber den noch gebundenen Gast erschlägt, tötet auch den Menschen. Davor schützt keine Träne.
 
-**Erste Stimme**
+Die beiden Stimmen
+
+Erste Stimme
 
 Was zwischen uns gewachsen ist,
 soll diesen Kreis bewahren.
 
-**Zweite Stimme**
+Zweite Stimme
 
 Was wir einander anvertrauten,
 soll seine Grenzen halten.
 
-**Erste Stimme**
+Erste Stimme
 
 Du, der du durch die Nächte gehst
 und eine Antwort suchst:
 
-**Zweite Stimme**
+Zweite Stimme
 
 Vernimm uns hier und kehre ein.
 Hier soll dein Wandern enden.
 
-**Gemeinsam**
+Gemeinsam
 
 Ein Lager zwischen Nacht und Traum
 sei dir gegeben.
@@ -2045,24 +2239,36 @@ Warnung am 17.12.2026 in den lesbaren Fundtext übernommen (Issue #13, Grundlage
 
 Spielerfelder am 17.12.2026 von Claude als Entwurf vorbereitet (Issue #15, F19); nur vorhandener Inhalt, keine Freigabe. Endgültige F11-Durchsicht offen.
 
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Ritualwortlaut zeichengleich mit der bisherigen Fassung (maschinell verglichen).
+
 # Hinweis: S06 · Jüngere naturkundliche Schrift
 ID: hw-s06
 Art: echt
 Fundort: Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen
 Führt zu: Prof. Dr. von Falkenried kennt Schutzüberlieferungen
 Bedingung: Die modernere Schrift zwischen den alten Beständen lesen.
+Abschnitt: Naturkundliche Bemerkungen
 
 ## Inhalt
-**Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen**
+Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen
 Prof. Dr. von Falkenried
 Wien XIII., Gloriettegasse 21
 
-Die als „Tränen der Gnade“ bezeichneten Gegenstände sind röhrenförmige natürliche Glasbildungen. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre überlieferte Verwendung verdient eine gesonderte Prüfung.
+Unter dem Namen »Tränen der Gnade« werden röhrenförmige natürliche Glasbildungen beschrieben. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre äußere Beschaffenheit und die überlieferte Verwendung verdienen eine gesonderte Untersuchung.
+
+## Spielertext
+Naturkundliche Bemerkungen zu überlieferten Schutzhandlungen
+Prof. Dr. von Falkenried
+Wien XIII., Gloriettegasse 21
+
+Unter dem Namen »Tränen der Gnade« werden röhrenförmige natürliche Glasbildungen beschrieben. Für die hier behandelten Stücke wird die Bezeichnung Konjunktionsfulgurit verwendet. Ihre äußere Beschaffenheit und die überlieferte Verwendung verdienen eine gesonderte Untersuchung.
 
 ## Notizen
 Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Fachliche Ansprechperson; kein Schuldeingeständnis. Zeichnung kann Heller gezeigt werden.
+
+Schlussredaktion 18.12.2026 (Issue #26): Text aus der redaktionellen Fassung von ChatGPT/Codex übernommen, von Claude gegen SPIELLOGIK und Beschlüsse geprüft. Keine neue Weltregel, keine neue Quelle. Vorherige Fassung im Git-Verlauf. Spielerfelder neu am vorhandenen Gegenstand obj-schrift.
 
 # Hinweis: S07 · Konrad empfiehlt Heller
 ID: hw-s07

@@ -1,3 +1,5 @@
+> **Ersetzt am 18.12.2026 (Issue #26):** Der gültige Spielertext steht in kampagne/wien-1898.json (hw-f06). Diese Datei bleibt als Entwurfsverlauf erhalten.
+
 # Entwurf · Versuchsakte zu den Geschwistern (F17)
 
 > **Redaktioneller Entwurf zur Durchsicht durch Nico/Codex.** Nicht freigegeben und nicht in die App übernommen. Erstellt von Claude am 17.12.2026 (Issue #14). Gehört zu Hinweis **hw-f06** am Gegenstand **obj-versuch** (Fundort raum-falkenried-labor), Hauptzuordnung **er-angebot** unverändert. Die SL-Auswertung in hw-f06 bleibt bis zur Übernahme bestehen.

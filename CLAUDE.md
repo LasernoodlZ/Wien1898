@@ -21,4 +21,4 @@ Karte und manuell platzierte Symbole, Spielerinventar, getrennte Freigaben, Tage
 
 ## Falkenrieds Verschweigen (vormals kritischer Konflikt)
 
-Der Beschluss aus app/docs/auftraege/wien-fall-2026-12-16.md ist seit 17.12.2026 in kampagne/wien-1898.json abgeglichen (F04 erledigt). Datum, Versuchstechnik und endgültiger Handout-Wortlaut (F17) bleiben offen.
+Der Beschluss aus app/docs/auftraege/wien-fall-2026-12-16.md ist seit 17.12.2026 in kampagne/wien-1898.json abgeglichen (F04 erledigt). Datum und Versuchstechnik bleiben offen. Der Handout-Wortlaut von F06 ist seit 18.12.2026 übernommen (F17 erledigt, Issue #26).
