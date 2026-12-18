@@ -156,7 +156,7 @@ Ab Rabenau die Texte gemeinsam bestätigen: Rabenau, St. Severin, Heller, Falken
 
 **Bezug:** `ort-rabenau`, `ort-kirche`, `ort-heller`, `ort-falkenried`, `ort-land`
 
-**Nachweis:** 17.12.2026, Claude (Issue #21): Rabenau, St. Severin, Heller, Falkenried und Großelternhaus nach Nicos Abschlussbeschlüssen angepasst (Zugang, Wissensgrenzen, Abschrift, Szenenregel). Einzeltexte tragen weiter den Vermerk „Entwurf zur gemeinsamen Durchsicht“; die Wort-für-Wort-Bestätigung durch Nico steht aus.
+**Nachweis:** 17.12.2026, Claude (Issue #21): Rabenau, St. Severin, Heller, Falkenried und Großelternhaus nach Nicos Abschlussbeschlüssen angepasst (Zugang, Wissensgrenzen, Abschrift, Szenenregel). Einzeltexte tragen weiter den Vermerk „Entwurf zur gemeinsamen Durchsicht“; die Wort-für-Wort-Bestätigung durch Nico steht aus. 18.12.2026, Claude (Issue #26): Überlieferungen und Falkenried-Dokumente redaktionell überarbeitet (S02–S06, H03, F03–F06), siehe session/SCHLUSSREDAKTION-UEBERLIEFERUNGEN-2026-12-18.md. Noch nicht für alle späteren Schauplätze vollständig durchgesehen.
 
 ## F12 · Finalbegegnung und drei Ausgänge vorbereiten
 
@@ -226,7 +226,7 @@ Auf einer Testkopie prüfen, dann vor dem Spiel sichern und gewünschten Anfang 
 
 ## F17 · F06 als lesbares Handout ausformulieren
 
-- [ ] **P1 · Inhalt · in_arbeit**
+- [x] **P1 · Inhalt · erledigt**
 
 Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erstellen; tatsächliche Belege von SL-Wahrheit trennen.
 
@@ -236,7 +236,7 @@ Nach Quellenabgleich aus den Versuchsunterlagen einen konkreten Spielertext erst
 
 **Bezug:** `hw-f06`, `obj-versuch`
 
-**Nachweis:** 17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06. 17.12.2026, Claude (Issue #21): Abgrenzung ergänzt; Entwurf gilt nur für das zurückgehaltene Original. Freiwillig herausgegebene geschwärzte Abschrift ist als obj-abschrift/hw-f10 umgesetzt.
+**Nachweis:** 17.12.2026, Claude (Issue #14): Vollständiger Handoutentwurf mit Rückverfolgung jeder Aussage in session/entwuerfe/F17-versuchsakte.md. Keine Versuchstechnik, Daten oder neuen Motive. Bleibt in_arbeit bis zur Durchsicht durch Nico/Codex und Übernahme als spielertext an hw-f06. 17.12.2026, Claude (Issue #21): Abgrenzung ergänzt; Entwurf gilt nur für das zurückgehaltene Original. Freiwillig herausgegebene geschwärzte Abschrift ist als obj-abschrift/hw-f10 umgesetzt. 18.12.2026, Claude (Issue #26): Spielertext von hw-f06 als privater Notizzettel aus der Schlussredaktion übernommen; SL-Auswertung nach notizen verschoben; verrät nur Beschlossenes, kein Datum und keine Technik. F10 unverändert. Ersetzt den Entwurf session/entwuerfe/F17-versuchsakte.md.
 
 ## F18 · F09 Bibliothekswegweiser fertigstellen
 
@@ -264,7 +264,7 @@ Spielername, Beschreibung und nötige Abschnitte für Kalender, Nachricht, Heft 
 
 **Bezug:** `obj-kal-emil`, `obj-berta`, `obj-heft`, `obj-kal-hanna`, `obj-alt`, `obj-nacht-kirche`
 
-**Nachweis:** 17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11. 17.12.2026, Claude (Issue #21): obj-abschrift, obj-nacht-prof und obj-bibkarte mit Spielerfeldern ergänzt; Positivlisten-Simulation ohne Geheimtextlecks (11 Fundstücke). Blocker weiterhin nur F11.
+**Nachweis:** 17.12.2026, Claude (Issue #15): Spielerfelder für obj-kal-emil, obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-nacht-kirche (und obj-herkunft aus F07) vorbereitet; Übersicht session/entwuerfe/F19-inventar.md. Spielertext von hw-b03/hw-k04 bewusst leer, bis Kalenderdaten entschieden sind. Positivlisten-Simulation ohne Geheimtextlecks. Bleibt in_arbeit bis F11-Durchsicht. Keine Freigaben. 17.12.2026, Claude (Issue #19): B03/K04 datiert und Spielertexte gefüllt; einziger Blocker ist F11. 17.12.2026, Claude (Issue #21): obj-abschrift, obj-nacht-prof und obj-bibkarte mit Spielerfeldern ergänzt; Positivlisten-Simulation ohne Geheimtextlecks (11 Fundstücke). Blocker weiterhin nur F11. 18.12.2026, Claude (Issue #26): Spielerfelder ergänzt für S06, F04, F05, F06, A03, A05, H02, F07; Markdown aus allen Spielertexten entfernt. Ob alle am Abend genutzten Fundstücke abgedeckt sind, ist am Gerät noch zu prüfen.
 
 ## F20 · Veraltete App-Aussagen in Abenteuertexten korrigieren
 

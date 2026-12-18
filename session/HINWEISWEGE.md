@@ -34,6 +34,8 @@ Das ist sachlich brauchbare Unterweisung, kein Eingeständnis des Transfers. Nac
 
 **Beschluss Nico, 17.12.2026 (Issue #17):** Bei Hellers Träne liegt eine alte Herkunftsnotiz aus einem Nachlass (Gegenstand obj-herkunft, Hinweis hw-h03 → er-heimkehr). Zugang beim Betrachten oder Besprechen der Glasröhre; kein Kauf, kein Geheimwort, kein Suchrätsel. Heller hält den Inhalt für Volksglauben und kennt keine übernatürliche Wirkung. H01 bleibt Materialbestimmung, H02 Beschaffbarkeit.
 
+Seit der Schlussredaktion vom 18.12.2026 (Issue #26) gilt der Wortlaut in kampagne/wien-1898.json (hw-h03). Freigegebene Erstfassung vom 17.12.2026:
+
 > Man hielt zunächst den gläsernen Anhänger für notwendig. Doch der Mensch wollte seinen Gast nicht länger halten, und auch der Gast ließ von ihm ab. Ohne Gefangenschaft kehrte er heim. Die Träne lag bereit, damit die Trennung dem Menschen nicht schade.
 
 ## Ersetzter Vorschlag · Bibliothek Falkenried (historisch)
