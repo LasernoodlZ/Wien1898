@@ -2342,3 +2342,52 @@ Entwurf zur gemeinsamen Durchsicht; noch nicht einzeln redaktionell bestätigt.
 
 Erfolg hängt von Interaktion ab. Mit Träne sichere Heimkehr; freiwilliges Lösen bewirkt Rückkehr selbst. Keine automatisierte Überreden-Siegbedingung.
 
+<a id="hw-einladung-leitner"></a>
+
+## Einladung der Familie Leitner · Brief
+
+ID: `hw-einladung-leitner` · übergeordnet: –
+
+### art
+
+echt
+
+### fundort
+
+obj-einladung-leitner
+
+### bedingung
+
+Wird jeder Figur am Spielmorgen persönlich überbracht (Einstieg).
+
+### inhalt
+
+Marianne und Leopold Leitner bitten dringend darum, noch heute Vormittag zu ihnen zu kommen. Worum es geht, wollen sie persönlich erzählen.
+
+### abschnitt
+
+Brief
+
+### spielertext
+
+Liebe Freunde,
+
+bitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.
+
+Eine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.
+
+Wir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.
+
+In herzlicher Verbundenheit
+Marianne und Leopold Leitner
+
+### einstieg
+
+```json
+true
+```
+
+### notizen
+
+Erzählerischer Auftakt ohne eigene Erkenntnis und ohne versteckten Zusatzhinweis (Issue #27). Wortlaut von Nico am 18.12.2026 angenommen; ersetzt den früheren Vorschlag in session/EINSTIEG.md.
+

@@ -1,5 +1,25 @@
 # Änderungen
 
+## 18.12.2026 · Einstieg, Spieler-Titelbild und Leitner-Einladung (Issue #27)
+
+**Inhalt** (kampagne/wien-1898.json, rev 105):
+- Angenommener Vorlesetext und Ablauf des Einstiegs im Überblick.
+- Öffentlicher Spielertitel „Wien 1898 · Der Fall Leitner · 17. Oktober 1898“.
+- Neu: obj-einladung-leitner mit dem Abschnitt „Brief“ (hw-einladung-leitner) im exakten Wortlaut. Rabenau-Einladung unverändert.
+- session/EINSTIEG.md verweist nur noch auf diese eine Quelle.
+
+**App:**
+- Neue Ansicht **Einstieg** (Seitenleiste, Überblick, Sitzungskopf) mit drei Aktionen:
+  - „Spielertitel zeigen“
+  - „Einladung der Familie Leitner zeigen“: gibt genau Gegenstand und Brief frei und öffnet ihn
+  - „Zur Sitzung“: setzt die laufende Sitzung fort, legt nur ohne Sitzung die erste an
+- Öffnen der Ansicht ändert nichts am Spielstand.
+- Spielerfenster: neues Titelbild in Elfenbein, Anthrazit und Bordeaux mit lokalen Schriften.
+- Die Spielleitung kann das Spielerfenster umschalten (Titel, Karte, Fundstücke), auch aus „Sitzung leiten“. Gespeichert als `state.anzeige`, getrennt von den Freigaben. Neue Positivliste `GET /api/spieler/anzeige/:id`.
+- Handout-Abschnitte erscheinen als schlichte Papierkarte in Vollkorn. Ohne Illustration steht nur ein kleines Symbol über dem Text.
+- Neues Feld „Zum Einstieg zeigen“ an Hinweisen. Fünf neue Überblicksfelder, auch im Markdown-Format.
+- Tests: app/test/einstieg.test.js (6 neue Tests, 84 insgesamt).
+
 ## 18.12.2026 · Mac-App auf Repository-Inhalt aktualisiert
 
 - Über die Aktualisierungsfunktion der App übernommen: 4 neue und 72 geänderte Einträge sowie der Überblick. 0 Konflikte, 0 Löschungen. Spielstand, Sitzung und Markerpositionen bleiben erhalten.

@@ -533,3 +533,27 @@ Karteikarte
 
 Eine gewöhnliche Karteikarte aus einem Bestandsverzeichnis.
 
+<a id="obj-einladung-leitner"></a>
+
+## Einladung der Familie Leitner (Auftrag am Spielmorgen)
+
+ID: `obj-einladung-leitner` · übergeordnet: –
+
+### beschreibung
+
+Die Einladung zum Auftrag am Montagmorgen, 17. Oktober 1898. Jede der fünf Figuren erhält sie persönlich überbracht. Sie nennt bewusst weder Emils Tod noch Johannas Verschwinden; das erfahren die Figuren erst im Gespräch, wenn alle fünf da sind.
+
+Nicht verwechseln mit der früheren Rabenau-Einladung an Emil (obj-einladung). Kein Zusammenhang, keine Verbindung zu Rabenau.
+
+### spielername
+
+Einladung der Familie Leitner
+
+### spielertext
+
+Eine persönlich überbrachte Einladung von Marianne und Leopold Leitner.
+
+### notizen
+
+Wortlaut von Nico am 18.12.2026 angenommen (Issue #27, Abschnitt F). Einziger maßgeblicher Text: Abschnitt [[Einladung der Familie Leitner · Brief]]. Keine eigene Illustration; das Spielerfenster zeigt den Brief als schlichte Papierkarte. Freigabe nur über „Einladung der Familie Leitner zeigen“ in der Einstiegsansicht oder von Hand.
+

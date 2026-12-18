@@ -330,6 +330,22 @@ function patchState(a, body) {
     if (body.karte && !a.entries.some(e => e.id === body.karte && e.type === 'karte')) throw invalid('Unbekannte Karte.');
     if (body.karte) a.state.karte = body.karte; else delete a.state.karte;
   }
+  // Präsentation im Spielerfenster: nur auf ausdrückliche Aktion. Gibt selbst nichts frei; ein Fundstück
+  // erscheint nur, wenn es (auch in derselben Anfrage) freigegeben ist. n zählt jede Aktion, damit das
+  // Fenster auch bei gleichem Modus erneut wechselt.
+  if ('anzeige' in body) {
+    const v = body.anzeige;
+    if (v === null) delete a.state.anzeige;
+    else {
+      if (!v || typeof v !== 'object' || !SCHEMA.SHOW_MODES.includes(v.modus)) throw invalid('Unbekannte Anzeige im Spielerfenster.');
+      const next = { modus: v.modus, n: ((a.state.anzeige && Number.isInteger(a.state.anzeige.n)) ? a.state.anzeige.n : 0) + 1 };
+      if (v.modus === 'fundstueck') {
+        if (!a.entries.some(e => e.id === v.fundstueck && e.type === 'gegenstand')) throw invalid('Unbekannter Gegenstand für die Anzeige.');
+        next.fundstueck = v.fundstueck;
+      }
+      a.state.anzeige = next;
+    }
+  }
   return { state: a.state };
 }
 
@@ -486,6 +502,13 @@ async function api(req, res, parts) {
     const a = store.get(parts[2]);
     if (!a) return send(res, 404, { error: 'Abenteuer nicht gefunden' });
     return send(res, 200, REL.playerItems(a));
+  }
+
+  // Spielerfenster: was gerade präsentiert wird (Modus, öffentlicher Titel, öffentlicher Schlüssel des Fundstücks)
+  if (parts[0] === 'spieler' && parts[1] === 'anzeige' && m === 'GET') {
+    const a = store.get(parts[2]);
+    if (!a) return send(res, 404, { error: 'Abenteuer nicht gefunden' });
+    return send(res, 200, REL.playerShow(a));
   }
 
   if (parts[0] !== 'adventures') return send(res, 404, { error: 'Unbekannt' });

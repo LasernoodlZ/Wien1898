@@ -30,7 +30,8 @@ Stand: 16.12.2026, Datenformat 2.
                        sichtbar: { <markierungsId>: true },        // nur bei Karten
                        inventar: true,                              // nur bei Gegenständen: im Spielerfenster unter „Fundstücke“
                        handout: true,                               // nur bei Hinweisen: Abschnitt des Fundstücks freigegeben
-                       ereignis: 'faellig'|'zurueckgestellt'|'mitgeteilt'|'entfaellt' } }  // nur bei Ereignissen
+                       ereignis: 'faellig'|'zurueckgestellt'|'mitgeteilt'|'entfaellt' } },  // nur bei Ereignissen
+    anzeige: { modus: 'titel'|'karte'|'fundstuecke'|'fundstueck', fundstueck?: <gegenstandId>, n: 3 }  // Präsentation im Spielerfenster
   }
 }
 ```
@@ -257,6 +258,35 @@ Bedienung für die Spielleitung:
 - **Sitzung leiten**: In „Gegenstände“ des aktuellen Schauplatzes steht „Ins Inventar“ bzw. „✓ im Inventar“. An Hinweisen, deren Quelle ein Gegenstand ist, steht „Handout freigeben“ bzw. „✓ Handout sichtbar“.
 - Ist der Gegenstand noch verborgen, bietet die Rückfrage an, ihn mit freizugeben. Ohne öffentlichen Namen wird nichts freigegeben.
 - Speichern läuft über die bestehende Spielstand-Schnittstelle; Fehler werden gemeldet und zurückgenommen.
+
+### Einstieg und Präsentation im Spielerfenster (Issue #27)
+
+Inhalt (Überblick, im Markdown-Export enthalten):
+- `overview.einstiegstext` „Vorlesetext zum Einstieg“ (Art `read`) und `overview.einstiegsablauf` „Ablauf des Einstiegs“ (`md`): nur für die Spielleitung. Sie erscheinen in der Ansicht **Einstieg** (`#/a/<id>/einstieg`), nicht in den Kästen des Überblicks.
+- `overview.spielertitel`, `spieleruntertitel`, `spielerdatum`: die einzigen öffentlichen Angaben des Titelbilds. Ohne Spielertitel gilt der Titel des Abenteuers.
+- `hinweis.f.einstieg = true` „Zum Einstieg zeigen“: Die Einstiegsansicht bietet dafür eine eigene Aktion an. Ein solcher Hinweis braucht keine Erkenntnis; der Vorbereitungscheck meldet ihn nicht.
+
+Spielstand `state.anzeige`: die letzte ausdrückliche Präsentationsaktion der Spielleitung.
+- Gesetzt über `PATCH …/state { anzeige: { modus, fundstueck? } }`, gelöscht mit `anzeige: null`.
+- Der Server zählt `n` bei jeder Aktion hoch. Das Spielerfenster wechselt nur, wenn sich `n` ändert. Danach können die Spieler selbst zwischen Karte und Fundstücken wechseln. Nach dem Neuladen bleibt die zuletzt gewählte Ansicht.
+- Die Anzeige gibt nie etwas frei. Ein Fundstück öffnet sich nur, wenn es sichtbar ist, sonst zeigt das Fenster das Inventar.
+- „Einladung zeigen“ schickt die Freigaben (`inventar`, `handout`) und die Anzeige in **einer** Anfrage. Andere Freigaben bleiben unverändert.
+- Öffnen der Einstiegsansicht und „Zur Sitzung“ ändern weder Spielstand noch Sitzungen.
+- „Zur Sitzung“ setzt die aktive Sitzung fort und legt nur dann eine an, wenn es noch keine gibt.
+- Import: unbekannte Modi und Verweise auf Nicht-Gegenstände werden als Korrektur entfernt. Aktualisieren und „Spielstand zurücksetzen“ verhalten sich wie beim übrigen Spielstand.
+
+`GET /api/spieler/anzeige/:abenteuer` liefert über eine Positivliste (`REL.playerShow`) nur:
+- `{ modus, n }`
+- bei `titel` zusätzlich `titel: { titel, untertitel, datum }`
+- bei `fundstueck` zusätzlich den öffentlichen Schlüssel des Fundstücks
+
+Vorlesetext, Ablauf, Aufhänger und andere Überblicksfelder werden nie übertragen.
+
+Darstellung:
+- Das Titelbild steht in `karte.html`: Elfenbein, Anthrazit, Bordeaux und Kupfer, Cormorant Garamond und Vollkorn, nur lokale Schriften.
+- Handout-Abschnitte sind schlichte Papierkarten (`fundstuecke.css`).
+
+Getestet in `test/einstieg.test.js`.
 
 ### Bilder
 

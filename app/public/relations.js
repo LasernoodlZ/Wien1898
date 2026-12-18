@@ -287,7 +287,8 @@
     for (const e of entries) {
       if (e.type === 'hinweis') {
         if (!idx.byId.get(e.f.fundort)) out.problems.push({ kind: 'hw-ohne-fundort', e });
-        if (e.f.art !== 'falsche Fährte' && !idx.byId.get(e.f.erkenntnis)) out.problems.push({ kind: 'hw-ohne-erkenntnis', e });
+        // Erzählerischer Auftakt (Zum Einstieg zeigen) braucht keine Erkenntnis
+        if (e.f.art !== 'falsche Fährte' && e.f.einstieg !== true && !idx.byId.get(e.f.erkenntnis)) out.problems.push({ kind: 'hw-ohne-erkenntnis', e });
         const list = ph(e.f.spielertext);
         if (list.length) out.open.push({ kind: 'platzhalter', e, list });
       }
@@ -380,6 +381,37 @@
     };
   }
 
+  // ---------- Präsentation im Spielerfenster ----------
+  // state.anzeige = { modus, fundstueck?, n }. n zählt jede ausdrückliche Präsentationsaktion der Spielleitung;
+  // das Spielerfenster wechselt nur, wenn sich n ändert. Sonst bleibt die Ansicht, die die Spieler gewählt haben.
+  function showState(adv) {
+    const s = adv && adv.state && adv.state.anzeige;
+    return s && typeof s === 'object' && SCHEMA.SHOW_MODES.includes(s.modus) ? s : null;
+  }
+  // Öffentlicher Titel: nur diese drei Angaben aus dem Überblick (nie Aufhänger, Wahrheit, Einstiegstext …)
+  function playerTitle(adv) {
+    const o = (adv && adv.overview) || {};
+    return { titel: pubText(o.spielertitel) || pubText(adv && adv.title), untertitel: pubText(o.spieleruntertitel), datum: pubText(o.spielerdatum) };
+  }
+  // Was das Spielerfenster über die Präsentation erfährt – ausschließlich diese Felder (Positivliste).
+  // Ein Fundstück wird nur genannt, wenn es sichtbar ist; sonst zeigt das Fenster das Inventar.
+  function playerShow(adv) {
+    const s = showState(adv);
+    if (!s) return { modus: null, n: 0 };
+    const out = { modus: s.modus, n: Number.isInteger(s.n) ? s.n : 0 };
+    if (s.modus === 'titel') out.titel = playerTitle(adv);
+    if (s.modus === 'fundstueck') {
+      const g = adv.entries.find(e => e.id === s.fundstueck);
+      if (itemShown(adv, g)) out.fundstueck = publicKey(g.id); else out.modus = 'fundstuecke';
+    }
+    return out;
+  }
+  // Hinweise, die in der Einstiegsansicht als eigene Aktion angeboten werden (mit Gegenstand und Spielertext)
+  function introHints(adv) {
+    return sortSiblings(((adv && adv.entries) || []).filter(h => h.type === 'hinweis' && h.f.einstieg === true && pubText(h.f.spielertext)
+      && adv.entries.some(g => g.id === h.f.fundort && g.type === 'gegenstand')));
+  }
+
   // ---------- Ereignisse ----------
   // Position einer Tageszeit in der Reihenfolge des Abenteuers (-1 = unbekannt / „egal“)
   function phaseIndex(adv, name) {
@@ -422,6 +454,7 @@
     phaseIndex, eventReached, eventStatus, eventsOf, eventsDueAt, eventHints,
     markerShown, markerPlaced, markerName, shownMap, playerMap,
     itemSections, itemPublic, itemShown, sectionShown, playerItems, publicKey,
+    showState, playerTitle, playerShow, introHints,
     norm, aliasesOf, label, sortSiblings, createIndex, resolve, childrenOf, ancestors, descendants, rootPlace,
     st, hintState, understood, clockStand, currentTime, times, timedLines, schedule, locationAt,
     placeOverview, insightSources, insightCheck, prepCheck, PLACE

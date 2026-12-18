@@ -254,6 +254,17 @@
       }
       if (Object.keys(v).length) a.state.entries[id] = v;
     }
+    // Präsentation im Spielerfenster: nur bekannte Modi, ein Fundstück nur als vorhandener Gegenstand
+    if ('anzeige' in a.state) {
+      const v = a.state.anzeige;
+      const ok = v && typeof v === 'object' && SCHEMA.SHOW_MODES.includes(v.modus);
+      if (!ok) { if (v !== null && v !== undefined) add('korrektur', 'Spielstand: unbekannte Anzeige im Spielerfenster – entfernt.'); delete a.state.anzeige; }
+      else {
+        const g = v.modus === 'fundstueck' ? byId.get(mapId(v.fundstueck)) : null;
+        if (v.modus === 'fundstueck' && (!g || g.type !== 'gegenstand')) { add('korrektur', 'Spielstand: Anzeige verweist auf keinen Gegenstand – entfernt.'); delete a.state.anzeige; }
+        else a.state.anzeige = { modus: v.modus, n: Number.isInteger(v.n) && v.n >= 0 ? v.n : 0, ...(g ? { fundstueck: g.id } : {}) };
+      }
+    }
     const sids = new Set();
     a.sessions = a.sessions.filter((s, i) => {
       if (!s || typeof s !== 'object') { add('korrektur', `Sitzung Nr. ${i + 1} ist unlesbar und wird nicht übernommen.`); return false; }

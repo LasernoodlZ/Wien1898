@@ -34,7 +34,12 @@
         ['Wahrheit', 'wahrheit', 'Was wirklich geschah', 'Hintergrund', 'Die Wahrheit', 'Geheimnis', 'Hintergrund für die Spielleitung'],
         ['Verlauf', 'verlauf', 'Grober Verlauf', 'Ablauf', 'Handlung', 'Überblick'],
         ['Enden', 'enden', 'Mögliche Enden', 'Ende', 'Ausgang', 'Ausgänge', 'Auflösung'],
-        NOTES
+        NOTES,
+        ['Vorlesetext zum Einstieg', 'einstiegstext', 'Einstiegstext', 'Einleitung zum Vorlesen'],
+        ['Ablauf des Einstiegs', 'einstiegsablauf', 'Einstiegsablauf'],
+        ['Titel für die Spieler', 'spielertitel', 'Spielertitel'],
+        ['Untertitel für die Spieler', 'spieleruntertitel', 'Spieleruntertitel'],
+        ['Datum für die Spieler', 'spielerdatum', 'Spielerdatum']
       ]
     },
     kapitel: {
@@ -125,6 +130,7 @@
         ['Inhalt', 'inhalt', 'Was die Spieler erfahren', 'Text', 'Beschreibung'],
         ['Abschnitt', 'abschnitt', 'Abschnitt im Fundstück', 'Seite'],
         ['Spielertext', 'spielertext', 'Text für die Spieler', 'Handout', 'Handouttext'],
+        ['Zum Einstieg zeigen', 'einstieg', 'Einstieg zeigen', 'Einstiegshandout'],
         NOTES
       ]
     },

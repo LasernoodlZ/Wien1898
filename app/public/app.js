@@ -567,6 +567,7 @@
            <button class="add" data-act="newEntry" data-type="${sub.type}" title="${esc(T[sub.type].label)} anlegen" aria-label="${esc(T[sub.type].label)} anlegen">+</button>`;
       h += `<div class="sb-fix">
         <a class="nav-item ${r.view === 'overview' ? 'active' : ''}" href="#/a/${a.id}">Überblick</a>
+        ${hasIntro() ? `<a class="nav-item ${r.view === 'einstieg' ? 'active' : ''}" href="#/a/${a.id}/einstieg">Einstieg</a>` : ''}
         <a class="nav-item lead ${r.view === 's' ? 'active' : ''}" href="#/a/${a.id}/s">Sitzung leiten${cur ? ` <span class="muted">· ${esc(String(cur.nr || ''))}</span>` : ''}</a>
         <div class="sb-tabs" role="tablist" aria-label="Bereiche">${NAV.map(t => `<button role="tab" class="sbt ${t === tab ? 'on' : ''}" aria-selected="${t === tab}" data-act="navTab" data-tab="${t.k}">${t.label}${t.k === 'handlung' && due ? dueDot : ''}</button>`).join('')}</div>
         <div class="sb-subs" role="tablist" aria-label="${esc(tab.label)}">${tab.subs.map(s => `<button role="tab" class="sbs ${s === sub ? 'on' : ''}" aria-selected="${s === sub}" data-act="navSub" data-sub="${s.k}"><span class="sl">${esc(s.label)}</span> <span class="cnt">${count(s) || ''}</span>${s.type === 'ereignis' && due ? dueDot : ''}</button>`).join('')}</div>
@@ -610,6 +611,7 @@
       h = e ? `<article class="page ${e.type === 'karte' ? 'mappage' : ''}">${viewEntry(e)}</article>` : `<div class="page"><p class="muted">Dieser Eintrag existiert nicht mehr.</p></div>`;
     }
     else if (S.route.view === 's') h = viewSession();
+    else if (S.route.view === 'einstieg') h = viewIntro();
     else if (S.route.view === 't') h = viewList(S.route.id);
     else h = viewOverview();
     m.innerHTML = h;
@@ -647,7 +649,7 @@
   // gegliedert und einklappbar, am Ende der Vorbereitungscheck nach Gewicht.
   function viewOverview() {
     const a = S.adv, o = a.overview;
-    const facts = SCHEMA.overviewFields.filter(f => f.kind === 'text' && o[f.key]);
+    const facts = SCHEMA.overviewFields.filter(f => f.kind === 'text' && !f.intro && o[f.key]);
     const s = activeSession();
     const scene = s && byId(s.szene);
     const chk = prepData();
@@ -667,6 +669,9 @@
         </div>
       </header>
       <div class="starts">
+        ${hasIntro() ? `<a class="start-c" href="#/a/${a.id}/einstieg">
+          <b>Einstieg vorlesen</b>
+          <span>Vorlesetext, Ablauf, Spielertitel${REL.introHints(a).length ? ' und ' + esc(REL.introHints(a).map(x => pubTxt((byId(x.f.fundort) || { f: {} }).f.spielername)).join(', ')) : ''}</span></a>` : ''}
         <a class="start-c main" href="#/a/${a.id}/s">
           <b>${s ? `${esc(sessionName(s))} fortsetzen` : 'Erste Sitzung beginnen'}</b>
           <span>${s ? `${scene ? esc(entryLabel(scene)) : 'noch kein Schauplatz'} · ${nowTime() ? esc(nowTime()) : 'Tageszeit egal'}` : 'Szene, Mitschrift und Freigaben an einem Ort'}</span></a>
@@ -681,7 +686,7 @@
     let any = false;
     const openDef = { aufhaenger: true, wahrheit: true, verlauf: true };
     for (const f of SCHEMA.overviewFields) {
-      if (f.kind !== 'md' || !o[f.key]) continue;
+      if (f.kind !== 'md' || f.intro || !o[f.key]) continue;
       any = true;
       const open = ls.get('sl.ovfold.' + f.key, !!openDef[f.key]);
       h += `<details class="ovfold ${f.secret ? 'secret' : ''}" data-ovfold="${f.key}" ${open ? 'open' : ''}><summary><span class="fold-l">${esc(f.label)}</span>${f.secret ? ' <span class="tag secretk">nur für dich</span>' : ''}</summary><div class="md">${md(o[f.key])}</div></details>`;
@@ -1785,6 +1790,85 @@
     el.textContent = `${n} fällige Erinnerung${n > 1 ? 'en' : ''} · Sitzung leiten`;
   }
 
+  // ---------------- Einstieg ----------------
+  // Vorlesetext und Ablauf nur für die Spielleitung. Öffnen und Lesen ändern nichts: kein Spielstand, keine Freigabe,
+  // keine Sitzung, keine Tageszeit. Nur die Knöpfe wechseln das Spielerfenster bzw. geben die Einladung frei.
+  const hasIntro = () => !!(S.adv && (pubTxt(S.adv.overview.einstiegstext) || REL.introHints(S.adv).length));
+  const SHOW_LABEL = { titel: 'das Titelbild', karte: 'die Karte', fundstuecke: 'die Fundstücke', fundstueck: 'ein Fundstück' };
+  async function setShow(anzeige, entries) {
+    const before = clone(S.adv.state);
+    try {
+      const r = await api('PATCH', `adventures/${S.adv.id}/state`, { anzeige, ...(entries ? { entries } : {}) });
+      S.adv.rev = r.rev; S.adv.state = r.state;
+    } catch (err) {
+      S.adv.state = before;
+      toast('Spielerfenster nicht umgeschaltet: ' + esc(err.message), 'bad');
+      render();
+      throw err;
+    }
+    render();
+  }
+  // Umschalter für das Spielerfenster (Einstieg und Sitzung). Zeigt die letzte Aktion der Spielleitung –
+  // die Spieler können danach selbst zwischen Karte und Fundstücken wechseln.
+  function showCtl() {
+    const st = REL.showState(S.adv), m = st ? (st.modus === 'fundstueck' ? 'fundstuecke' : st.modus) : null;
+    const b = (k, label, tip) => `<button class="${m === k ? 'on' : ''}" data-act="showMode" data-m="${k}" aria-pressed="${m === k}" title="${esc(tip)}">${label}</button>`;
+    return `<span class="showctl" role="group" aria-label="Spielerfenster umschalten"><span class="lbl">Spieler</span>${b('titel', 'Titel', 'Titelbild mit öffentlichem Titel und Datum zeigen – gibt nichts frei')}${b('karte', 'Karte', 'Spielerfenster auf die Karte schalten – gibt nichts frei')}${b('fundstuecke', 'Fundstücke', 'Spielerfenster auf das Gruppeninventar schalten – gibt nichts frei')}</span>`;
+  }
+  async function showMode(m) {
+    if (!SCHEMA.SHOW_MODES.includes(m) || m === 'fundstueck') return;
+    try { await setShow({ modus: m }); } catch { return; }
+    toast(`Das Spielerfenster zeigt jetzt ${SHOW_LABEL[m]}.${playerOpen() ? '' : ' <button class="btn small" data-act="mapWindow">Spielerfenster öffnen</button>'}`, '', 6000);
+  }
+  function introBtn(h) {
+    const g = itemOfHint(h), name = pubTxt(g.f.spielername) || g.title;
+    const vis = REL.sectionShown(S.adv, h);
+    const tip = vis ? `„${name}“ ist schon sichtbar – öffnet den Brief im Spielerfenster erneut`
+      : `Gibt „${name}“ und nur den Abschnitt „${secLabel(h)}“ frei und öffnet ihn im Spielerfenster. Andere Fundstücke und Abschnitte bleiben, wie sie sind.`;
+    return `<button class="btn ${vis ? '' : 'primary'}" data-act="introShow" data-id="${h.id}" title="${esc(tip)}">${vis ? EYE : EYE_OFF}${esc(name)} zeigen${vis ? ' <span class="muted small">· sichtbar</span>' : ''}</button>`;
+  }
+  async function introShow(hid) {
+    const h = byId(hid), g = h && itemOfHint(h);
+    if (!h || !g) return;
+    if (!REL.itemPublic(S.adv, g) || !pubTxt(h.f.spielertext)) { toast('Name oder Text für die Spieler fehlt – nichts freigegeben.', 'warn'); return; }
+    const ph = FUNDSTUECKE.placeholders(h.f.spielertext);
+    if (ph.length && !confirm(`Der Text enthält noch offene Angaben (${ph.join(', ')}). Trotzdem zeigen?`)) return;
+    // Genau dieser Abschnitt und sein Gegenstand; alle anderen Freigaben bleiben unverändert
+    const entries = {};
+    if (!handoutOn(h.id)) entries[h.id] = { handout: true };
+    if (!inInv(g.id)) entries[g.id] = { inventar: true };
+    try { await setShow({ modus: 'fundstueck', fundstueck: g.id }, Object.keys(entries).length ? entries : null); } catch { return; }
+    toast(`„${esc(pubTxt(g.f.spielername))}“ ist im Spielerfenster geöffnet.${playerOpen() ? '' : ' <button class="btn small" data-act="mapWindow">Spielerfenster öffnen</button>'}`, '', 7000);
+  }
+  // Zur Sitzung: die laufende fortsetzen; nur wenn es noch keine gibt, die erste anlegen
+  async function introSession() {
+    if (activeSession()) go(`#/a/${S.adv.id}/s`); else await newSession();
+  }
+  function viewIntro() {
+    const a = S.adv, o = a.overview, t = REL.playerTitle(a), s = activeSession();
+    const hints = REL.introHints(a);
+    const st = REL.showState(a);
+    const showing = st ? `Zuletzt ins Spielerfenster geschaltet: ${SHOW_LABEL[st.modus]}.` : 'Das Spielerfenster wurde von hier noch nicht umgeschaltet.';
+    const acts = `<button class="btn" data-act="showMode" data-m="titel" title="Titelbild mit „${esc([t.titel, t.untertitel].filter(Boolean).join(' – '))}“${t.datum ? ' und „' + esc(t.datum) + '“' : ''} – gibt nichts frei">Spielertitel zeigen</button>
+        ${hints.map(introBtn).join('')}
+        <span class="grow"></span>
+        <button class="btn ${hints.length ? '' : 'primary'}" data-act="introSession" title="${s ? 'Die laufende Sitzung fortsetzen – legt keine neue an' : 'Legt die erste Sitzung an'}">Zur Sitzung${s ? ` <span class="muted small">· ${esc(sessionName(s))}</span>` : ''} ›</button>`;
+    return `<article class="page intro">
+      <header class="ehead">
+        <div class="crumbs"><a href="#/a/${a.id}">Überblick</a> <span class="sep">›</span> Einstieg</div>
+        <div class="etitle"><h1>${esc(t.titel)}</h1></div>
+        <div class="eactions"><button class="btn ghost" data-act="editOverview" title="Vorlesetext, Ablauf und Spielertitel stehen im Überblick">Bearbeiten</button></div>
+      </header>
+      ${t.untertitel || t.datum ? `<p class="intro-sub">${t.untertitel ? `<span class="intro-u">${esc(t.untertitel)}</span>` : ''}${t.datum ? `<span class="intro-d">${esc(t.datum)}</span>` : ''}</p>` : ''}
+      <div class="intro-bar" role="toolbar" aria-label="Einstieg">${acts}</div>
+      <p class="muted small intro-note"><span class="tag secretk">nur für dich</span> Lesen und Öffnen dieser Seite geben nichts frei. ${esc(showing)}</p>
+      ${o.einstiegstext ? `<section class="intro-read" aria-label="Vorlesetext"><div class="ra-label">Vorlesen</div><div class="md">${md(o.einstiegstext)}</div></section>`
+        : `<p class="muted">Noch kein Vorlesetext. <a href="#" data-act="editOverview">Im Überblick eintragen</a> („Vorlesetext zum Einstieg“).</p>`}
+      ${o.einstiegsablauf ? `<section class="intro-flow"><h3>Ablauf</h3><div class="md">${md(o.einstiegsablauf)}</div></section>` : ''}
+      <div class="intro-bar end" role="toolbar" aria-label="Einstieg">${acts}</div>
+    </article>`;
+  }
+
   // ---------------- Sitzung ----------------
   // Die aktuelle Szene bekommt die Fläche. Rechts eine schmale Werkzeugspalte (Mitschrift, Ereignisse, Uhren …);
   // Erkenntnisse und – in schmalen Fenstern – die Mitschrift öffnen sich in der Schnellansicht.
@@ -1812,7 +1896,9 @@
           <select data-change="pickSession" aria-label="Sitzung wählen">${opts}</select>
           <button class="btn ghost" data-act="editSession">Sitzung bearbeiten</button>
           <button class="btn ghost" data-act="newSession">+ Neue Sitzung</button>
+          ${hasIntro() ? `<a class="btn ghost" href="#/a/${a.id}/einstieg" title="Vorlesetext und Einstiegsaktionen – ändert nichts am Spielstand">Einstieg</a>` : ''}
           <span class="grow"></span>
+          ${showCtl()}
           ${erk.length ? `<button class="btn" data-act="qvOpen" data-kind="erk" aria-haspopup="dialog" title="Alle Erkenntnisse mit Haken für „verstanden“">Erkenntnisse <span class="cnt">${erk.filter(x => understood(x.id)).length}/${erk.length}</span></button>` : ''}
           <button class="btn sess-logbtn" data-act="qvOpen" data-kind="log" aria-haspopup="dialog">Mitschrift <kbd>N</kbd></button>
           ${shownMap ? `<a class="btn ghost" href="${hrefE(shownMap)}" data-qv-full title="Karte mit Markierungen öffnen">Karte</a>` : ''}
@@ -2960,6 +3046,9 @@
     },
     mapShow(el) { if (REL.shownMap(S.adv) !== byId(el.dataset.id) || S.adv.state.karte !== el.dataset.id) setShownMap(el.dataset.id); },
     mapWindow() { openPlayerWindow(); },
+    showMode(el) { showMode(el.dataset.m); },
+    introShow(el) { introShow(el.dataset.id); },
+    introSession() { introSession(); },
     mapToggle(el) { toggleMarker(el.dataset.id, el.dataset.mid); },
     invToggle(el) { invToggle(el.dataset.id); },
     handoutToggle(el) { handoutToggle(el.dataset.id); },

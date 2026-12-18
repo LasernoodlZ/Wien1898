@@ -71,7 +71,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Georg Weiss](texte/nsc.md#nsc-georg) · `nsc-georg`
 - [Johannas Schleierträger](texte/nsc.md#nsc-wesen) · `nsc-wesen`
 
-## Hinweise · 51
+## Hinweise · 52
 
 [Alle Hinweise lesen](texte/hinweis.md)
 
@@ -126,6 +126,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [G03 · Johanna erinnert sich an den Schlag](texte/hinweis.md#hw-g03) · `hw-g03`
 - [G04 · Das Wesen will bleiben und überleben](texte/hinweis.md#hw-g04) · `hw-g04`
 - [G05 · Loslassen statt Vernichtung](texte/hinweis.md#hw-g05) · `hw-g05`
+- [Einladung der Familie Leitner · Brief](texte/hinweis.md#hw-einladung-leitner) · `hw-einladung-leitner`
 
 ## Erkenntnisse · 34
 
@@ -166,7 +167,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Beide müssen dem Loslassen zustimmen](texte/erkenntnis.md#er-loslassen) · `er-loslassen`
 - [Die Familie besitzt ein abgelegenes Haus in Richtung Lindenhain](texte/erkenntnis.md#er-haus) · `er-haus`
 
-## Gegenstände · 20
+## Gegenstände · 21
 
 [Alle Gegenstände lesen](texte/gegenstand.md)
 
@@ -190,6 +191,7 @@ Automatisch erzeugt aus wien-1898.json. Enthält Spoiler. Keine pauschale Bestä
 - [Geschwärzte Abschrift des Untersuchungsberichts](texte/gegenstand.md#obj-abschrift) · `obj-abschrift`
 - [Privater Brief an Clara](texte/gegenstand.md#obj-brief-clara) · `obj-brief-clara`
 - [Karte zur Bibliotheksablage](texte/gegenstand.md#obj-bibkarte) · `obj-bibkarte`
+- [Einladung der Familie Leitner (Auftrag am Spielmorgen)](texte/gegenstand.md#obj-einladung-leitner) · `obj-einladung-leitner`
 
 ## Spielleitungsnotizen · 4
 

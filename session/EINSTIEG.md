@@ -1,6 +1,6 @@
 # Einstieg · Montag, 17. Oktober 1898
 
-Stand 17.12.2026, Claude (Issue #20, F10). Grundlage: Nicos bestätigte Einstiegsentscheidungen vom 17.12.2026 (siehe [ENTSCHEIDUNGEN](../dokumentation/ENTSCHEIDUNGEN.md)). **Wortlaute sind Vorschläge**; Details entstehen am Tisch. Realer Sitzungstermin: Freitag, 18.12.2026.
+Stand 17.12.2026, Claude (Issue #20, F10); Einleitung und Einladung angeglichen am 18.12.2026 (Issue #27). Grundlage: Nicos bestätigte Einstiegsentscheidungen vom 17.12.2026 (siehe [ENTSCHEIDUNGEN](../dokumentation/ENTSCHEIDUNGEN.md)). **Wortlaute sind Vorschläge**; Details entstehen am Tisch. Realer Sitzungstermin: Freitag, 18.12.2026.
 
 ## Ablauf in fünf Schritten
 
@@ -10,16 +10,22 @@ Stand 17.12.2026, Claude (Issue #20, F10). Grundlage: Nicos bestätigte Einstieg
 4. **Warten auf alle.** Marianne bittet zum Platznehmen, bietet Tee an und sagt nur: „Bitte, lasst uns warten, bis alle da sind. Ich möchte es nur einmal erzählen müssen.“ Kein Sachgespräch vorher.
 5. **Das Gespräch.** Leopold beginnt mit dem festen Einstieg unten, danach offenes Gespräch mit dem Spickzettel.
 
-## Die Einladung (Vorschlag für den Wortlaut)
+## Gemeinsame Einleitung und Einladung (angenommen 18.12.2026, Issue #27)
 
-> Lieber Freund,
->
-> ich bitte Sie von Herzen, heute Vormittag zu uns zu kommen. Es geht um eine dringende persönliche Angelegenheit, und wir wüssten niemanden, den wir lieber um Hilfe bitten würden. Bitte kommen Sie, sobald es Ihnen möglich ist.
->
-> In Dankbarkeit
-> Marianne und Leopold Leitner
+Beide Texte hat Nico am 18.12.2026 angenommen. Sie werden **nur an einer Stelle gepflegt**: in [kampagne/wien-1898.json](../kampagne/wien-1898.json). Sie ersetzen den früheren Wortlautvorschlag.
 
-Nur eine dringende Bitte um Hilfe: **kein Tod, kein Verschwinden.** Anrede je Figur anpassen („Liebe Freundin“, Name).
+- **Vorlesetext zur gemeinsamen Einleitung:** Überblicksfeld „Vorlesetext zum Einstieg“ (`overview.einstiegstext`). In der App unter **Einstieg**, als Lesefassung am Anfang von [ABENTEUER.md](../kampagne/ABENTEUER.md).
+- **Einladung der Familie Leitner:** Gegenstand `obj-einladung-leitner` mit dem Abschnitt „Brief“ (`hw-einladung-leitner`), [Lesefassung](../kampagne/texte/hinweis.md#hw-einladung-leitner). Die Anrede lautet „Liebe Freunde“. Eine individuelle Anrede ist am Tisch frei möglich.
+- Die Einladung nennt **weder Tod noch Verschwinden**. Sie hat nichts mit der früheren Rabenau-Einladung an Emil (`obj-einladung`) zu tun.
+
+**In der App:** Unter „Einstieg“ stehen Vorlesetext und Ablauf. Dazu kommen drei Knöpfe:
+- „Spielertitel zeigen“ zeigt im Spielerfenster das Titelbild „Wien 1898 · Der Fall Leitner · 17. Oktober 1898“.
+- „Einladung der Familie Leitner zeigen“ gibt genau diesen Gegenstand und den Brief frei und öffnet ihn im Spielerfenster.
+- „Zur Sitzung“ setzt die laufende Sitzung fort.
+
+Lesen und Öffnen der Seite geben nichts frei.
+
+**Spielimpuls:** „Wo erreicht dich diese Nachricht, was tust du gerade – und wie machst du dich auf den Weg?“
 
 ## Stimmung (Szenengestaltung, kein historisches Wetter)
 

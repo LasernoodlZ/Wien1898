@@ -1,5 +1,7 @@
 /* Fundstücke: Spielerfenster und Spielervorschau. Dunkler Grund wie das Spielerfenster,
-   Lesetext in Source Sans 3, Überschriften in Cormorant Garamond. Kein Papierhintergrund hinter Text. */
+   Beschreibung in Source Sans 3, Überschriften in Cormorant Garamond.
+   Handout-Abschnitte (Briefe, Notizen) stehen seit Issue #27 auf einer schlichten Papierkarte: warmes Elfenbein,
+   Anthrazit, Vollkorn – ohne Textur hinter dem Text, damit lange Texte gut lesbar bleiben. */
 .fs-scope { --fs-bg: #0e1013; --fs-panel: #16191e; --fs-line: #2b3038; --fs-text: #ece9e3; --fs-muted: #a5acb7; --fs-accent: #e0654c;
   color: var(--fs-text); font: 400 18px/1.6 "Source Sans 3", "Segoe UI", sans-serif; }
 .fs-scope h2, .fs-scope h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 650; letter-spacing: .01em; color: var(--fs-text); text-transform: none; }
@@ -29,9 +31,17 @@
 .fs-detail h2 { font-size: 2.1rem; line-height: 1.15; margin: 4px 0 10px; }
 .fs-text p { margin: 0 0 .8em; }
 .fs-desc { color: var(--fs-muted); font-size: 1.05em; }
-.fs-part { margin-top: 22px; padding: 16px 20px 6px; background: var(--fs-panel); border: 1px solid var(--fs-line); border-radius: 12px; }
-.fs-part h3 { font-size: 1.45rem; margin: 0 0 8px; }
+.fs-part { --paper-line: #d8cbb1; margin-top: 22px; padding: 26px 32px 14px; background: #f5efe3; color: #2b2926; border: 1px solid var(--paper-line); border-radius: 4px;
+  box-shadow: 0 1px 0 rgba(255, 255, 255, .5) inset, 0 10px 28px rgba(0, 0, 0, .45); }
+.fs-scope .fs-part h3 { font-size: 1.05rem; margin: 0 0 14px; color: #7a2e2a; font-family: "Source Sans 3", "Segoe UI", sans-serif; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+.fs-part .fs-text { font: 400 1.22rem/1.7 "Vollkorn", Georgia, serif; font-variant-numeric: lining-nums; color: #2b2926; }
+.fs-part .fs-text p { margin: 0 0 .9em; }
+.fs-part mark.fs-open { background: rgba(169, 108, 15, .18); color: #7a4a05; }
 .fs-part.neu { animation: fs-neu 2.4s ease-out both; }
-@keyframes fs-neu { 0% { border-color: var(--fs-accent); box-shadow: 0 0 0 3px rgba(224, 101, 76, .35); } 100% { border-color: var(--fs-line); box-shadow: none; } }
+@keyframes fs-neu { 0% { border-color: var(--fs-accent); box-shadow: 0 0 0 3px rgba(224, 101, 76, .45); } 100% { border-color: var(--paper-line); box-shadow: 0 10px 28px rgba(0, 0, 0, .45); } }
+@media (max-width: 560px) { .fs-part { padding: 20px 18px 8px; } .fs-part .fs-text { font-size: 1.1rem; } }
 .fs-empty { color: var(--fs-muted); text-align: center; padding: 3rem 1rem; font: 500 1.4rem "Cormorant Garamond", Georgia, serif; }
 mark.fs-open { background: rgba(226, 170, 77, .25); color: #f3c97a; border-radius: 3px; padding: 0 2px; }
+/* Ohne Illustration nur ein kleines Symbol, damit der Text (z. B. ein Brief) sofort sichtbar ist */
+.fs-figure.fs-none { height: 64px; margin-bottom: 4px; }
+.fs-figure.fs-none svg { width: 48px; height: 48px; }

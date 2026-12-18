@@ -141,3 +141,30 @@ Nur die Navigation auszublenden genügt nicht. Diese Erweiterung ist ein Vorschl
 | A10 | Sicherung vorhanden (Teil von G16) | **BESTANDEN · technisch** | Server-Sicherung vor der Aktualisierung und Tagessicherung in `app/data/sicherungen/`, dazu die externe Kopie. **Wiederherstellen ist weiter OFFEN.** |
 
 Die Geräteprüfungen G12 bis G18 bleiben unverändert offen.
+
+## Nachtrag 2 · Übernahme von Issue #27 (18.12.2026, 18:45 Uhr)
+
+> **Art:** technische Übernahme durch Claude Code auf dem MacBook. Am Bildschirm wurde nichts geprüft; Sichtprüfung auf dem iPad/Sidecar steht aus.
+
+**Programmcode:** Die Start-App öffnet `~/Wien1898/app`. Seit dem Wechsel auf den Zweig `claude/app-intro-leitner-27` läuft also der neue Code: Einstiegsansicht, Spieler-Titelbild, Umschalter für das Spielerfenster, Papierkarte für Handouts.
+
+**Ablauf der Übernahme:**
+1. Datenordner vollständig gesichert nach `~/Wien1898-Sicherungen/2026-12-18_1845-vor-einstieg-27/`, 19 Dateien, mit SHA-256-Prüfsummen. Die Kopie ist identisch zum Original.
+2. Dreiwegevergleich: Basis war die letzte Übernahme (`311c4e6`), dazu der Mac-Stand (rev 111) und das Repository (rev 105).
+   - Lokal nur `spielerbild` an 6 Gegenständen geändert (obj-berta, obj-heft, obj-kal-hanna, obj-alt, obj-herkunft, obj-abschrift). Diese Bilder sind nicht im Repository und blieben unberührt.
+   - Im Repository geändert: 19 Hinweise aus #26 sowie 2 neue Einträge (obj-einladung-leitner, hw-einladung-leitner) und 5 neue Überblicksfelder.
+   - Überschneidungen: keine.
+3. Übernahme über `POST /api/adventures/98fe981f00e5/update`:
+   - nur die 21 Einträge und die 5 Felder, keine Löschungen
+   - Server-Sicherung `98fe981f00e5-vor-aktualisierung-2026-12-18T17-45-25-954Z.json`
+   - keine Korrekturen
+
+**Ergebnis (technisch geprüft):**
+- App-rev 112, 165 Einträge, inhaltlich gleich `kampagne/wien-1898.json`. Einzige Abweichung sind die 6 lokalen Bilder.
+- Spielstand, 2 Sitzungen, Karte und übrige Überblicksfelder sind unverändert.
+- Spielerfenster: keine Fundstücke und keine Anzeige. **Die Einladung wurde nicht automatisch gezeigt**, das geschieht erst mit Nicos Klick auf „Einladung der Familie Leitner zeigen“.
+- Danach Server beendet, gespeicherte Datei erneut gelesen.
+
+Offen: Sichtprüfung von Titelbild und Brief auf dem iPad, live gesteuert aus der Einstiegsansicht.
+
+**Hinweis für den Abend:** Die 6 Bilder aus der Sicherung „vor-hinweisbildern“ sind nur auf dem Mac zugeordnet. Bei einer späteren Übernahme aus dem Repository dürfen sie nicht überschrieben werden: wieder per Dreiwegevergleich übernehmen oder die Einträge abwählen.

@@ -97,6 +97,9 @@ const SCHEMA = (() => {
         // Handout-Abschnitt eines Fundstücks (nur wenn die Quelle ein Gegenstand ist)
         { key: 'abschnitt', label: 'Abschnitt im Fundstück', kind: 'text', hint: 'z. B. Vorderseite, Rückseite, Seite 2 – Überschrift für die Spieler' },
         { key: 'spielertext', label: 'Text für die Spieler', kind: 'md', hint: 'Öffentliche Fassung, erst nach ausdrücklicher Freigabe sichtbar. Offene Angaben in [eckigen Klammern] werden vor der Freigabe angemahnt.' },
+        // Erzählerischer Auftakt (z. B. die Einladung zum Auftrag): wird in der Einstiegsansicht als eigene Aktion
+        // angeboten, die genau diesen Abschnitt samt Gegenstand freigibt. Braucht keine Erkenntnis.
+        { key: 'einstieg', label: 'Zum Einstieg zeigen', kind: 'bool', hint: 'Bietet in der Einstiegsansicht eine Aktion an, die genau diesen Abschnitt samt Gegenstand freigibt und im Spielerfenster öffnet. Ein solcher Hinweis braucht keine Erkenntnis.' },
         notizen
       ]
     },
@@ -181,7 +184,14 @@ const SCHEMA = (() => {
     { key: 'wahrheit', label: 'Was wirklich geschah', kind: 'md', secret: true },
     { key: 'verlauf', label: 'Grober Verlauf', kind: 'md' },
     { key: 'enden', label: 'Mögliche Enden', kind: 'md' },
-    { key: 'notizen', label: 'Notizen', kind: 'md' }
+    { key: 'notizen', label: 'Notizen', kind: 'md' },
+    // Einstieg: nur für die Spielleitung, erscheint in der Ansicht „Einstieg“ (nicht in den Überblick-Kästen)
+    { key: 'einstiegstext', label: 'Vorlesetext zum Einstieg', kind: 'read', intro: true, hint: 'Nur für die Spielleitung. Erscheint in der Ansicht „Einstieg“ zum Vorlesen am Tisch.' },
+    { key: 'einstiegsablauf', label: 'Ablauf des Einstiegs', kind: 'md', intro: true, hint: 'Knapper Ablauf und Spielimpuls unter dem Vorlesetext. Nur für die Spielleitung.' },
+    // Titelbild im Spielerfenster: ausschließlich diese drei öffentlichen Angaben gehen an die Spieler
+    { key: 'spielertitel', label: 'Titel für die Spieler', kind: 'text', intro: true, hint: 'Öffentlich: erscheint im Spielerfenster, wenn du den Titel zeigst. Leer = Titel des Abenteuers.' },
+    { key: 'spieleruntertitel', label: 'Untertitel für die Spieler', kind: 'text', intro: true, hint: 'Öffentlich. Nichts verraten, was die Figuren noch nicht wissen.' },
+    { key: 'spielerdatum', label: 'Datum für die Spieler', kind: 'text', intro: true, hint: 'Öffentlich: spielinterner Zeitpunkt, z. B. „17. Oktober 1898“ (nicht das reale Sitzungsdatum).' }
   ];
 
   const sessionFields = [
@@ -214,10 +224,16 @@ const SCHEMA = (() => {
   const EVENT_STATES = ['faellig', 'zurueckgestellt', 'mitgeteilt', 'entfaellt'];
   const EVENT_LABEL = { offen: 'noch nicht fällig', faellig: 'fällig', zurueckgestellt: 'zurückgestellt', mitgeteilt: 'mitgeteilt', entfaellt: 'entfällt' };
   // Feldarten, die nicht im Formular, sondern in eigenen Ansichten bearbeitet werden
+  // Was das Spielerfenster zeigt (state.anzeige.modus) – nur auf ausdrückliche Aktion der Spielleitung
+  //   titel        Titelbild mit öffentlichem Titel, Untertitel und Datum
+  //   karte        die freigegebene Karte
+  //   fundstuecke  das Gruppeninventar
+  //   fundstueck   ein freigegebenes Fundstück geöffnet (state.anzeige.fundstueck)
+  const SHOW_MODES = ['titel', 'karte', 'fundstuecke', 'fundstueck'];
   const SPECIAL_KINDS = ['image', 'markers', 'symbols', 'size'];
   const SYMBOL_SIZE = 4; // Vorgabe für die Symbolgröße (Prozent der Kartenbreite)
 
-  return { types, order, overviewFields, sessionFields, HALTUNG, HINT_STATES, DEFAULT_TIMES, MARKER_ICONS, MARKER_SICHT, SPECIAL_KINDS, SYMBOL_SIZE, EVENT_STATES, EVENT_LABEL };
+  return { types, order, overviewFields, sessionFields, HALTUNG, HINT_STATES, DEFAULT_TIMES, MARKER_ICONS, MARKER_SICHT, SPECIAL_KINDS, SYMBOL_SIZE, EVENT_STATES, EVENT_LABEL, SHOW_MODES };
 })();
 root.SCHEMA = SCHEMA;
 if (typeof module !== 'undefined' && module.exports) module.exports = SCHEMA;

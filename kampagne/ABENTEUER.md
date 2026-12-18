@@ -4,6 +4,9 @@ Regelwerk: How to be a Hero (verbindlich, Beschluss Nico 17.12.2026). Proben üb
 Gruppe: 5 Spieler, Deutsch, Anfänger. Fünf Vorlagen vorhanden, eigene Figuren erlaubt; Werte verteilt die Gruppe gemeinsam. Der Fall darf mehrere Abende dauern; Abschluss am ersten Abend möglich, kein erzwungenes Tempo (Beschluss 17.12.2026).
 Ton: Menschlicher Ermittlungsfall, schrittweise mythologisches Übernatürliches und Tragik. Herbststimmung als Szenengestaltung: kühler, feuchter Oktobermorgen, gefallenes Laub auf dem Pflaster, gedämpftes Licht, Regenflecken auf Mänteln. Keine Behauptung über das historische Wetter und ohne Auswirkung auf Mechaniken.
 Tageszeiten: morgens, vormittags, mittags, nachmittags, abends, nachts
+Titel für die Spieler: Wien 1898
+Untertitel für die Spieler: Der Fall Leitner
+Datum für die Spieler: 17. Oktober 1898
 
 ## Aufhänger
 Montagmorgen, 17. Oktober 1898: Leopold und Marianne Leitner bitten befreundete Figuren: Findet Johanna und seht euch die Ereignisse noch einmal unvoreingenommen an. Emil ist vor zwei Abenden gestorben (Samstag, 15. Oktober); ein voller Zwischentag liegt hinter der Familie.
@@ -24,6 +27,37 @@ Andere Lösungswege und Zwischenenden entscheidet Nico situativ.
 
 ## Notizen
 Arbeitsimport vom 16.12.2026, aus Chat und früherem Repository zusammengeführt; jüngste ausdrückliche Chatvorgaben haben Vorrang. Stabile Hinweis-IDs im Titel. Erste vier Orte überarbeitet, spätere Texte zur Durchsicht. Platzhalter und offene Details bewusst erhalten. Noch kein fertiger vollständiger Abendablauf. Stadtplan mit neun Markierungen und das Mittagsereignis sind in der App vorhanden. Eigene Figuren sind jederzeit möglich; optionale fünf Vorlagen sind noch nicht vollständig ausgearbeitet.
+
+## Vorlesetext zum Einstieg
+Wien, Montagmorgen, der 17. Oktober 1898.
+
+In den Straßen steht noch die Feuchtigkeit der vergangenen Nacht. Die ersten Wagen ziehen dunkle Spuren über das Pflaster. Ein Pferd schnaubt, irgendwo schlägt eine Ladentür gegen ihren Rahmen. Aus einer Bäckerei dringt warme Luft auf die Straße; sie riecht nach Brot und dem Holzfeuer im Ofen.
+
+Wien ist längst wach.
+
+In den Kaffeehäusern werden Zeitungen auseinandergefaltet. Man spricht über Geschäfte, über Politik und über Menschen, die gerade nicht am Tisch sitzen. Hinter den Schaufenstern richten Händler ihre Waren aus. In den Werkstätten beginnt die Arbeit, während in den oberen Stockwerken noch jemand versucht, ein paar Minuten Schlaf zu gewinnen.
+
+Es ist eine Stadt, in der ein guter Name Türen öffnen kann. Eine Empfehlung, ein erwiesener Gefallen, eine Bekanntschaft aus besseren Tagen. Wer Hilfe braucht, muss wissen, an wen er sich wenden kann.
+
+Ihr habt euch hier ein Leben aufgebaut. Einen Beruf, Menschen, auf die ihr euch verlasst, und Dinge, die euch beschäftigen. Manche von euch kennen einander gut. Andere sind sich bisher nur gelegentlich begegnet. Die Namen und Gesichter sind euch vertraut.
+
+Eine Verbindung habt ihr alle gemeinsam: die Familie Leitner.
+
+Leopold, den Tuchhändler, und seine Frau Marianne kennt ihr als Menschen, bei denen ein Besuch selten ohne ein Gespräch und eine Einladung zum Bleiben endet. Auch ihre Kinder, Emil und Johanna, sind euch bekannt. Vielleicht verbindet euch eine Freundschaft. Vielleicht erinnert ihr euch an ein gemeinsames Essen oder eine Unterhaltung, die länger dauerte als geplant.
+
+An diesem Morgen erreicht euch eine Nachricht aus ihrem Haus.
+
+Sie ist persönlich überbracht worden. Der Umschlag ist schlicht, das Papier sorgfältig gefaltet.
+
+Noch bevor ihr ihn öffnet, erkennt ihr, von wem er kommt.
+
+## Ablauf des Einstiegs
+1. **Gemeinsame Einleitung lesen** (Vorlesetext oben).
+2. **Einladung zeigen.** Jede Figur erhält am Morgen persönlich dieselbe Nachricht der Familie Leitner. Eine individuelle Anrede ist am Tisch frei möglich.
+3. **Kurze Anfangsszenen zu Hause.** Je Figur ein, zwei Sätze. Es bleibt Zeit zum Fertigmachen; die Ankunft erfolgt einzeln oder gemeinsam.
+4. **Ankunft bei Marianne und Leopold** ([[Wohn- und Geschäftshaus Leitner]]). Marianne begrüßt, Leopold wartet in der Wohnstube. Das Sachgespräch beginnt erst, wenn alle fünf da sind. Für das Elterngespräch gilt der vorhandene Spickzettel (session/EINSTIEG.md).
+
+**Spielimpuls:** „Wo erreicht dich diese Nachricht, was tust du gerade – und wie machst du dich auf den Weg?“
 
 # Schauplatz: Wohn- und Geschäftshaus Leitner
 ID: ort-leitner
@@ -1180,6 +1214,32 @@ Bedingung: Nach Emils Sorge oder möglichen weiteren Gesprächspartnern fragen.
 
 ## Notizen
 Grundlage zuletzt gemeinsam besprochen; wörtliche Texte bleiben bearbeitbare Handout- und Sprechvorschläge.
+
+# Hinweis: Einladung der Familie Leitner · Brief
+ID: hw-einladung-leitner
+Art: echt
+Fundort: Einladung der Familie Leitner (Auftrag am Spielmorgen)
+Bedingung: Wird jeder Figur am Spielmorgen persönlich überbracht (Einstieg).
+Abschnitt: Brief
+Zum Einstieg zeigen: ja
+
+## Inhalt
+Marianne und Leopold Leitner bitten dringend darum, noch heute Vormittag zu ihnen zu kommen. Worum es geht, wollen sie persönlich erzählen.
+
+## Spielertext
+Liebe Freunde,
+
+bitte verzeiht, dass wir Euch so unvermittelt um Eure Zeit bitten.
+
+Eine ernste Angelegenheit bedrückt unsere Familie. Wir möchten sie Euch persönlich anvertrauen und bitten Euch deshalb, noch heute Vormittag zu uns zu kommen, sobald es Euch möglich ist.
+
+Wir wenden uns an Euch, weil wir Eurem Urteil und Eurem guten Herzen vertrauen. Eure Anwesenheit würde uns viel bedeuten.
+
+In herzlicher Verbundenheit
+Marianne und Leopold Leitner
+
+## Notizen
+Erzählerischer Auftakt ohne eigene Erkenntnis und ohne versteckten Zusatzhinweis (Issue #27). Wortlaut von Nico am 18.12.2026 angenommen; ersetzt den früheren Vorschlag in session/EINSTIEG.md.
 
 # Hinweis: F01 · Die vorsichtige Expertin
 ID: hw-f01
@@ -2697,6 +2757,21 @@ Fundort: Private Unterlagen Rabenau
 
 ## Beschreibung
 Öffentlicher Titel und Korrespondenzadresse; Adresse Wien XIII., Gloriettegasse 21 (Beschluss F09, 17.12.2026).
+
+# Gegenstand: Einladung der Familie Leitner (Auftrag am Spielmorgen)
+ID: obj-einladung-leitner
+Spielername: Einladung der Familie Leitner
+
+## Beschreibung
+Die Einladung zum Auftrag am Montagmorgen, 17. Oktober 1898. Jede der fünf Figuren erhält sie persönlich überbracht. Sie nennt bewusst weder Emils Tod noch Johannas Verschwinden; das erfahren die Figuren erst im Gespräch, wenn alle fünf da sind.
+
+Nicht verwechseln mit der früheren Rabenau-Einladung an Emil (obj-einladung). Kein Zusammenhang, keine Verbindung zu Rabenau.
+
+## Spielerbeschreibung
+Eine persönlich überbrachte Einladung von Marianne und Leopold Leitner.
+
+## Notizen
+Wortlaut von Nico am 18.12.2026 angenommen (Issue #27, Abschnitt F). Einziger maßgeblicher Text: Abschnitt [[Einladung der Familie Leitner · Brief]]. Keine eigene Illustration; das Spielerfenster zeigt den Brief als schlichte Papierkarte. Freigabe nur über „Einladung der Familie Leitner zeigen“ in der Einstiegsansicht oder von Hand.
 
 # Gegenstand: Emils Arbeitskalender
 ID: obj-kal-emil

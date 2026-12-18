@@ -4,6 +4,8 @@
 //   nur Bild, Symbolgröße, Namen, Symbole und Positionen)
 // – Fundstücke: das Gruppeninventar (GET /api/spieler/fundstuecke/:abenteuer; nur freigegebene Gegenstände
 //   mit öffentlichem Namen, Bild, Beschreibung und freigegebenen Abschnitten)
+// – Titel: Titelbild mit öffentlichem Titel, Untertitel und Datum (GET /api/spieler/anzeige/:abenteuer)
+// Die Spielleitung kann die Ansicht ausdrücklich wechseln (state.anzeige); sonst bleibt, was die Spieler gewählt haben.
 // Keine Inhalte des Abenteuers darüber hinaus. Lässt sich auf einen zweiten Bildschirm (iPad) ziehen und ins Vollbild schalten.
 (() => {
   const $ = s => document.querySelector(s);
@@ -21,17 +23,55 @@
     get(k, d) { try { const v = localStorage.getItem(k); return v === null ? d : JSON.parse(v); } catch { return d; } },
     set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch { /* */ } }
   };
-  let view = store.get('sl.karte.view', 'karte') === 'fund' ? 'fund' : 'karte';
+  const VIEWS = ['karte', 'fund', 'titel'];
+  let view = VIEWS.includes(store.get('sl.karte.view', 'karte')) ? store.get('sl.karte.view', 'karte') : 'karte';
   function setView(v) {
+    // Das Titelbild gibt es nur mit öffentlichem Titel vom Server
+    if (v === 'titel' && !titleData) v = 'karte';
     view = v;
     store.set('sl.karte.view', v);
-    document.body.classList.toggle('v-karte', v === 'karte');
-    document.body.classList.toggle('v-fund', v === 'fund');
+    for (const x of VIEWS) document.body.classList.toggle('v-' + x, v === x);
     for (const b of document.querySelectorAll('#tabs button')) b.classList.toggle('on', b.dataset.view === v);
     $('#fund').hidden = v !== 'fund';
+    $('#titel').hidden = v !== 'titel';
     if (v === 'fund') renderItems(true);
+    else if (v === 'titel') renderTitle();
     else document.title = (data && data.karte ? data.karte.titel : 'Karte') + ' – Karte';
     wake();
+  }
+
+  // ---------- Titel und Präsentation durch die Spielleitung ----------
+  // Nur ein ausdrücklicher Wechsel (neuer Zähler n) ändert die Ansicht; Live-Aktualisierungen sonst nicht.
+  const showKey = 'sl.show.n.' + adv;
+  let titleData = null;
+  function renderTitle() {
+    if (!titleData) return;
+    $('#tt-t').textContent = titleData.titel || '';
+    $('#tt-u').textContent = titleData.untertitel || '';
+    $('#tt-d').textContent = titleData.datum || '';
+    document.title = titleData.titel || 'Titel';
+  }
+  async function loadShow() {
+    let r;
+    try {
+      const res = await fetch(`/api/spieler/anzeige/${encodeURIComponent(adv)}`, { cache: 'no-store' });
+      if (res.status === 401) { location.href = '/login.html'; return; }
+      r = await res.json();
+      if (!res.ok) throw new Error(r.error || res.status);
+    } catch { return; }
+    if (r.titel) { titleData = r.titel; if (view === 'titel') renderTitle(); }
+    const last = store.get(showKey, null);
+    if (r.modus && r.n !== last) {
+      store.set(showKey, r.n);
+      if (r.modus === 'titel') setView('titel');
+      else if (r.modus === 'karte') setView('karte');
+      else {
+        const it = r.modus === 'fundstueck' && items && items.find(x => x.id === r.fundstueck);
+        openId = it ? it.id : null;
+        store.set(openKey, openId);
+        setView('fund');
+      }
+    } else if (view === 'titel' && !r.titel) setView('karte'); // Titel inzwischen nicht mehr gezeigt
   }
 
   // ---------- Fundstücke ----------
@@ -172,14 +212,17 @@
     }
   }
 
+  // Erst Karte und Fundstücke, dann die Präsentation (sie kann ein eben freigegebenes Fundstück öffnen)
+  async function refresh() { await Promise.all([load(), loadItems()]); await loadShow(); }
+
   // Änderungen der Spielleitung live übernehmen (der Kanal meldet nur, dass sich etwas geändert hat)
   function listen() {
     const es = new EventSource('/api/events');
     es.onmessage = msg => {
       let d; try { d = JSON.parse(msg.data); } catch { return; }
-      if (d.adv === adv || (d.removed && d.removed === adv)) { clearTimeout(timer); timer = setTimeout(() => { load(); loadItems(); }, 120); }
+      if (d.adv === adv || (d.removed && d.removed === adv)) { clearTimeout(timer); timer = setTimeout(refresh, 120); }
     };
-    es.onopen = () => { load(); loadItems(); };
+    es.onopen = refresh;
   }
 
   function toggleFs() {
@@ -217,7 +260,9 @@
   addEventListener('resize', fit);
   addEventListener('storage', ev => { if (ev.key === 'sl.karte.mk') document.documentElement.style.setProperty('--mk', size.get()); });
 
-  setView(view);
+  // Nach dem Neuladen: das Titelbild erscheint wieder, sobald der Server den Titel liefert
+  const initial = view;
+  setView(initial === 'titel' ? 'karte' : initial);
   if (!adv) showEmpty('Kein Abenteuer angegeben.');
-  else { load(); loadItems(); listen(); }
+  else { refresh().then(() => { if (initial === 'titel' && titleData && view === 'karte') setView('titel'); }); listen(); }
 })();

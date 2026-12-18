@@ -140,9 +140,9 @@ Begrüßung, Grenzen, Regeln, Figurenrunde und erstes Elterngespräch strukturie
 
 **Abhängigkeiten:** F01, F02, F03
 
-**Bezug:** `ort-leitner`, `raum-wohnstube`, `overview.aufhaenger`
+**Bezug:** `ort-leitner`, `raum-wohnstube`, `overview.aufhaenger`, `overview.einstiegstext`, `obj-einladung-leitner`, `hw-einladung-leitner`
 
-**Nachweis:** 17.12.2026, Claude (Issue #20): session/EINSTIEG.md mit Ablauf, Einladungs- und Einstiegswortlaut (Vorschläge) und Spickzettel für das Elterngespräch nach bestätigten Entscheidungen. Wartet auf Durchsicht durch Nico.
+**Nachweis:** 17.12.2026, Claude (Issue #20): session/EINSTIEG.md mit Ablauf, Einladungs- und Einstiegswortlaut (Vorschläge) und Spickzettel für das Elterngespräch nach bestätigten Entscheidungen. Wartet auf Durchsicht durch Nico. 18.12.2026, Claude (Issue #27): Von Nico angenommener Vorlesetext und Einladungswortlaut in kampagne/wien-1898.json (overview.einstiegstext, obj-einladung-leitner/hw-einladung-leitner). In der App als Ansicht „Einstieg“ mit Spielertitel und Einladung zum Zeigen. Sichtprüfung am iPad steht aus.
 
 ## F11 · Spätere Schauplätze redaktionell durchgehen
 
